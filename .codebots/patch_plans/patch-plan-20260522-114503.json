@@ -1,0 +1,15 @@
+{
+	"applied_at": 0.0,
+	"approval_status": "pending",
+	"approved_by": "",
+	"created_at": 1779468303.614,
+	"created_by": "The Overseer",
+	"files": [],
+	"id": "patch-plan-20260522-114503",
+	"intent": "Change the Overseer Office default color from cyan (#00ccff) to red (#ff3333), and make\nall worker/room colors configurable via the Bot Settings dialog. This requires:\n1. Changing the overseer default color in Main.gd\n2. Adding update_worker_color() to GameData.gd that persists color and triggers room rebuild via data_changed\n3. Adding a ColorPickerButton to BotSettingsDialog.gd so users can pick colors\n4. Wiring the dialog save to call the new update_worker_color() method",
+	"reject_reason": "",
+	"risk": "medium",
+	"rollback": "Restore from .codebots/backups/ auto-backups.",
+	"tests": [],
+	"title": "Make Overseer Office red and room colors configurable via Bot Settings dialog"
+}

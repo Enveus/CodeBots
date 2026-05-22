@@ -1,0 +1,372 @@
+{
+	"analyze_project": {
+		"file": "scripts/BotToolExecutor.gd",
+		"function": "_dispatch",
+		"risk": "low"
+	},
+	"apply_patch": {
+		"file": "scripts/BotToolExecutor.gd",
+		"function": "_dispatch",
+		"risk": "high"
+	},
+	"assign_bot_role": {
+		"file": "scripts/BotToolExecutor.gd",
+		"function": "_dispatch",
+		"risk": "low"
+	},
+	"autonomous_enabled": {
+		"file": "scripts/BotToolExecutor.gd",
+		"function": "_dispatch",
+		"risk": "low"
+	},
+	"complete_goal_step": {
+		"file": "scripts/BotToolExecutor.gd",
+		"function": "_dispatch",
+		"risk": "low"
+	},
+	"create_directory": {
+		"file": "scripts/BotToolExecutor.gd",
+		"function": "_dispatch",
+		"risk": "medium"
+	},
+	"delegate_task": {
+		"file": "scripts/BotToolExecutor.gd",
+		"function": "_dispatch",
+		"risk": "low"
+	},
+	"delete_file": {
+		"file": "scripts/BotToolExecutor.gd",
+		"function": "_dispatch",
+		"risk": "high"
+	},
+	"find_callers": {
+		"file": "scripts/BotToolExecutor.gd",
+		"function": "_dispatch",
+		"risk": "low"
+	},
+	"find_symbol": {
+		"file": "scripts/BotToolExecutor.gd",
+		"function": "_dispatch",
+		"risk": "low"
+	},
+	"find_tool_owner": {
+		"file": "scripts/BotToolExecutor.gd",
+		"function": "_dispatch",
+		"risk": "low"
+	},
+	"folder_path": {
+		"file": "scripts/BotToolExecutor.gd",
+		"function": "_dispatch",
+		"risk": "low"
+	},
+	"get_ai_log": {
+		"file": "scripts/BotToolExecutor.gd",
+		"function": "_dispatch",
+		"risk": "low"
+	},
+	"get_bot_role": {
+		"file": "scripts/BotToolExecutor.gd",
+		"function": "_dispatch",
+		"risk": "low"
+	},
+	"get_bot_stats": {
+		"file": "scripts/BotToolExecutor.gd",
+		"function": "_dispatch",
+		"risk": "low"
+	},
+	"get_delegation_queue": {
+		"file": "scripts/BotToolExecutor.gd",
+		"function": "_dispatch",
+		"risk": "low"
+	},
+	"get_file_info": {
+		"file": "scripts/BotToolExecutor.gd",
+		"function": "_dispatch",
+		"risk": "low"
+	},
+	"get_file_summary": {
+		"file": "scripts/BotToolExecutor.gd",
+		"function": "_dispatch",
+		"risk": "low"
+	},
+	"get_game_log": {
+		"file": "scripts/BotToolExecutor.gd",
+		"function": "_dispatch",
+		"risk": "low"
+	},
+	"get_known_risks": {
+		"file": "scripts/BotToolExecutor.gd",
+		"function": "_dispatch",
+		"risk": "low"
+	},
+	"get_open_questions": {
+		"file": "scripts/BotToolExecutor.gd",
+		"function": "_dispatch",
+		"risk": "low"
+	},
+	"get_recent_decisions": {
+		"file": "scripts/BotToolExecutor.gd",
+		"function": "_dispatch",
+		"risk": "low"
+	},
+	"git_diff": {
+		"file": "scripts/BotToolExecutor.gd",
+		"function": "_dispatch",
+		"risk": "low"
+	},
+	"git_log": {
+		"file": "scripts/BotToolExecutor.gd",
+		"function": "_dispatch",
+		"risk": "low"
+	},
+	"git_show": {
+		"file": "scripts/BotToolExecutor.gd",
+		"function": "_dispatch",
+		"risk": "low"
+	},
+	"list_backups": {
+		"file": "scripts/BotToolExecutor.gd",
+		"function": "_dispatch",
+		"risk": "low"
+	},
+	"list_directory": {
+		"file": "scripts/BotToolExecutor.gd",
+		"function": "_dispatch",
+		"risk": "low"
+	},
+	"list_functions": {
+		"file": "scripts/BotToolExecutor.gd",
+		"function": "_dispatch",
+		"risk": "low"
+	},
+	"list_recorded_sessions": {
+		"file": "scripts/BotToolExecutor.gd",
+		"function": "_dispatch",
+		"risk": "low"
+	},
+	"log_failure": {
+		"file": "scripts/BotToolExecutor.gd",
+		"function": "_dispatch",
+		"risk": "low"
+	},
+	"memory_delete": {
+		"file": "scripts/BotToolExecutor.gd",
+		"function": "_dispatch",
+		"risk": "low"
+	},
+	"memory_query": {
+		"file": "scripts/BotToolExecutor.gd",
+		"function": "_dispatch",
+		"risk": "low"
+	},
+	"memory_update": {
+		"file": "scripts/BotToolExecutor.gd",
+		"function": "_dispatch",
+		"risk": "low"
+	},
+	"memory_write": {
+		"file": "scripts/BotToolExecutor.gd",
+		"function": "_dispatch",
+		"risk": "low"
+	},
+	"mode": {
+		"file": "scripts/BotToolExecutor.gd",
+		"function": "_dispatch",
+		"risk": "low"
+	},
+	"model": {
+		"file": "scripts/BotToolExecutor.gd",
+		"function": "_dispatch",
+		"risk": "low"
+	},
+	"propose_patch": {
+		"file": "scripts/BotToolExecutor.gd",
+		"function": "_dispatch",
+		"risk": "low"
+	},
+	"query_batch": {
+		"file": "scripts/BotToolExecutor.gd",
+		"function": "_dispatch",
+		"risk": "low"
+	},
+	"query_code_index": {
+		"file": "scripts/BotToolExecutor.gd",
+		"function": "_dispatch",
+		"risk": "low"
+	},
+	"read_bot_note": {
+		"file": "scripts/BotToolExecutor.gd",
+		"function": "_dispatch",
+		"risk": "low"
+	},
+	"read_failures": {
+		"file": "scripts/BotToolExecutor.gd",
+		"function": "_dispatch",
+		"risk": "low"
+	},
+	"read_goal": {
+		"file": "scripts/BotToolExecutor.gd",
+		"function": "_dispatch",
+		"risk": "low"
+	},
+	"read_goals": {
+		"file": "scripts/BotToolExecutor.gd",
+		"function": "_dispatch",
+		"risk": "low"
+	},
+	"read_project_memory": {
+		"file": "scripts/BotToolExecutor.gd",
+		"function": "_dispatch",
+		"risk": "low"
+	},
+	"read_task_queue": {
+		"file": "scripts/BotToolExecutor.gd",
+		"function": "_dispatch",
+		"risk": "low"
+	},
+	"read_tool_result": {
+		"file": "scripts/BotToolExecutor.gd",
+		"function": "_dispatch",
+		"risk": "low"
+	},
+	"record_session_as_replay": {
+		"file": "scripts/BotToolExecutor.gd",
+		"function": "_dispatch",
+		"risk": "low"
+	},
+	"reflection_enabled": {
+		"file": "scripts/BotToolExecutor.gd",
+		"function": "_dispatch",
+		"risk": "low"
+	},
+	"refresh_code_index": {
+		"file": "scripts/BotToolExecutor.gd",
+		"function": "_dispatch",
+		"risk": "low"
+	},
+	"rename_file": {
+		"file": "scripts/BotToolExecutor.gd",
+		"function": "_dispatch",
+		"risk": "medium"
+	},
+	"respond_to_delegation": {
+		"file": "scripts/BotToolExecutor.gd",
+		"function": "_dispatch",
+		"risk": "low"
+	},
+	"restore_backup": {
+		"file": "scripts/BotToolExecutor.gd",
+		"function": "_dispatch",
+		"risk": "high"
+	},
+	"result": {
+		"file": "scripts/BotToolExecutor.gd",
+		"function": "_dispatch",
+		"risk": "low"
+	},
+	"run_replay_test": {
+		"file": "scripts/BotToolExecutor.gd",
+		"function": "_dispatch",
+		"risk": "low"
+	},
+	"run_validation": {
+		"file": "scripts/BotToolExecutor.gd",
+		"function": "_dispatch",
+		"risk": "low"
+	},
+	"search_files": {
+		"file": "scripts/BotToolExecutor.gd",
+		"function": "_dispatch",
+		"risk": "low"
+	},
+	"search_project_memory": {
+		"file": "scripts/BotToolExecutor.gd",
+		"function": "_dispatch",
+		"risk": "low"
+	},
+	"send_to_bot": {
+		"file": "scripts/BotToolExecutor.gd",
+		"function": "_dispatch",
+		"risk": "low"
+	},
+	"set_bot_config": {
+		"file": "scripts/BotToolExecutor.gd",
+		"function": "_dispatch",
+		"risk": "low"
+	},
+	"set_goal_plan": {
+		"file": "scripts/BotToolExecutor.gd",
+		"function": "_dispatch",
+		"risk": "low"
+	},
+	"tools_enabled": {
+		"file": "scripts/BotToolExecutor.gd",
+		"function": "_dispatch",
+		"risk": "low"
+	},
+	"update_goals": {
+		"file": "scripts/BotToolExecutor.gd",
+		"function": "_dispatch",
+		"risk": "medium"
+	},
+	"update_persona": {
+		"file": "scripts/BotToolExecutor.gd",
+		"function": "_dispatch",
+		"risk": "low"
+	},
+	"update_project_manifest": {
+		"file": "scripts/BotToolExecutor.gd",
+		"function": "_dispatch",
+		"risk": "low"
+	},
+	"update_task_queue": {
+		"file": "scripts/BotToolExecutor.gd",
+		"function": "_dispatch",
+		"risk": "low"
+	},
+	"validate_mode_exposure": {
+		"file": "scripts/BotToolExecutor.gd",
+		"function": "_dispatch",
+		"risk": "low"
+	},
+	"validate_no_duplicate_class_names": {
+		"file": "scripts/BotToolExecutor.gd",
+		"function": "_dispatch",
+		"risk": "low"
+	},
+	"validate_project_index": {
+		"file": "scripts/BotToolExecutor.gd",
+		"function": "_dispatch",
+		"risk": "low"
+	},
+	"validate_tool_registry": {
+		"file": "scripts/BotToolExecutor.gd",
+		"function": "_dispatch",
+		"risk": "low"
+	},
+	"validate_tools": {
+		"file": "scripts/BotToolExecutor.gd",
+		"function": "_dispatch",
+		"risk": "low"
+	},
+	"write_bot_note": {
+		"file": "scripts/BotToolExecutor.gd",
+		"function": "_dispatch",
+		"risk": "low"
+	},
+	"write_file": {
+		"file": "scripts/BotToolExecutor.gd",
+		"function": "_dispatch",
+		"risk": "high"
+	},
+	"write_project_memory": {
+		"file": "scripts/BotToolExecutor.gd",
+		"function": "_dispatch",
+		"risk": "low"
+	},
+	"write_project_memory_entry": {
+		"file": "scripts/BotToolExecutor.gd",
+		"function": "_dispatch",
+		"risk": "low"
+	}
+}

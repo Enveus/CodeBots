@@ -1,0 +1,519 @@
+{
+  "autoloads": [
+    "GameManager",
+    "GameData",
+    "MessageBus"
+  ],
+  "files": [
+    {
+      "path": "PROGRESS.md",
+      "size": 6017
+    },
+    {
+      "path": "project.godot",
+      "size": 972
+    },
+    {
+      "path": "scenes/Main.tscn",
+      "size": 159
+    },
+    {
+      "lines": 70,
+      "path": "scripts/AutonomousController.gd",
+      "size": 2527
+    },
+    {
+      "path": "scripts/AutonomousController.gd.uid",
+      "size": 20
+    },
+    {
+      "lines": 258,
+      "path": "scripts/Bot.gd",
+      "size": 9590
+    },
+    {
+      "path": "scripts/Bot.gd.uid",
+      "size": 20
+    },
+    {
+      "lines": 533,
+      "path": "scripts/BotPanel.gd",
+      "size": 19597
+    },
+    {
+      "path": "scripts/BotPanel.gd.uid",
+      "size": 19
+    },
+    {
+      "lines": 92,
+      "path": "scripts/BotPreview.gd",
+      "size": 3348
+    },
+    {
+      "path": "scripts/BotPreview.gd.uid",
+      "size": 20
+    },
+    {
+      "lines": 413,
+      "path": "scripts/BotSessionController.gd",
+      "size": 16972
+    },
+    {
+      "path": "scripts/BotSessionController.gd.uid",
+      "size": 20
+    },
+    {
+      "lines": 346,
+      "path": "scripts/BotToolExecutor.gd",
+      "size": 17446
+    },
+    {
+      "path": "scripts/BotToolExecutor.gd.uid",
+      "size": 20
+    },
+    {
+      "lines": 263,
+      "path": "scripts/BreakRoom.gd",
+      "size": 10694
+    },
+    {
+      "path": "scripts/BreakRoom.gd.uid",
+      "size": 19
+    },
+    {
+      "lines": 249,
+      "path": "scripts/DebugOverlay.gd",
+      "size": 8787
+    },
+    {
+      "path": "scripts/DebugOverlay.gd.uid",
+      "size": 19
+    },
+    {
+      "lines": 218,
+      "path": "scripts/dialogs/AddProjectDialog.gd",
+      "size": 6903
+    },
+    {
+      "path": "scripts/dialogs/AddProjectDialog.gd.uid",
+      "size": 20
+    },
+    {
+      "lines": 299,
+      "path": "scripts/dialogs/BotSettingsDialog.gd",
+      "size": 10146
+    },
+    {
+      "path": "scripts/dialogs/BotSettingsDialog.gd.uid",
+      "size": 20
+    },
+    {
+      "lines": 221,
+      "path": "scripts/dialogs/CharacterSelect.gd",
+      "size": 6417
+    },
+    {
+      "path": "scripts/dialogs/CharacterSelect.gd.uid",
+      "size": 20
+    },
+    {
+      "lines": 150,
+      "path": "scripts/dialogs/SettingsDialog.gd",
+      "size": 4446
+    },
+    {
+      "path": "scripts/dialogs/SettingsDialog.gd.uid",
+      "size": 20
+    },
+    {
+      "lines": 119,
+      "path": "scripts/dialogs/WriteConfirmDialog.gd",
+      "size": 3760
+    },
+    {
+      "path": "scripts/dialogs/WriteConfirmDialog.gd.uid",
+      "size": 20
+    },
+    {
+      "lines": 157,
+      "path": "scripts/GameData.gd",
+      "size": 5345
+    },
+    {
+      "path": "scripts/GameData.gd.uid",
+      "size": 20
+    },
+    {
+      "lines": 134,
+      "path": "scripts/GameManager.gd",
+      "size": 4031
+    },
+    {
+      "path": "scripts/GameManager.gd.uid",
+      "size": 19
+    },
+    {
+      "lines": 44,
+      "path": "scripts/HotReload.gd",
+      "size": 1239
+    },
+    {
+      "path": "scripts/HotReload.gd.uid",
+      "size": 20
+    },
+    {
+      "lines": 286,
+      "path": "scripts/Main.gd",
+      "size": 10310
+    },
+    {
+      "path": "scripts/Main.gd.uid",
+      "size": 20
+    },
+    {
+      "lines": 70,
+      "path": "scripts/MessageBus.gd",
+      "size": 2364
+    },
+    {
+      "path": "scripts/MessageBus.gd.uid",
+      "size": 20
+    },
+    {
+      "lines": 151,
+      "path": "scripts/ModelPicker.gd",
+      "size": 5532
+    },
+    {
+      "path": "scripts/ModelPicker.gd.uid",
+      "size": 20
+    },
+    {
+      "lines": 203,
+      "path": "scripts/Room.gd",
+      "size": 7505
+    },
+    {
+      "path": "scripts/Room.gd.uid",
+      "size": 20
+    },
+    {
+      "lines": 53,
+      "path": "scripts/Station.gd",
+      "size": 1885
+    },
+    {
+      "path": "scripts/Station.gd.uid",
+      "size": 20
+    },
+    {
+      "lines": 52,
+      "path": "scripts/tools/ContextCompactor.gd",
+      "size": 1823
+    },
+    {
+      "path": "scripts/tools/ContextCompactor.gd.uid",
+      "size": 19
+    },
+    {
+      "lines": 56,
+      "path": "scripts/tools/DebugLogOps.gd",
+      "size": 2349
+    },
+    {
+      "path": "scripts/tools/DebugLogOps.gd.uid",
+      "size": 20
+    },
+    {
+      "lines": 487,
+      "path": "scripts/tools/FileOps.gd",
+      "size": 25799
+    },
+    {
+      "path": "scripts/tools/FileOps.gd.uid",
+      "size": 18
+    },
+    {
+      "lines": 60,
+      "path": "scripts/tools/GitOps.gd",
+      "size": 3086
+    },
+    {
+      "path": "scripts/tools/GitOps.gd.uid",
+      "size": 20
+    },
+    {
+      "lines": 162,
+      "path": "scripts/tools/MemoryOps.gd",
+      "size": 7636
+    },
+    {
+      "path": "scripts/tools/MemoryOps.gd.uid",
+      "size": 20
+    },
+    {
+      "lines": 62,
+      "path": "scripts/tools/ModelProfiles.gd",
+      "size": 1596
+    },
+    {
+      "path": "scripts/tools/ModelProfiles.gd.uid",
+      "size": 19
+    },
+    {
+      "lines": 25,
+      "path": "scripts/tools/PathSafety.gd",
+      "size": 731
+    },
+    {
+      "path": "scripts/tools/PathSafety.gd.uid",
+      "size": 20
+    },
+    {
+      "lines": 277,
+      "path": "scripts/tools/ProjectAnalyzer.gd",
+      "size": 11843
+    },
+    {
+      "path": "scripts/tools/ProjectAnalyzer.gd.uid",
+      "size": 19
+    },
+    {
+      "lines": 129,
+      "path": "scripts/tools/ProjectManifest.gd",
+      "size": 4715
+    },
+    {
+      "path": "scripts/tools/ProjectManifest.gd.uid",
+      "size": 19
+    },
+    {
+      "lines": 136,
+      "path": "scripts/tools/ReplayTests.gd",
+      "size": 5308
+    },
+    {
+      "path": "scripts/tools/ReplayTests.gd.uid",
+      "size": 19
+    },
+    {
+      "lines": 94,
+      "path": "scripts/tools/SessionLogger.gd",
+      "size": 2948
+    },
+    {
+      "path": "scripts/tools/SessionLogger.gd.uid",
+      "size": 20
+    },
+    {
+      "lines": 77,
+      "path": "scripts/tools/TaskQueueOps.gd",
+      "size": 3700
+    },
+    {
+      "path": "scripts/tools/TaskQueueOps.gd.uid",
+      "size": 19
+    },
+    {
+      "lines": 121,
+      "path": "scripts/tools/ToolContext.gd",
+      "size": 4064
+    },
+    {
+      "path": "scripts/tools/ToolContext.gd.uid",
+      "size": 20
+    },
+    {
+      "lines": 411,
+      "path": "scripts/tools/ToolDefinitions.gd",
+      "size": 18963
+    },
+    {
+      "path": "scripts/tools/ToolDefinitions.gd.uid",
+      "size": 20
+    },
+    {
+      "lines": 129,
+      "path": "scripts/tools/ToolPolicy.gd",
+      "size": 5276
+    },
+    {
+      "path": "scripts/tools/ToolPolicy.gd.uid",
+      "size": 20
+    }
+  ],
+  "folder": "C:/Users/TerrenceNichols/OneDrive - Texas Timberjack/Documents/GitHub/CodeBots",
+  "gd_classes": [
+    {
+      "class": "AutonomousController",
+      "path": "scripts/AutonomousController.gd"
+    },
+    {
+      "class": "BotPanel",
+      "path": "scripts/BotPanel.gd"
+    },
+    {
+      "class": "BotSessionController",
+      "path": "scripts/BotSessionController.gd"
+    },
+    {
+      "class": "BotToolExecutor",
+      "path": "scripts/BotToolExecutor.gd"
+    },
+    {
+      "class": "AddProjectDialog",
+      "path": "scripts/dialogs/AddProjectDialog.gd"
+    },
+    {
+      "class": "BotSettingsDialog",
+      "path": "scripts/dialogs/BotSettingsDialog.gd"
+    },
+    {
+      "class": "CharacterSelect",
+      "path": "scripts/dialogs/CharacterSelect.gd"
+    },
+    {
+      "class": "SettingsDialog",
+      "path": "scripts/dialogs/SettingsDialog.gd"
+    },
+    {
+      "class": "WriteConfirmDialog",
+      "path": "scripts/dialogs/WriteConfirmDialog.gd"
+    },
+    {
+      "class": "ModelPicker",
+      "path": "scripts/ModelPicker.gd"
+    },
+    {
+      "class": "ContextCompactor",
+      "path": "scripts/tools/ContextCompactor.gd"
+    },
+    {
+      "class": "DebugLogOps",
+      "path": "scripts/tools/DebugLogOps.gd"
+    },
+    {
+      "class": "FileOps",
+      "path": "scripts/tools/FileOps.gd"
+    },
+    {
+      "class": "GitOps",
+      "path": "scripts/tools/GitOps.gd"
+    },
+    {
+      "class": "MemoryOps",
+      "path": "scripts/tools/MemoryOps.gd"
+    },
+    {
+      "class": "ModelProfiles",
+      "path": "scripts/tools/ModelProfiles.gd"
+    },
+    {
+      "class": "PathSafety",
+      "path": "scripts/tools/PathSafety.gd"
+    },
+    {
+      "class": "ProjectAnalyzer",
+      "path": "scripts/tools/ProjectAnalyzer.gd"
+    },
+    {
+      "class": "ProjectManifest",
+      "path": "scripts/tools/ProjectManifest.gd"
+    },
+    {
+      "class": "ReplayTests",
+      "path": "scripts/tools/ReplayTests.gd"
+    },
+    {
+      "class": "SessionLogger",
+      "path": "scripts/tools/SessionLogger.gd"
+    },
+    {
+      "class": "TaskQueueOps",
+      "path": "scripts/tools/TaskQueueOps.gd"
+    },
+    {
+      "class": "ToolContext",
+      "path": "scripts/tools/ToolContext.gd"
+    },
+    {
+      "class": "ToolDefinitions",
+      "path": "scripts/tools/ToolDefinitions.gd"
+    },
+    {
+      "class": "ToolPolicy",
+      "path": "scripts/tools/ToolPolicy.gd"
+    }
+  ],
+  "generated_at": 1779218103.913,
+  "large_files": [
+    {
+      "lines": 258,
+      "path": "scripts/Bot.gd"
+    },
+    {
+      "lines": 533,
+      "path": "scripts/BotPanel.gd"
+    },
+    {
+      "lines": 413,
+      "path": "scripts/BotSessionController.gd"
+    },
+    {
+      "lines": 346,
+      "path": "scripts/BotToolExecutor.gd"
+    },
+    {
+      "lines": 263,
+      "path": "scripts/BreakRoom.gd"
+    },
+    {
+      "lines": 249,
+      "path": "scripts/DebugOverlay.gd"
+    },
+    {
+      "lines": 218,
+      "path": "scripts/dialogs/AddProjectDialog.gd"
+    },
+    {
+      "lines": 299,
+      "path": "scripts/dialogs/BotSettingsDialog.gd"
+    },
+    {
+      "lines": 221,
+      "path": "scripts/dialogs/CharacterSelect.gd"
+    },
+    {
+      "lines": 157,
+      "path": "scripts/GameData.gd"
+    },
+    {
+      "lines": 286,
+      "path": "scripts/Main.gd"
+    },
+    {
+      "lines": 151,
+      "path": "scripts/ModelPicker.gd"
+    },
+    {
+      "lines": 203,
+      "path": "scripts/Room.gd"
+    },
+    {
+      "lines": 487,
+      "path": "scripts/tools/FileOps.gd"
+    },
+    {
+      "lines": 162,
+      "path": "scripts/tools/MemoryOps.gd"
+    },
+    {
+      "lines": 277,
+      "path": "scripts/tools/ProjectAnalyzer.gd"
+    },
+    {
+      "lines": 411,
+      "path": "scripts/tools/ToolDefinitions.gd"
+    }
+  ]
+}

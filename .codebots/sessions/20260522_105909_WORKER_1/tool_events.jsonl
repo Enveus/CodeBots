@@ -1,0 +1,12 @@
+{"args":{},"blocked":false,"chat_msg":"list_directory: /","result_snippet":"assets/\n  fonts/\n    Orbitron.ttf\n    Orbitron.ttf.import\n  models/\n    kenney_space/\n  ui/\n    kenney/\nPROGRESS.md\nproject.godot\nscenes/\n  Main.tscn\nscripts/\n  agent/\n    BotRoleManager.gd\n    BotRol","tool":"list_directory","ts":1779465550.704}
+{"args":{"path":".codebots"},"blocked":false,"chat_msg":"get_file_info: .codebots (dir, 4 entries)","result_snippet":"{\"entries\":4,\"path\":\".codebots\",\"type\":\"directory\"}","tool":"get_file_info","ts":1779465550.705}
+{"args":{"path":".codebots"},"blocked":false,"chat_msg":"list_directory: .codebots","result_snippet":"bots/\n  WORKER_1/\n    memory_stream.jsonl\n    self.json\nindex/\n  call_graph.json\n  dependencies.json\n  file_summaries.json\n  symbols.json\n  tool_registry.json\nproject_manifest.json\nsessions/\n  2026051","tool":"list_directory","ts":1779465552.89}
+{"args":{},"blocked":false,"chat_msg":"read_file: invalid args","result_snippet":"Validation failed: path is required","tool":"read_file","ts":1779465552.89}
+{"args":{},"blocked":false,"chat_msg":"read_file: invalid args","result_snippet":"Validation failed: path is required","tool":"read_file","ts":1779465552.895}
+{"args":{},"blocked":false,"chat_msg":"get_file_info: (no path)","result_snippet":"Error: path is required.","tool":"get_file_info","ts":1779465552.902}
+{"args":{},"blocked":false,"chat_msg":"get_file_info: (no path)","result_snippet":"Error: path is required.","tool":"get_file_info","ts":1779465552.908}
+{"args":{},"blocked":false,"chat_msg":"get_file_info: (no path)","result_snippet":"Error: path is required.","tool":"get_file_info","ts":1779465552.914}
+{"args":{},"blocked":false,"chat_msg":"get_file_info: (no path)","result_snippet":"Error: path is required.","tool":"get_file_info","ts":1779465552.919}
+{"args":{},"blocked":false,"chat_msg":"get_file_info: (no path)","result_snippet":"Error: path is required.","tool":"get_file_info","ts":1779465552.926}
+{"args":{},"blocked":false,"chat_msg":"get_file_info: (no path)","result_snippet":"Error: path is required.","tool":"get_file_info","ts":1779465552.933}
+{"args":{"path":"project.godot"},"blocked":false,"chat_msg":"read_file: project.godot (968 chars)","result_snippet":"; Engine configuration file.\n; It's best edited using the editor UI and not directly,\n; since the parameters that go here are not all obvious.\n;\n; Format:\n;   [section] ; section goes between []\n;   p","tool":"read_file","ts":1779465554.486}

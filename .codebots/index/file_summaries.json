@@ -1,0 +1,1315 @@
+{
+	"scripts/AutonomousController.gd": {
+		"class": "AutonomousController",
+		"extends": "Node",
+		"functions": {
+			"_check_autonomous_triggers": "_check_autonomous_triggers() -> void:",
+			"_fire_reflection": "_fire_reflection(bot_id: String) -> void:",
+			"_on_session_finished": "_on_session_finished(bot_id: String, _score: Dictionary) -> void:",
+			"_process": "_process(delta: float) -> void:",
+			"_process_queued_messages": "_process_queued_messages() -> void:",
+			"_try_resume_interrupted_session": "_try_resume_interrupted_session() -> void:",
+			"set_bot_panel": "set_bot_panel(panel: BotPanel) -> void:"
+		},
+		"risk": "low",
+		"role": "AutonomousController module"
+	},
+	"scripts/Bot.gd": {
+		"class": "",
+		"extends": "Node3D",
+		"functions": {
+			"_build_click_area": "_build_click_area() -> void:",
+			"_build_fallback_bot": "_build_fallback_bot() -> void:",
+			"_build_floor_effects": "_build_floor_effects() -> void:",
+			"_build_model": "_build_model() -> void:",
+			"_get_state": "_get_state() -> int:",
+			"_get_state_name": "_get_state_name(s: int) -> String:",
+			"_move": "_move(delta: float) -> void:",
+			"_on_area_input": "_on_area_input(",
+			"_pick_target": "_pick_target() -> void:",
+			"_process": "_process(delta: float) -> void:",
+			"_update_visuals": "_update_visuals() -> void:",
+			"move_to": "move_to(pos: Vector2) -> void:",
+			"setup": "setup("
+		},
+		"risk": "low",
+		"role": "Utility module"
+	},
+	"scripts/BotPanel.gd": {
+		"class": "BotPanel",
+		"extends": "Control",
+		"functions": {
+			"_abbrev": "_abbrev(n: int) -> String:",
+			"_add_line": "_add_line(bbcode: String) -> void:",
+			"_append_system": "_append_system(msg: String) -> void:",
+			"_append_tool": "_append_tool(icon: String, msg: String) -> void:",
+			"_bot_folder_path": "_bot_folder_path() -> String:",
+			"_build_stats_view": "_build_stats_view() -> void:",
+			"_build_ui": "_build_ui() -> void:",
+			"_clean_stream": "_clean_stream(s: String) -> String:",
+			"_clear_chat": "_clear_chat() -> void:",
+			"_delta_color": "_delta_color(d: float, show: bool) -> Color:",
+			"_delta_str": "_delta_str(d: float, show: bool) -> String:",
+			"_esc": "_esc(s: String) -> String:",
+			"_health_color": "_health_color(frac: float) -> Color:",
+			"_load_bot_self": "_load_bot_self() -> BotSelf:",
+			"_make_tab_btn": "_make_tab_btn(text: String, x: float, y: float, w: float) -> Button:",
+			"_on_retry_pressed": "_on_retry_pressed() -> void:",
+			"_on_send_pressed": "_on_send_pressed() -> void:",
+			"_on_session_finished": "_on_session_finished(bot_id: String, score: Dictionary) -> void:",
+			"_on_status_update": "_on_status_update(state: int, task: String, progress: float) -> void:",
+			"_on_stream_chunk": "_on_stream_chunk(text: String) -> void:",
+			"_on_stream_done": "_on_stream_done() -> void:",
+			"_on_submit": "_on_submit(text: String) -> void:",
+			"_on_write_confirm_requested": "_on_write_confirm_requested(exec_result: Dictionary) -> void:",
+			"_process": "_process(_delta: float) -> void:",
+			"_process_queued_messages": "_process_queued_messages() -> void:",
+			"_ready": "_ready() -> void:",
+			"_refresh": "_refresh() -> void:",
+			"_refresh_stats": "_refresh_stats() -> void:",
+			"_replace_last_line": "_replace_last_line(bbcode: String) -> void:",
+			"_restore_chat": "_restore_chat() -> void:",
+			"_section": "_section(title: String, y: float) -> float:",
+			"_send_message": "_send_message(prompt: String) -> void:",
+			"_set_tab": "_set_tab(idx: int) -> void:",
+			"_slide": "_slide(target_x: float) -> void:",
+			"_stats_bar": "_stats_bar(y: float, fill_col: Color) -> Array:",
+			"_stats_delta_label": "_stats_delta_label(y: float) -> Label:",
+			"_stats_label": "_stats_label(text: String, y: float) -> Label:",
+			"_stats_section": "_stats_section(title: String, y: float) -> float:",
+			"_update_tab_styles": "_update_tab_styles() -> void:",
+			"_worker_exists": "_worker_exists() -> bool:",
+			"current_bot": "current_bot() -> String:",
+			"get_controller": "get_controller() -> BotSessionController:",
+			"hide_panel": "hide_panel() -> void:",
+			"is_busy": "is_busy() -> bool:",
+			"send_prompt": "send_prompt(prompt: String) -> void:",
+			"show_bot": "show_bot(bot_data: Dictionary) -> void:"
+		},
+		"risk": "low",
+		"role": "BotPanel module"
+	},
+	"scripts/BotPreview.gd": {
+		"class": "",
+		"extends": "Control",
+		"functions": {
+			"_draw": "_draw() -> void:",
+			"_drone": "_drone(c: Vector2, col: Color, dark: Color) -> void:",
+			"_gui_input": "_gui_input(event: InputEvent) -> void:",
+			"_heavy": "_heavy(c: Vector2, col: Color, dark: Color) -> void:",
+			"_process": "_process(delta: float) -> void:",
+			"_scout": "_scout(c: Vector2, col: Color, dark: Color) -> void:",
+			"_std": "_std(c: Vector2, col: Color, dark: Color) -> void:"
+		},
+		"risk": "low",
+		"role": "Utility module"
+	},
+	"scripts/BotSessionController.gd": {
+		"class": "BotSessionController",
+		"extends": "Node",
+		"functions": {
+			"_abbrev": "_abbrev(n: int) -> String:",
+			"_build_system_prompt": "_build_system_prompt(bot_id: String, model: String, folder_path: String, situati",
+			"_build_tool_manual": "_build_tool_manual() -> String:",
+			"_cleanup_stream": "_cleanup_stream() -> void:",
+			"_clear_persisted_session": "_clear_persisted_session(bot_id: String) -> void:",
+			"_collapsed_history": "_collapsed_history(bot_id: String) -> Array:",
+			"_emit_token_status": "_emit_token_status(usage: Dictionary) -> void:",
+			"_esc": "_esc(s: String) -> String:",
+			"_execute_approved": "_execute_approved(exec_result: Dictionary, bot_id: String) -> Dictionary:",
+			"_finish": "_finish(content: String, bot_id: String) -> void:",
+			"_format_deltas": "_format_deltas(deltas: Dictionary) -> String:",
+			"_handle": "_handle(msg: Dictionary, usage: Dictionary, finish_reason: String, bot_id: Strin",
+			"_http_error": "_http_error(code: int, body: String) -> String:",
+			"_on_completed": "_on_completed(final_msg: Dictionary, usage: Dictionary, finish_reason: String, b",
+			"_on_delta": "_on_delta(text: String) -> void:",
+			"_on_failed": "_on_failed(http_code: int, body: String, bot_id: String) -> void:",
+			"_on_tool_started": "_on_tool_started(tool_name: String) -> void:",
+			"_param_hint": "_param_hint(params_v: Variant) -> String:",
+			"_persist_session": "_persist_session(bot_id: String) -> void:",
+			"_project_name_for": "_project_name_for(bot_id: String) -> String:",
+			"_ready": "_ready() -> void:",
+			"_reflect": "_reflect(bot_id: String, answered: bool) -> void:",
+			"_request_confirmation": "_request_confirmation(exec_result: Dictionary, bot_id: String) -> Dictionary:",
+			"_resolve_token_limits": "_resolve_token_limits(model: String) -> void:",
+			"_run_tool_round": "_run_tool_round(msg: Dictionary, content: String, calls: Array, norm: Dictionary",
+			"_send": "_send(bot_id: String) -> void:",
+			"_session_state_path": "_session_state_path(bot_id: String) -> String:",
+			"_tool_list": "_tool_list() -> Array:",
+			"clear_session_mode": "clear_session_mode() -> void:",
+			"confirm_write": "confirm_write(result: Dictionary) -> void:",
+			"get_context": "get_context() -> ToolContext:",
+			"get_executor": "get_executor() -> BotToolExecutor:",
+			"get_last_prompt": "get_last_prompt() -> String:",
+			"is_busy": "is_busy() -> bool:",
+			"resume_session": "resume_session(bot_id: String) -> bool:",
+			"start_session": "start_session(bot_id: String, prompt: String) -> void:"
+		},
+		"risk": "low",
+		"role": "LLM session orchestration"
+	},
+	"scripts/BotToolExecutor.gd": {
+		"class": "BotToolExecutor",
+		"extends": "RefCounted",
+		"functions": {
+			"_dispatch": "_dispatch(fn_name: String, args: Dictionary, folder_path: String, bot_id: String",
+			"_handle_read_project_memory": "_handle_read_project_memory(folder_path: String) -> Dictionary:",
+			"_handle_read_tool_result": "_handle_read_tool_result(args: Dictionary, ctx: ToolContext) -> Dictionary:",
+			"_handle_send_to_bot": "_handle_send_to_bot(args: Dictionary, bot_id: String) -> Dictionary:",
+			"_handle_set_bot_config": "_handle_set_bot_config(args: Dictionary, bot_id: String, _ctx: ToolContext) -> D",
+			"_handle_validate_project_index": "_handle_validate_project_index(fp: String) -> Dictionary:",
+			"_handle_write_project_memory": "_handle_write_project_memory(args: Dictionary, folder_path: String, bot_id: Stri",
+			"_init": "_init() -> void:",
+			"_register_legacy_handlers": "_register_legacy_handlers() -> void:",
+			"_update_context_after_call": "_update_context_after_call(fn_name: String, args: Dictionary, result: Dictionary",
+			"ensure_index_fresh": "ensure_index_fresh(folder_path: String) -> bool:",
+			"execute_delete_confirmed": "execute_delete_confirmed(full_path: String, bot_id: String, rel_path: String) ->",
+			"execute_rename_confirmed": "execute_rename_confirmed(old_full: String, new_full: String, bot_id: String, old",
+			"execute_tool": "execute_tool(tool_call: Dictionary, folder_path: String, bot_id: String, ctx: To",
+			"execute_write_confirmed": "execute_write_confirmed(full_path: String, content: String, bot_id: String, rel_",
+			"get_bot_model": "get_bot_model(bot_id: String) -> String:",
+			"get_folder_path": "get_folder_path(bot_id: String) -> String:",
+			"get_mode": "get_mode(bot_id: String) -> String:",
+			"get_router": "get_router() -> DispatchRouter:",
+			"get_tool_definitions_for_mode": "get_tool_definitions_for_mode(mode: String) -> Array:",
+			"get_write_gate": "get_write_gate() -> WriteGate:",
+			"is_autonomous_enabled": "is_autonomous_enabled(bot_id: String) -> bool:",
+			"is_reflection_enabled": "is_reflection_enabled(bot_id: String) -> bool:",
+			"tools_enabled": "tools_enabled(bot_id: String) -> bool:"
+		},
+		"risk": "high",
+		"role": "Tool execution orchestration"
+	},
+	"scripts/BreakRoom.gd": {
+		"class": "",
+		"extends": "Node3D",
+		"functions": {
+			"_add_box": "_add_box(",
+			"_add_box_to": "_add_box_to(",
+			"_add_wall_box": "_add_wall_box(pos: Vector3, size: Vector3, color: Color, roughness: float, metal",
+			"_build": "_build() -> void:",
+			"_process": "_process(delta: float) -> void:",
+			"_ready": "_ready() -> void:",
+			"_wall_deco_box": "_wall_deco_box(",
+			"setup": "setup(p_size: Vector2) -> void:",
+			"update_wall_opacity": "update_wall_opacity(cam_pos: Vector3) -> void:"
+		},
+		"risk": "low",
+		"role": "Utility module"
+	},
+	"scripts/DebugOverlay.gd": {
+		"class": "",
+		"extends": "Node",
+		"functions": {
+			"_build_ui": "_build_ui() -> void:",
+			"_input": "_input(event: InputEvent) -> void:",
+			"_process": "_process(_delta: float) -> void:",
+			"_ready": "_ready() -> void:",
+			"_rebuild_bot_tabs": "_rebuild_bot_tabs() -> void:",
+			"_scroll_ai_log_to_bottom": "_scroll_ai_log_to_bottom() -> void:",
+			"toggle": "toggle() -> void:"
+		},
+		"risk": "low",
+		"role": "Utility module"
+	},
+	"scripts/GameData.gd": {
+		"class": "",
+		"extends": "Node",
+		"functions": {
+			"_assign_to_worker": "_assign_to_worker(project_id: String, worker_id: String) -> void:",
+			"_ready": "_ready() -> void:",
+			"_uid": "_uid(base: String) -> String:",
+			"add_project": "add_project(p_name: String, p_path: String, p_worker_id: String) -> void:",
+			"add_worker": "add_worker(p_name: String, p_color: String, p_style: int, p_model: String = \"\",",
+			"assign_worker_to_overseer": "assign_worker_to_overseer(worker_id: String) -> void:",
+			"ensure_overseer_office": "ensure_overseer_office() -> void:",
+			"get_base_dir": "get_base_dir() -> String:",
+			"get_model_limits": "get_model_limits(model_id: String) -> Dictionary:",
+			"get_worker": "get_worker(worker_id: String) -> Dictionary:",
+			"load_data": "load_data() -> void:",
+			"remove_project": "remove_project(project_id: String, delete_folder: bool = false) -> void:",
+			"remove_worker": "remove_worker(worker_name: String) -> void:",
+			"save_data": "save_data() -> void:",
+			"set_model_limits": "set_model_limits(model_id: String, context_length: int, max_completion_tokens: i",
+			"update_setting": "update_setting(key: String, value: String) -> void:",
+			"update_worker_color": "update_worker_color(worker_name: String, color: String) -> void:",
+			"update_worker_config": "update_worker_config(worker_name: String, key: String, value: Variant) -> void:",
+			"update_worker_model": "update_worker_model(worker_name: String, model: String) -> void:",
+			"update_worker_tools": "update_worker_tools(worker_name: String, enabled: bool) -> void:"
+		},
+		"risk": "low",
+		"role": "Utility module"
+	},
+	"scripts/GameManager.gd": {
+		"class": "",
+		"extends": "Node",
+		"functions": {
+			"clear_bots": "clear_bots() -> void:",
+			"deselect_bot": "deselect_bot() -> void:",
+			"get_session_cost": "get_session_cost(bot_id: String) -> float:",
+			"get_state_color": "get_state_color(state: int) -> Color:",
+			"get_state_name": "get_state_name(state: int) -> String:",
+			"push_ai_log": "push_ai_log(bot_id: String, entry: String) -> void:",
+			"push_log": "push_log(msg: String) -> void:",
+			"push_token_usage": "push_token_usage(bot_id: String, data: Dictionary) -> void:",
+			"register_bot": "register_bot(bot_id: String, bot_node: Node) -> void:",
+			"select_bot": "select_bot(bot_id: String) -> void:",
+			"select_room": "select_room(project_data: Dictionary) -> void:",
+			"set_bot_current_file": "set_bot_current_file(bot_id: String, file: String) -> void:",
+			"set_bot_progress": "set_bot_progress(bot_id: String, progress: float) -> void:",
+			"set_bot_state": "set_bot_state(bot_id: String, state: int) -> void:",
+			"set_bot_task": "set_bot_task(bot_id: String, task: String) -> void:"
+		},
+		"risk": "low",
+		"role": "Utility module"
+	},
+	"scripts/HotReload.gd": {
+		"class": "",
+		"extends": "Node",
+		"functions": {
+			"_check": "_check() -> void:",
+			"_ready": "_ready() -> void:",
+			"_scan": "_scan(dir_path: String) -> void:",
+			"_snapshot": "_snapshot() -> void:"
+		},
+		"risk": "low",
+		"role": "Utility module"
+	},
+	"scripts/Main.gd": {
+		"class": "",
+		"extends": "Node3D",
+		"functions": {
+			"_build_station_deck": "_build_station_deck() -> void:",
+			"_create_bot_panel": "_create_bot_panel() -> void:",
+			"_create_debug_overlay": "_create_debug_overlay() -> void:",
+			"_create_hud": "_create_hud() -> void:",
+			"_create_nebula": "_create_nebula() -> void:",
+			"_create_overseer_worker": "_create_overseer_worker(worker: Dictionary) -> void:",
+			"_create_starfield": "_create_starfield() -> void:",
+			"_handle_camera_input": "_handle_camera_input(delta: float) -> void:",
+			"_on_bot_selected": "_on_bot_selected(bot_data: Dictionary) -> void:",
+			"_on_bot_settings_requested": "_on_bot_settings_requested(bot_name: String) -> void:",
+			"_on_request_char_select": "_on_request_char_select() -> void:",
+			"_on_room_selected": "_on_room_selected(project_data: Dictionary) -> void:",
+			"_on_worker_created": "_on_worker_created(worker: Dictionary) -> void:",
+			"_pan_camera": "_pan_camera(screen_delta: Vector2) -> void:",
+			"_process": "_process(delta: float) -> void:",
+			"_ready": "_ready() -> void:",
+			"_seed_overseer_self": "_seed_overseer_self(bot_name: String, w: Dictionary) -> void:",
+			"_setup_3d_world": "_setup_3d_world() -> void:",
+			"_setup_dialogs": "_setup_dialogs() -> void:",
+			"_setup_hot_reload": "_setup_hot_reload() -> void:",
+			"_setup_ui": "_setup_ui() -> void:",
+			"_text_input_has_focus": "_text_input_has_focus() -> bool:",
+			"_toggle_debug": "_toggle_debug() -> void:",
+			"_unhandled_input": "_unhandled_input(event: InputEvent) -> void:",
+			"_update_cam_transform": "_update_cam_transform() -> void:",
+			"_update_clock": "_update_clock() -> void:"
+		},
+		"risk": "low",
+		"role": "Utility module"
+	},
+	"scripts/MessageBus.gd": {
+		"class": "",
+		"extends": "Node",
+		"functions": {
+			"_get_project_name": "_get_project_name(bot_id: String) -> String:",
+			"broadcast_all": "broadcast_all(sender_id: String, content: String) -> void:",
+			"broadcast_room": "broadcast_room(sender_id: String, room_name: String, content: String) -> void:",
+			"clear_queue": "clear_queue(bot_id: String) -> void:",
+			"get_history": "get_history(limit: int = 20) -> Array:",
+			"get_queued": "get_queued(bot_id: String) -> Array:",
+			"mark_read": "mark_read(bot_id: String, index: int) -> void:",
+			"send": "send(sender_id: String, target_id: String, content: String) -> void:"
+		},
+		"risk": "low",
+		"role": "Utility module"
+	},
+	"scripts/ModelPicker.gd": {
+		"class": "ModelPicker",
+		"extends": "OptionButton",
+		"functions": {
+			"_fetch_from_api": "_fetch_from_api() -> void:",
+			"_on_fetched": "_on_fetched(result: int, code: int, _hdrs: PackedStringArray,",
+			"_on_item_selected": "_on_item_selected(idx: int) -> void:",
+			"_populate_featured": "_populate_featured() -> void:",
+			"_ready": "_ready() -> void:",
+			"_rebuild_full": "_rebuild_full() -> void:",
+			"get_selected_model_id": "get_selected_model_id() -> String:",
+			"select_model_by_id": "select_model_by_id(model_id: String) -> void:"
+		},
+		"risk": "low",
+		"role": "ModelPicker module"
+	},
+	"scripts/Room.gd": {
+		"class": "",
+		"extends": "Node3D",
+		"functions": {
+			"_add_box": "_add_box(",
+			"_add_wall_box": "_add_wall_box(pos: Vector3, size: Vector3, color: Color, roughness: float, metal",
+			"_build": "_build() -> void:",
+			"_emissive_mat": "_emissive_mat(color: Color) -> StandardMaterial3D:",
+			"_on_area_input": "_on_area_input(",
+			"_process": "_process(delta: float) -> void:",
+			"_ready": "_ready() -> void:",
+			"_wall_deco_box": "_wall_deco_box(",
+			"setup": "setup(p_project: Dictionary, p_worker: Dictionary, p_size: Vector2) -> void:",
+			"update_wall_opacity": "update_wall_opacity(cam_pos: Vector3) -> void:"
+		},
+		"risk": "low",
+		"role": "Utility module"
+	},
+	"scripts/Station.gd": {
+		"class": "",
+		"extends": "Node3D",
+		"functions": {
+			"_add_corridor": "_add_corridor(",
+			"_build_connectors": "_build_connectors(cols: int, rows: int, offset_x: float, offset_z: float) -> voi",
+			"_ready": "_ready() -> void:",
+			"_rebuild": "_rebuild() -> void:"
+		},
+		"risk": "low",
+		"role": "Utility module"
+	},
+	"scripts/StreamingChatClient.gd": {
+		"class": "StreamingChatClient",
+		"extends": "Node",
+		"functions": {
+			"_apply_delta": "_apply_delta(d: Dictionary) -> void:",
+			"_close_http": "_close_http() -> void:",
+			"_drain_chunks": "_drain_chunks() -> void:",
+			"_fail": "_fail(code: int, body: String) -> void:",
+			"_finalize": "_finalize() -> void:",
+			"_handle_event": "_handle_event(event_text: String) -> void:",
+			"_merge_tool_call": "_merge_tool_call(part: Dictionary) -> void:",
+			"_parse_sse_buffer": "_parse_sse_buffer() -> void:",
+			"_process": "_process(_delta: float) -> void:",
+			"_ready": "_ready() -> void:",
+			"_reset": "_reset() -> void:",
+			"_send_request_now": "_send_request_now() -> void:",
+			"cancel": "cancel() -> void:",
+			"is_busy": "is_busy() -> bool:",
+			"send": "send(api_key: String, body: Dictionary) -> void:"
+		},
+		"risk": "low",
+		"role": "StreamingChatClient module"
+	},
+	"scripts/UITheme.gd": {
+		"class": "UITheme",
+		"extends": "",
+		"functions": {
+
+		},
+		"risk": "low",
+		"role": "UITheme module"
+	},
+	"scripts/agent/BotRoleManager.gd": {
+		"class": "BotRoleManager",
+		"extends": "RefCounted",
+		"functions": {
+			"_load_roles": "_load_roles(folder_path: String) -> Dictionary:",
+			"_roles_path": "_roles_path(folder_path: String) -> String:",
+			"_save_roles": "_save_roles(roles: Dictionary, folder_path: String) -> void:",
+			"get_best_bot_for_role": "get_best_bot_for_role(role: String, folder_path: String) -> String:",
+			"get_bots_with_role": "get_bots_with_role(role: String, folder_path: String) -> Array:",
+			"get_role": "get_role(bot_id: String, folder_path: String) -> String:",
+			"handle_assign_bot_role": "handle_assign_bot_role(args: Dictionary, folder_path: String, caller: String) ->",
+			"handle_get_bot_role": "handle_get_bot_role(args: Dictionary, folder_path: String) -> Dictionary:",
+			"set_role": "set_role(bot_id: String, role: String, folder_path: String) -> bool:"
+		},
+		"risk": "low",
+		"role": "BotRoleManager module"
+	},
+	"scripts/agent/DelegationProtocol.gd": {
+		"class": "DelegationProtocol",
+		"extends": "RefCounted",
+		"functions": {
+			"_dir": "_dir(folder_path: String) -> String:",
+			"_list_messages": "_list_messages(folder_path: String, to_bot: String = \"\", filter_status: String =",
+			"_load_message": "_load_message(msg_id: String, folder_path: String) -> Dictionary:",
+			"_save_message": "_save_message(msg: Dictionary, folder_path: String) -> String:",
+			"handle_delegate_task": "handle_delegate_task(args: Dictionary, folder_path: String, from_bot: String) ->",
+			"handle_get_delegation_queue": "handle_get_delegation_queue(args: Dictionary, folder_path: String, bot_id: Strin",
+			"handle_respond_to_delegation": "handle_respond_to_delegation(args: Dictionary, folder_path: String, bot_id: Stri"
+		},
+		"risk": "low",
+		"role": "Inter-bot delegation protocol"
+	},
+	"scripts/dialogs/AddProjectDialog.gd": {
+		"class": "AddProjectDialog",
+		"extends": "CanvasLayer",
+		"functions": {
+			"_browse": "_browse() -> void:",
+			"_build": "_build() -> void:",
+			"_confirm": "_confirm() -> void:",
+			"_derive_path": "_derive_path(proj_name: String) -> String:",
+			"_find_worker": "_find_worker(bot_name: String) -> Dictionary:",
+			"_on_name_changed": "_on_name_changed(new_text: String) -> void:",
+			"_populate_workers": "_populate_workers() -> void:",
+			"_ready": "_ready() -> void:",
+			"_request_new_worker": "_request_new_worker() -> void:",
+			"_section_label": "_section_label(parent: Control, text: String, y: float, panel_w: int) -> void:",
+			"_seed_bot_self": "_seed_bot_self(bot_name: String, folder: String, proj_name: String) -> void:",
+			"receive_worker": "receive_worker(worker: Dictionary) -> void:",
+			"show_dialog": "show_dialog() -> void:"
+		},
+		"risk": "low",
+		"role": "AddProjectDialog module"
+	},
+	"scripts/dialogs/BotSettingsDialog.gd": {
+		"class": "BotSettingsDialog",
+		"extends": "CanvasLayer",
+		"functions": {
+			"_build": "_build() -> void:",
+			"_cancel_confirm": "_cancel_confirm() -> void:",
+			"_execute_confirm": "_execute_confirm() -> void:",
+			"_ready": "_ready() -> void:",
+			"_save": "_save() -> void:",
+			"_section_label": "_section_label(parent: Control, text: String, y: float, panel_w: int) -> void:",
+			"_show_confirm": "_show_confirm(action: String) -> void:",
+			"show_for_bot": "show_for_bot(bot_name: String) -> void:"
+		},
+		"risk": "low",
+		"role": "BotSettingsDialog module"
+	},
+	"scripts/dialogs/CharacterSelect.gd": {
+		"class": "CharacterSelect",
+		"extends": "CanvasLayer",
+		"functions": {
+			"_build": "_build() -> void:",
+			"_confirm": "_confirm() -> void:",
+			"_generate": "_generate() -> void:",
+			"_on_color_clicked": "_on_color_clicked(idx: int) -> void:",
+			"_on_style_clicked": "_on_style_clicked(idx: int) -> void:",
+			"_ready": "_ready() -> void:",
+			"_refresh_colors": "_refresh_colors() -> void:",
+			"_refresh_styles": "_refresh_styles() -> void:",
+			"_section_label": "_section_label(parent: Control, text: String, y: float) -> void:",
+			"_style_color_btn": "_style_color_btn(btn: Button, idx: int, selected: bool) -> void:",
+			"show_dialog": "show_dialog() -> void:"
+		},
+		"risk": "low",
+		"role": "CharacterSelect module"
+	},
+	"scripts/dialogs/RoomDetailsDialog.gd": {
+		"class": "",
+		"extends": "CanvasLayer",
+		"functions": {
+			"_build": "_build() -> void:",
+			"_do_delete": "_do_delete(delete_folder: bool) -> void:",
+			"_info_row": "_info_row(parent: Control, key: String, val: String, y: float) -> Label:",
+			"_on_delete_pressed": "_on_delete_pressed() -> void:",
+			"_ready": "_ready() -> void:",
+			"_refresh": "_refresh() -> void:",
+			"_set_confirming": "_set_confirming(on: bool) -> void:",
+			"show_for_room": "show_for_room(project_data: Dictionary) -> void:"
+		},
+		"risk": "low",
+		"role": "Utility module"
+	},
+	"scripts/dialogs/SettingsDialog.gd": {
+		"class": "SettingsDialog",
+		"extends": "CanvasLayer",
+		"functions": {
+			"_backdrop": "_backdrop() -> ColorRect:",
+			"_browse": "_browse() -> void:",
+			"_btns": "_btns(parent: Control, panel_w: int, y: float,",
+			"_build": "_build() -> void:",
+			"_hdr": "_hdr(panel: Control, w: int, title: String) -> void:",
+			"_lbl": "_lbl(parent: Control, text: String, y: float,",
+			"_panel": "_panel(w: int, h: int) -> Control:",
+			"_ready": "_ready() -> void:",
+			"_save": "_save() -> void:",
+			"show_dialog": "show_dialog() -> void:"
+		},
+		"risk": "low",
+		"role": "SettingsDialog module"
+	},
+	"scripts/dialogs/WriteConfirmDialog.gd": {
+		"class": "WriteConfirmDialog",
+		"extends": "CanvasLayer",
+		"functions": {
+			"_build": "_build() -> void:",
+			"_ready": "_ready() -> void:",
+			"show_write": "show_write(path: String, preview: String, title: String = \"Confirm File Write\","
+		},
+		"risk": "high",
+		"role": "WriteConfirmDialog module"
+	},
+	"scripts/memory/KeywordIndex.gd": {
+		"class": "KeywordIndex",
+		"extends": "RefCounted",
+		"functions": {
+
+		},
+		"risk": "low",
+		"role": "Bot memory persistence"
+	},
+	"scripts/memory/MemorySearch.gd": {
+		"class": "MemorySearch",
+		"extends": "RefCounted",
+		"functions": {
+			"_collect_type": "_collect_type(entries: Array, entry_type: String, limit: int) -> PackedStringArr",
+			"compact_summary": "compact_summary(folder_path: String) -> String:",
+			"get_context_for_prompt": "get_context_for_prompt(folder_path: String, mode: String) -> String:"
+		},
+		"risk": "low",
+		"role": "Bot memory persistence"
+	},
+	"scripts/memory/ProjectMemoryStore.gd": {
+		"class": "ProjectMemoryStore",
+		"extends": "RefCounted",
+		"functions": {
+			"_archive_path": "_archive_path(folder_path: String) -> String:",
+			"_entries_path": "_entries_path(folder_path: String) -> String:",
+			"_filter_by_type": "_filter_by_type(folder_path: String, entry_type: String, tool_name: String) -> D",
+			"_load_archive": "_load_archive(folder_path: String) -> Array:",
+			"_load_entries": "_load_entries(folder_path: String) -> Array:",
+			"_maybe_archive": "_maybe_archive(entries: Array, folder_path: String) -> Array:",
+			"_save_entries": "_save_entries(entries: Array, folder_path: String) -> void:",
+			"handle_get_known_risks": "handle_get_known_risks(folder_path: String) -> Dictionary:",
+			"handle_get_open_questions": "handle_get_open_questions(folder_path: String) -> Dictionary:",
+			"handle_get_recent_decisions": "handle_get_recent_decisions(folder_path: String) -> Dictionary:",
+			"handle_search_project_memory": "handle_search_project_memory(args: Dictionary, folder_path: String) -> Dictionar",
+			"handle_write_project_memory_entry": "handle_write_project_memory_entry(args: Dictionary, folder_path: String, bot_id:"
+		},
+		"risk": "low",
+		"role": "Bot memory persistence"
+	},
+	"scripts/memory/StructuredMemoryStore.gd": {
+		"class": "StructuredMemoryStore",
+		"extends": "RefCounted",
+		"functions": {
+			"_ensure_dir": "_ensure_dir(folder_path: String) -> void:",
+			"_save_entries": "_save_entries(entries: Array, folder_path: String, bot_id: String) -> void:",
+			"_store_path": "_store_path(folder_path: String, bot_id: String) -> String:",
+			"handle_memory_delete": "handle_memory_delete(args: Dictionary, folder_path: String, bot_id: String) -> D",
+			"handle_memory_query": "handle_memory_query(args: Dictionary, folder_path: String, bot_id: String) -> Di",
+			"handle_memory_update": "handle_memory_update(args: Dictionary, folder_path: String, bot_id: String) -> D",
+			"handle_memory_write": "handle_memory_write(args: Dictionary, folder_path: String, bot_id: String) -> Di",
+			"load_entries": "load_entries(folder_path: String, bot_id: String) -> Array:"
+		},
+		"risk": "low",
+		"role": "Bot memory persistence"
+	},
+	"scripts/self/BotSelf.gd": {
+		"class": "BotSelf",
+		"extends": "RefCounted",
+		"functions": {
+			"_bot_dir": "_bot_dir() -> String:",
+			"_from_dict": "_from_dict(d: Dictionary) -> void:",
+			"_self_path": "_self_path() -> String:",
+			"_to_dict": "_to_dict() -> Dictionary:",
+			"adjust": "adjust(drive: String, delta: float) -> void:",
+			"apply_idle_decay": "apply_idle_decay() -> void:",
+			"drive_delta": "drive_delta(drive: String) -> float:",
+			"has_session_baseline": "has_session_baseline() -> bool:",
+			"lowest_drive": "lowest_drive() -> String:",
+			"mood": "mood() -> String:",
+			"prev_wellbeing": "prev_wellbeing() -> float:",
+			"save": "save() -> void:",
+			"snapshot_drives": "snapshot_drives() -> void:",
+			"status_line": "status_line() -> String:",
+			"wellbeing": "wellbeing() -> float:"
+		},
+		"risk": "low",
+		"role": "BotSelf module"
+	},
+	"scripts/self/GoalLog.gd": {
+		"class": "GoalLog",
+		"extends": "RefCounted",
+		"functions": {
+			"_from_dict": "_from_dict(d: Dictionary) -> void:",
+			"_to_dict": "_to_dict() -> Dictionary:",
+			"complete_step": "complete_step(idx: int, note: String) -> bool:",
+			"done_count": "done_count() -> int:",
+			"format_block": "format_block() -> String:",
+			"is_active": "is_active() -> bool:",
+			"next_pending_index": "next_pending_index() -> int:",
+			"progress_line": "progress_line() -> String:",
+			"save": "save() -> void:",
+			"set_plan": "set_plan(p_objective: String, step_texts: Array) -> void:"
+		},
+		"risk": "low",
+		"role": "GoalLog module"
+	},
+	"scripts/self/MemoryStream.gd": {
+		"class": "MemoryStream",
+		"extends": "RefCounted",
+		"functions": {
+			"_append_line": "_append_line(rec: Dictionary) -> void:",
+			"_ensure_dir": "_ensure_dir() -> void:",
+			"_keep_value": "_keep_value(rec: Dictionary, now: float) -> float:",
+			"_prune": "_prune() -> void:",
+			"_recency": "_recency(rec: Dictionary, now: float) -> float:",
+			"_relevance": "_relevance(rec: Dictionary, q_tokens: Array) -> float:",
+			"_rewrite": "_rewrite() -> void:",
+			"_tokenize": "_tokenize(s: String) -> Array:",
+			"format_recall": "format_recall(query: String, limit: int = 6) -> String:",
+			"recent_reflections": "recent_reflections(limit: int = 3) -> Array:",
+			"record": "record(kind: String, text: String, importance: int = 4, tags: Array = []) -> voi",
+			"retrieve": "retrieve(query: String, limit: int = 6) -> Array:"
+		},
+		"risk": "low",
+		"role": "Bot memory persistence"
+	},
+	"scripts/self/SelfModel.gd": {
+		"class": "SelfModel",
+		"extends": "RefCounted",
+		"functions": {
+			"_drive_guidance": "_drive_guidance(bs: BotSelf) -> String:",
+			"adjust_drive": "adjust_drive(drive: String, delta: float) -> void:",
+			"apply_session_outcome": "apply_session_outcome(answered: bool, did_work: bool, tools_ok: int,",
+			"begin_session": "begin_session() -> void:",
+			"build_self_block": "build_self_block(situation: String) -> String:",
+			"end_session": "end_session() -> void:",
+			"record": "record(kind: String, text: String, importance: int = 4, tags: Array = []) -> voi"
+		},
+		"risk": "low",
+		"role": "SelfModel module"
+	},
+	"scripts/tools/CodeIndex.gd": {
+		"class": "CodeIndex",
+		"extends": "RefCounted",
+		"functions": {
+			"_build_tool_registry": "_build_tool_registry(folder_path: String, tool_registry: Dictionary) -> void:",
+			"_index_gd_file": "_index_gd_file(full_path: String, rel_path: String, symbols: Dictionary, summari",
+			"_index_path": "_index_path(folder_path: String, filename: String) -> String:",
+			"_infer_role": "_infer_role(path: String, class_nm: String) -> String:",
+			"_is_cache_valid": "_is_cache_valid(folder_path: String) -> bool:",
+			"_load_json": "_load_json(path: String) -> Dictionary:",
+			"_load_or_cache": "_load_or_cache(folder_path: String, filename: String, cache: Dictionary) -> Dict",
+			"_resolve_path_key": "_resolve_path_key(path: String, index: Dictionary) -> String:",
+			"_save_json": "_save_json(path: String, data: Dictionary) -> void:",
+			"_scan_gd_files": "_scan_gd_files(root: String, folder_path: String, symbols: Dictionary, summaries",
+			"get_cache_age_seconds": "get_cache_age_seconds() -> float:",
+			"handle_find_callers": "handle_find_callers(args: Dictionary, folder_path: String) -> Dictionary:",
+			"handle_find_symbol": "handle_find_symbol(args: Dictionary, folder_path: String) -> Dictionary:",
+			"handle_find_tool_owner": "handle_find_tool_owner(args: Dictionary, folder_path: String) -> Dictionary:",
+			"handle_get_file_summary": "handle_get_file_summary(args: Dictionary, folder_path: String) -> Dictionary:",
+			"handle_query_batch": "handle_query_batch(args: Dictionary, folder_path: String) -> Dictionary:",
+			"handle_query_code_index": "handle_query_code_index(args: Dictionary, folder_path: String) -> Dictionary:",
+			"handle_refresh_code_index": "handle_refresh_code_index(folder_path: String) -> Dictionary:"
+		},
+		"risk": "low",
+		"role": "CodeIndex module"
+	},
+	"scripts/tools/ContextCompactor.gd": {
+		"class": "ContextCompactor",
+		"extends": "RefCounted",
+		"functions": {
+
+		},
+		"risk": "low",
+		"role": "ContextCompactor module"
+	},
+	"scripts/tools/DebugLogOps.gd": {
+		"class": "DebugLogOps",
+		"extends": "RefCounted",
+		"functions": {
+			"handle_get_ai_log": "handle_get_ai_log(args: Dictionary, bot_id: String) -> Dictionary:",
+			"handle_get_bot_stats": "handle_get_bot_stats(bot_id: String) -> Dictionary:",
+			"handle_get_game_log": "handle_get_game_log() -> Dictionary:"
+		},
+		"risk": "low",
+		"role": "DebugLogOps module"
+	},
+	"scripts/tools/DispatchRouter.gd": {
+		"class": "DispatchRouter",
+		"extends": "RefCounted",
+		"functions": {
+			"dispatch": "dispatch(name: String, args: Dictionary, folder_path: String, bot_id: String, ct",
+			"handler_count": "handler_count() -> int:",
+			"handler_names": "handler_names() -> Array:",
+			"has": "has(name: String) -> bool:",
+			"register": "register(name: String, handler: Callable) -> void:",
+			"register_many": "register_many(map: Dictionary) -> void:"
+		},
+		"risk": "medium",
+		"role": "DispatchRouter module"
+	},
+	"scripts/tools/FileOps.gd": {
+		"class": "FileOps",
+		"extends": "RefCounted",
+		"functions": {
+			"_auto_backup": "_auto_backup(folder_path: String, full_path: String, bot_id: String) -> void:",
+			"_is_binary": "_is_binary(full_path: String) -> bool:",
+			"_read_text_file": "_read_text_file(path: String, max_chars: int = 0) -> String:",
+			"execute_delete_confirmed": "execute_delete_confirmed(full_path: String, bot_id: String, rel_path: String, fo",
+			"execute_rename_confirmed": "execute_rename_confirmed(old_full: String, new_full: String, bot_id: String, old",
+			"execute_write_confirmed": "execute_write_confirmed(full_path: String, content: String, bot_id: String, rel_",
+			"handle_apply_patch": "handle_apply_patch(args: Dictionary, folder_path: String) -> Dictionary:",
+			"handle_create_directory": "handle_create_directory(args: Dictionary, folder_path: String, bot_id: String) -",
+			"handle_delete_file": "handle_delete_file(args: Dictionary, folder_path: String) -> Dictionary:",
+			"handle_get_file_info": "handle_get_file_info(args: Dictionary, folder_path: String) -> Dictionary:",
+			"handle_list_backups": "handle_list_backups(args: Dictionary, folder_path: String) -> Dictionary:",
+			"handle_list_directory": "handle_list_directory(args: Dictionary, folder_path: String) -> Dictionary:",
+			"handle_propose_patch": "handle_propose_patch(args: Dictionary, folder_path: String) -> Dictionary:",
+			"handle_read_file": "handle_read_file(args: Dictionary, folder_path: String) -> Dictionary:",
+			"handle_read_file_range": "handle_read_file_range(args: Dictionary, folder_path: String) -> Dictionary:",
+			"handle_rename_file": "handle_rename_file(args: Dictionary, folder_path: String) -> Dictionary:",
+			"handle_restore_backup": "handle_restore_backup(args: Dictionary, folder_path: String) -> Dictionary:",
+			"handle_search_files": "handle_search_files(args: Dictionary, folder_path: String) -> Dictionary:",
+			"handle_write_file": "handle_write_file(args: Dictionary, folder_path: String) -> Dictionary:",
+			"read_dir": "read_dir(path: String, depth: int, max_depth: int = MAX_DIR_DEPTH) -> String:",
+			"search_in_file": "search_in_file(base: String, full_path: String, query: String,",
+			"search_recursive": "search_recursive(base: String, current: String, query: String,"
+		},
+		"risk": "low",
+		"role": "FileOps module"
+	},
+	"scripts/tools/GitOps.gd": {
+		"class": "GitOps",
+		"extends": "RefCounted",
+		"functions": {
+			"handle_git_diff": "handle_git_diff(args: Dictionary, folder_path: String) -> Dictionary:",
+			"handle_git_log": "handle_git_log(args: Dictionary, folder_path: String) -> Dictionary:",
+			"handle_git_show": "handle_git_show(args: Dictionary, folder_path: String) -> Dictionary:",
+			"handle_git_status": "handle_git_status(folder_path: String) -> Dictionary:"
+		},
+		"risk": "low",
+		"role": "GitOps module"
+	},
+	"scripts/tools/GoalOps.gd": {
+		"class": "GoalOps",
+		"extends": "RefCounted",
+		"functions": {
+			"handle_complete_goal_step": "handle_complete_goal_step(args: Dictionary, folder_path: String, bot_id: String)",
+			"handle_read_goal": "handle_read_goal(folder_path: String, bot_id: String) -> Dictionary:",
+			"handle_set_goal_plan": "handle_set_goal_plan(args: Dictionary, folder_path: String, bot_id: String) -> D"
+		},
+		"risk": "low",
+		"role": "GoalOps module"
+	},
+	"scripts/tools/MemoryOps.gd": {
+		"class": "MemoryOps",
+		"extends": "RefCounted",
+		"functions": {
+			"_append_timestamped": "_append_timestamped(path: String, content: String) -> bool:",
+			"_get_failures_path": "_get_failures_path(folder_path: String, bot_id: String) -> String:",
+			"_get_goals_path": "_get_goals_path(folder_path: String, bot_id: String) -> String:",
+			"_get_notes_path": "_get_notes_path(folder_path: String, bot_id: String) -> String:",
+			"_get_persona_path": "_get_persona_path(folder_path: String, bot_id: String) -> String:",
+			"ensure_codebots_dir": "ensure_codebots_dir(folder_path: String) -> void:",
+			"handle_log_failure": "handle_log_failure(args: Dictionary, folder_path: String, bot_id: String) -> Dic",
+			"handle_memory_delete": "handle_memory_delete(args: Dictionary, folder_path: String, bot_id: String) -> D",
+			"handle_memory_query": "handle_memory_query(args: Dictionary, folder_path: String, bot_id: String) -> Di",
+			"handle_memory_update": "handle_memory_update(args: Dictionary, folder_path: String, bot_id: String) -> D",
+			"handle_memory_write": "handle_memory_write(args: Dictionary, folder_path: String, bot_id: String) -> Di",
+			"handle_read_bot_note": "handle_read_bot_note(folder_path: String, bot_id: String) -> Dictionary:",
+			"handle_read_failures": "handle_read_failures(folder_path: String, bot_id: String) -> Dictionary:",
+			"handle_read_goals": "handle_read_goals(folder_path: String, bot_id: String) -> Dictionary:",
+			"handle_update_goals": "handle_update_goals(args: Dictionary, folder_path: String, bot_id: String) -> Di",
+			"handle_update_persona": "handle_update_persona(args: Dictionary, folder_path: String, bot_id: String) -> ",
+			"handle_write_bot_note": "handle_write_bot_note(args: Dictionary, folder_path: String, bot_id: String) -> ",
+			"maybe_summarize_notes": "maybe_summarize_notes(folder_path: String, bot_id: String) -> void:",
+			"read_failures": "read_failures(folder_path: String, bot_id: String) -> String:",
+			"read_notes": "read_notes(folder_path: String, bot_id: String) -> String:",
+			"read_persona": "read_persona(folder_path: String, bot_id: String) -> String:",
+			"read_text_file": "read_text_file(path: String, max_chars: int = 0) -> String:"
+		},
+		"risk": "low",
+		"role": "Bot memory persistence"
+	},
+	"scripts/tools/ModelProfiles.gd": {
+		"class": "ModelProfiles",
+		"extends": "RefCounted",
+		"functions": {
+
+		},
+		"risk": "low",
+		"role": "ModelProfiles module"
+	},
+	"scripts/tools/PathSafety.gd": {
+		"class": "PathSafety",
+		"extends": "RefCounted",
+		"functions": {
+
+		},
+		"risk": "low",
+		"role": "PathSafety module"
+	},
+	"scripts/tools/ProjectAnalyzer.gd": {
+		"class": "ProjectAnalyzer",
+		"extends": "RefCounted",
+		"functions": {
+			"_collect_file_stats": "_collect_file_stats(base: String, current: String, out: Array, depth: int, max_d",
+			"handle_analyze_project": "handle_analyze_project(args: Dictionary, folder_path: String) -> Dictionary:",
+			"handle_list_functions": "handle_list_functions(args: Dictionary, folder_path: String) -> Dictionary:",
+			"handle_list_symbols": "handle_list_symbols(args: Dictionary, folder_path: String) -> Dictionary:",
+			"handle_validate_tools": "handle_validate_tools(folder_path: String, mode: String = \"apply\", registry: Too"
+		},
+		"risk": "low",
+		"role": "ProjectAnalyzer module"
+	},
+	"scripts/tools/ProjectManifest.gd": {
+		"class": "ProjectManifest",
+		"extends": "RefCounted",
+		"functions": {
+			"_abbrev_bytes": "_abbrev_bytes(n: int) -> String:",
+			"_add_file_entry": "_add_file_entry(full: String, rel: String, name: String, manifest: Dictionary) -",
+			"_count_lines": "_count_lines(path: String) -> int:",
+			"_extract_autoloads": "_extract_autoloads(folder_path: String, manifest: Dictionary) -> void:",
+			"_extract_class_name": "_extract_class_name(full: String, rel: String, manifest: Dictionary) -> void:",
+			"_generate": "_generate(folder_path: String) -> Dictionary:",
+			"_get_manifest_path": "_get_manifest_path(folder_path: String) -> String:",
+			"_read_full": "_read_full(folder_path: String) -> Dictionary:",
+			"_render_classes": "_render_classes(data: Dictionary) -> Dictionary:",
+			"_render_summary": "_render_summary(data: Dictionary) -> Dictionary:",
+			"_scan_dir": "_scan_dir(folder_path: String, current: String, manifest: Dictionary) -> void:",
+			"handle_read_project_manifest": "handle_read_project_manifest(folder_path: String, args: Dictionary) -> Dictionar",
+			"handle_update_project_manifest": "handle_update_project_manifest(folder_path: String) -> Dictionary:"
+		},
+		"risk": "low",
+		"role": "Project manifest management"
+	},
+	"scripts/tools/ReplayTests.gd": {
+		"class": "ReplayTests",
+		"extends": "RefCounted",
+		"functions": {
+			"_get_tests_dir": "_get_tests_dir(folder_path: String) -> String:",
+			"_handle_create_defaults": "_handle_create_defaults(folder_path: String) -> Dictionary:",
+			"_handle_list": "_handle_list(folder_path: String) -> Dictionary:",
+			"_handle_run_all": "_handle_run_all(folder_path: String) -> Dictionary:",
+			"_load_test": "_load_test(folder_path: String, name: String) -> Dictionary:",
+			"_run_test": "_run_test(test: Dictionary) -> Dictionary:",
+			"handle_list_recorded_sessions": "handle_list_recorded_sessions(_args: Dictionary, folder_path: String) -> Diction",
+			"handle_record_session_as_replay": "handle_record_session_as_replay(args: Dictionary, folder_path: String) -> Dictio",
+			"handle_run_replay_test": "handle_run_replay_test(args: Dictionary, folder_path: String) -> Dictionary:"
+		},
+		"risk": "low",
+		"role": "Offline replay test runner"
+	},
+	"scripts/tools/SessionLogger.gd": {
+		"class": "SessionLogger",
+		"extends": "RefCounted",
+		"functions": {
+			"_append_jsonl": "_append_jsonl(filename: String, data: Dictionary) -> void:",
+			"finish": "finish(stats: Dictionary, prompt: String) -> void:",
+			"get_session_id": "get_session_id() -> String:",
+			"is_active": "is_active() -> bool:",
+			"log_request": "log_request(body: Dictionary) -> void:",
+			"log_response": "log_response(response: Dictionary) -> void:",
+			"log_tool_event": "log_tool_event(tool_name: String, args: Dictionary, result: Dictionary, blocked:",
+			"start": "start(folder_path: String, bot_id: String) -> void:"
+		},
+		"risk": "low",
+		"role": "LLM session orchestration"
+	},
+	"scripts/tools/SessionReplayConverter.gd": {
+		"class": "SessionReplayConverter",
+		"extends": "RefCounted",
+		"functions": {
+
+		},
+		"risk": "low",
+		"role": "LLM session orchestration"
+	},
+	"scripts/tools/TaskQueueOps.gd": {
+		"class": "TaskQueueOps",
+		"extends": "RefCounted",
+		"functions": {
+			"_get_tasks_json_path": "_get_tasks_json_path(folder_path: String, bot_id: String) -> String:",
+			"_get_tasks_md_path": "_get_tasks_md_path(folder_path: String, bot_id: String) -> String:",
+			"_parse_markdown_tasks": "_parse_markdown_tasks(content: String) -> Array:",
+			"_render_tasks_markdown": "_render_tasks_markdown(tasks: Array) -> String:",
+			"handle_read_task_queue": "handle_read_task_queue(folder_path: String, bot_id: String) -> Dictionary:",
+			"handle_update_task_queue": "handle_update_task_queue(args: Dictionary, folder_path: String, bot_id: String) "
+		},
+		"risk": "low",
+		"role": "TaskQueueOps module"
+	},
+	"scripts/tools/ToolCallNormalizer.gd": {
+		"class": "ToolCallNormalizer",
+		"extends": "RefCounted",
+		"functions": {
+
+		},
+		"risk": "low",
+		"role": "ToolCallNormalizer module"
+	},
+	"scripts/tools/ToolContext.gd": {
+		"class": "ToolContext",
+		"extends": "RefCounted",
+		"functions": {
+			"compute_score": "compute_score() -> Dictionary:",
+			"downgrade_block_to_info": "downgrade_block_to_info(tool_name: String) -> void:",
+			"get_file_line_count": "get_file_line_count(path: String) -> int:",
+			"get_inspection_status_note": "get_inspection_status_note() -> String:",
+			"get_read_cache_note": "get_read_cache_note() -> String:",
+			"get_result": "get_result(key: String) -> String:",
+			"get_violation_count": "get_violation_count() -> int:",
+			"has_preflight": "has_preflight(path: String) -> bool:",
+			"has_read": "has_read(path: String) -> bool:",
+			"has_tool_result": "has_tool_result(tool_name: String) -> bool:",
+			"list_stored_keys": "list_stored_keys() -> Array:",
+			"log_policy_event": "log_policy_event(tool: String, allowed: bool, reason: String, severity: String =",
+			"log_score_event": "log_score_event(event_type: String, detail: String) -> void:",
+			"mark_file_read": "mark_file_read(path: String, mode: String, chars: int, truncated: bool) -> void:",
+			"mark_function_listed": "mark_function_listed(path: String) -> void:",
+			"mark_tool_completed": "mark_tool_completed(tool_name: String) -> void:",
+			"needs_summary": "needs_summary() -> bool:",
+			"reset": "reset() -> void:",
+			"store_file_metadata": "store_file_metadata(path: String, info: Dictionary) -> void:",
+			"store_result": "store_result(iteration: int, tool: String, path: String, content: String) -> Str"
+		},
+		"risk": "low",
+		"role": "ToolContext module"
+	},
+	"scripts/tools/ToolDefinitions.gd": {
+		"class": "ToolDefinitions",
+		"extends": "RefCounted",
+		"functions": {
+
+		},
+		"risk": "low",
+		"role": "ToolDefinitions module"
+	},
+	"scripts/tools/ToolPlugin.gd": {
+		"class": "ToolPlugin",
+		"extends": "RefCounted",
+		"functions": {
+			"allowed_modes": "allowed_modes() -> Array:",
+			"execute": "execute(args: Dictionary, folder_path: String, bot_id: String, ctx: ToolContext)",
+			"plugin_name": "plugin_name() -> String:",
+			"requires_approval": "requires_approval() -> bool:",
+			"risk_level": "risk_level() -> String:",
+			"schema": "schema() -> Dictionary:",
+			"validate": "validate(args: Dictionary, _ctx: ToolContext) -> Dictionary:"
+		},
+		"risk": "low",
+		"role": "ToolPlugin module"
+	},
+	"scripts/tools/ToolPolicy.gd": {
+		"class": "ToolPolicy",
+		"extends": "RefCounted",
+		"functions": {
+			"_allow": "_allow(tool_name: String) -> Dictionary:",
+			"_block": "_block(tool_name: String, reason: String, severity: String = \"high\") -> Dictiona",
+			"_block_with_suggestion": "_block_with_suggestion(tool_name: String, reason: String, suggest_tool: String, ",
+			"check": "check(tool_name: String, _args: Dictionary, _ctx: ToolContext) -> Dictionary:",
+			"filter_tools_for_mode": "filter_tools_for_mode(all_tools: Array, mode: String) -> Array:",
+			"get_risk_level": "get_risk_level(tool_name: String) -> String:"
+		},
+		"risk": "medium",
+		"role": "Tool access policy enforcement"
+	},
+	"scripts/tools/ToolRegistry.gd": {
+		"class": "ToolRegistry",
+		"extends": "RefCounted",
+		"functions": {
+			"dispatch": "dispatch(name: String, args: Dictionary, folder_path: String, bot_id: String, ct",
+			"get_all_schemas": "get_all_schemas() -> Array:",
+			"get_plugin": "get_plugin(name: String) -> ToolPlugin:",
+			"get_schemas_for_mode": "get_schemas_for_mode(mode: String) -> Array:",
+			"has_tool": "has_tool(name: String) -> bool:",
+			"list_tool_names": "list_tool_names() -> Array:",
+			"register": "register(plugin: ToolPlugin) -> void:",
+			"tool_count": "tool_count() -> int:"
+		},
+		"risk": "low",
+		"role": "ToolRegistry module"
+	},
+	"scripts/tools/WriteGate.gd": {
+		"class": "WriteGate",
+		"extends": "RefCounted",
+		"functions": {
+			"_annotate": "_annotate(result: Dictionary, tool_name: String, ctx: ToolContext) -> Dictionary",
+			"_escape_error": "_escape_error(tool_name: String, rel: String) -> Dictionary:",
+			"_init": "_init(file_ops: FileOps, policy: ToolPolicy) -> void:",
+			"_safe_path_ok": "_safe_path_ok(rel: String, folder_path: String) -> bool:",
+			"execute_delete_confirmed": "execute_delete_confirmed(full_path: String, bot_id: String,",
+			"execute_rename_confirmed": "execute_rename_confirmed(old_full: String, new_full: String, bot_id: String,",
+			"execute_write_confirmed": "execute_write_confirmed(full_path: String, content: String, bot_id: String,",
+			"handle_apply_patch": "handle_apply_patch(args: Dictionary, folder_path: String, _bot_id: String, ctx: ",
+			"handle_create_directory": "handle_create_directory(args: Dictionary, folder_path: String, bot_id: String, c",
+			"handle_delete_file": "handle_delete_file(args: Dictionary, folder_path: String, _bot_id: String, ctx: ",
+			"handle_propose_patch": "handle_propose_patch(args: Dictionary, folder_path: String, _bot_id: String, ctx",
+			"handle_rename_file": "handle_rename_file(args: Dictionary, folder_path: String, _bot_id: String, ctx: ",
+			"handle_restore_backup": "handle_restore_backup(args: Dictionary, folder_path: String, _bot_id: String, ct",
+			"handle_write_file": "handle_write_file(args: Dictionary, folder_path: String, _bot_id: String, ctx: T"
+		},
+		"risk": "high",
+		"role": "WriteGate module"
+	},
+	"scripts/tools/defs/CodeIndexToolDefs.gd": {
+		"class": "CodeIndexToolDefs",
+		"extends": "RefCounted",
+		"functions": {
+
+		},
+		"risk": "low",
+		"role": "CodeIndexToolDefs module"
+	},
+	"scripts/tools/defs/CoordinationToolDefs.gd": {
+		"class": "CoordinationToolDefs",
+		"extends": "RefCounted",
+		"functions": {
+
+		},
+		"risk": "low",
+		"role": "CoordinationToolDefs module"
+	},
+	"scripts/tools/defs/DelegationToolDefs.gd": {
+		"class": "DelegationToolDefs",
+		"extends": "RefCounted",
+		"functions": {
+
+		},
+		"risk": "low",
+		"role": "Inter-bot delegation protocol"
+	},
+	"scripts/tools/defs/FileToolDefs.gd": {
+		"class": "FileToolDefs",
+		"extends": "RefCounted",
+		"functions": {
+
+		},
+		"risk": "low",
+		"role": "FileToolDefs module"
+	},
+	"scripts/tools/defs/GitToolDefs.gd": {
+		"class": "GitToolDefs",
+		"extends": "RefCounted",
+		"functions": {
+
+		},
+		"risk": "low",
+		"role": "GitToolDefs module"
+	},
+	"scripts/tools/defs/GoalToolDefs.gd": {
+		"class": "GoalToolDefs",
+		"extends": "RefCounted",
+		"functions": {
+
+		},
+		"risk": "low",
+		"role": "GoalToolDefs module"
+	},
+	"scripts/tools/defs/MemoryToolDefs.gd": {
+		"class": "MemoryToolDefs",
+		"extends": "RefCounted",
+		"functions": {
+
+		},
+		"risk": "low",
+		"role": "Bot memory persistence"
+	},
+	"scripts/tools/defs/ProjectToolDefs.gd": {
+		"class": "ProjectToolDefs",
+		"extends": "RefCounted",
+		"functions": {
+
+		},
+		"risk": "low",
+		"role": "ProjectToolDefs module"
+	},
+	"scripts/tools/defs/StructuredMemoryToolDefs.gd": {
+		"class": "StructuredMemoryToolDefs",
+		"extends": "RefCounted",
+		"functions": {
+
+		},
+		"risk": "low",
+		"role": "Bot memory persistence"
+	},
+	"scripts/tools/defs/VerificationToolDefs.gd": {
+		"class": "VerificationToolDefs",
+		"extends": "RefCounted",
+		"functions": {
+
+		},
+		"risk": "low",
+		"role": "Code verification checks"
+	},
+	"scripts/tools/plugins/FindImplementationsTool.gd": {
+		"class": "FindImplementationsTool",
+		"extends": "ToolPlugin",
+		"functions": {
+			"_init": "_init(code_index: CodeIndex) -> void:",
+			"_matches": "_matches(value: String, literal: String, regex: RegEx, use_regex: bool) -> bool:",
+			"allowed_modes": "allowed_modes() -> Array:",
+			"execute": "execute(args: Dictionary, folder_path: String, _bot_id: String, _ctx: ToolContex",
+			"plugin_name": "plugin_name() -> String:",
+			"schema": "schema() -> Dictionary:",
+			"validate": "validate(args: Dictionary, _ctx: ToolContext) -> Dictionary:"
+		},
+		"risk": "low",
+		"role": "FindImplementationsTool module"
+	},
+	"scripts/tools/plugins/GetCallGraphTool.gd": {
+		"class": "GetCallGraphTool",
+		"extends": "ToolPlugin",
+		"functions": {
+			"_init": "_init(code_index: CodeIndex) -> void:",
+			"_walk_callees": "_walk_callees(file_path: String, level: int, max_depth: int,",
+			"_walk_callers": "_walk_callers(sym: String, level: int, max_depth: int, graph: Dictionary,",
+			"allowed_modes": "allowed_modes() -> Array:",
+			"execute": "execute(args: Dictionary, folder_path: String, _bot_id: String, _ctx: ToolContex",
+			"plugin_name": "plugin_name() -> String:",
+			"schema": "schema() -> Dictionary:",
+			"validate": "validate(args: Dictionary, _ctx: ToolContext) -> Dictionary:"
+		},
+		"risk": "low",
+		"role": "GetCallGraphTool module"
+	},
+	"scripts/tools/plugins/GitStatusTool.gd": {
+		"class": "GitStatusTool",
+		"extends": "ToolPlugin",
+		"functions": {
+			"_init": "_init(ops: GitOps) -> void:",
+			"allowed_modes": "allowed_modes() -> Array:",
+			"execute": "execute(_args: Dictionary, folder_path: String, _bot_id: String, _ctx: ToolConte",
+			"plugin_name": "plugin_name() -> String:",
+			"schema": "schema() -> Dictionary:"
+		},
+		"risk": "low",
+		"role": "GitStatusTool module"
+	},
+	"scripts/tools/plugins/ListSymbolsTool.gd": {
+		"class": "ListSymbolsTool",
+		"extends": "ToolPlugin",
+		"functions": {
+			"_init": "_init(analyzer: ProjectAnalyzer) -> void:",
+			"execute": "execute(args: Dictionary, folder_path: String, _bot_id: String, _ctx: ToolContex",
+			"plugin_name": "plugin_name() -> String:",
+			"schema": "schema() -> Dictionary:",
+			"validate": "validate(args: Dictionary, _ctx: ToolContext) -> Dictionary:"
+		},
+		"risk": "low",
+		"role": "ListSymbolsTool module"
+	},
+	"scripts/tools/plugins/ReadFileRangeTool.gd": {
+		"class": "ReadFileRangeTool",
+		"extends": "ToolPlugin",
+		"functions": {
+			"_init": "_init(ops: FileOps) -> void:",
+			"execute": "execute(args: Dictionary, folder_path: String, _bot_id: String, _ctx: ToolContex",
+			"plugin_name": "plugin_name() -> String:",
+			"schema": "schema() -> Dictionary:",
+			"validate": "validate(args: Dictionary, _ctx: ToolContext) -> Dictionary:"
+		},
+		"risk": "low",
+		"role": "ReadFileRangeTool module"
+	},
+	"scripts/tools/plugins/ReadFileTool.gd": {
+		"class": "ReadFileTool",
+		"extends": "ToolPlugin",
+		"functions": {
+			"_init": "_init(ops: FileOps) -> void:",
+			"allowed_modes": "allowed_modes() -> Array:",
+			"execute": "execute(args: Dictionary, folder_path: String, _bot_id: String, _ctx: ToolContex",
+			"plugin_name": "plugin_name() -> String:",
+			"schema": "schema() -> Dictionary:",
+			"validate": "validate(args: Dictionary, _ctx: ToolContext) -> Dictionary:"
+		},
+		"risk": "low",
+		"role": "ReadFileTool module"
+	},
+	"scripts/tools/plugins/ReadProjectManifestTool.gd": {
+		"class": "ReadProjectManifestTool",
+		"extends": "ToolPlugin",
+		"functions": {
+			"_init": "_init(manifest: ProjectManifest) -> void:",
+			"allowed_modes": "allowed_modes() -> Array:",
+			"execute": "execute(args: Dictionary, folder_path: String, _bot_id: String, _ctx: ToolContex",
+			"plugin_name": "plugin_name() -> String:",
+			"schema": "schema() -> Dictionary:"
+		},
+		"risk": "low",
+		"role": "Project manifest management"
+	},
+	"scripts/tools/plugins/SummarizeArchitectureTool.gd": {
+		"class": "SummarizeArchitectureTool",
+		"extends": "ToolPlugin",
+		"functions": {
+			"_build_class_graph": "_build_class_graph(syms: Dictionary) -> Dictionary:",
+			"_init": "_init(code_index: CodeIndex, registry: ToolRegistry) -> void:",
+			"_largest_files": "_largest_files(folder_path: String, syms: Dictionary, top_n: int) -> Array:",
+			"_parse_autoloads": "_parse_autoloads(folder_path: String) -> Array:",
+			"_tool_stats": "_tool_stats(tool_reg: Dictionary) -> Dictionary:",
+			"allowed_modes": "allowed_modes() -> Array:",
+			"execute": "execute(args: Dictionary, folder_path: String, _bot_id: String, _ctx: ToolContex",
+			"plugin_name": "plugin_name() -> String:",
+			"schema": "schema() -> Dictionary:"
+		},
+		"risk": "low",
+		"role": "SummarizeArchitectureTool module"
+	},
+	"scripts/verification/GDScriptStaticCheck.gd": {
+		"class": "GDScriptStaticCheck",
+		"extends": "RefCounted",
+		"functions": {
+			"_extract_class_name": "_extract_class_name(full_path: String, rel_path: String, seen: Dictionary, dupli",
+			"_find_newest_gd": "_find_newest_gd(root: String) -> int:",
+			"_scan_for_class_names": "_scan_for_class_names(root: String, folder_path: String, seen: Dictionary, dupli",
+			"check_duplicate_class_names": "check_duplicate_class_names(folder_path: String) -> Dictionary:",
+			"check_index_exists": "check_index_exists(folder_path: String) -> Dictionary:"
+		},
+		"risk": "low",
+		"role": "Code verification checks"
+	},
+	"scripts/verification/ReplayTestRunner.gd": {
+		"class": "ReplayTestRunner",
+		"extends": "RefCounted",
+		"functions": {
+			"run_all": "run_all(folder_path: String) -> Dictionary:",
+			"run_named": "run_named(test_name: String, folder_path: String) -> Dictionary:"
+		},
+		"risk": "low",
+		"role": "Offline replay test runner"
+	},
+	"scripts/verification/ToolRegistryCheck.gd": {
+		"class": "ToolRegistryCheck",
+		"extends": "RefCounted",
+		"functions": {
+			"check_mode_exposure": "check_mode_exposure(folder_path: String) -> Dictionary:",
+			"check_tool_registry": "check_tool_registry(folder_path: String) -> Dictionary:"
+		},
+		"risk": "low",
+		"role": "Code verification checks"
+	},
+	"scripts/verification/VerificationRunner.gd": {
+		"class": "VerificationRunner",
+		"extends": "RefCounted",
+		"functions": {
+			"_tally": "_tally(results: Array, check_result: Dictionary) -> void:",
+			"handle_run_validation": "handle_run_validation(folder_path: String, _mode: String) -> Dictionary:",
+			"handle_validate_mode_exposure": "handle_validate_mode_exposure(folder_path: String) -> Dictionary:",
+			"handle_validate_no_duplicate_class_names": "handle_validate_no_duplicate_class_names(folder_path: String) -> Dictionary:",
+			"handle_validate_project_index": "handle_validate_project_index(folder_path: String) -> Dictionary:",
+			"handle_validate_tool_registry": "handle_validate_tool_registry(folder_path: String) -> Dictionary:"
+		},
+		"risk": "low",
+		"role": "Code verification checks"
+	},
+	"scripts/world/WorldObjects.gd": {
+		"class": "WorldObjects",
+		"extends": "Node2D",
+		"functions": {
+			"_draw": "_draw() -> void:",
+			"_draw_alert": "_draw_alert(rect: Rect2) -> void:",
+			"_draw_approval_desk": "_draw_approval_desk(rect: Rect2) -> void:",
+			"_draw_diff_terminal": "_draw_diff_terminal(rect: Rect2) -> void:",
+			"_draw_file_tree": "_draw_file_tree(rect: Rect2) -> void:",
+			"_draw_memory_archive": "_draw_memory_archive(rect: Rect2) -> void:",
+			"_draw_task_board": "_draw_task_board(rect: Rect2) -> void:",
+			"_draw_test_console": "_draw_test_console(rect: Rect2) -> void:",
+			"_draw_workbench": "_draw_workbench(rect: Rect2) -> void:",
+			"_move_bot_for_tool": "_move_bot_for_tool(tool_name: String) -> void:",
+			"_on_approval_needed": "_on_approval_needed(bot_id: String, context: String) -> void:",
+			"_on_patch_plan_created": "_on_patch_plan_created(plan_id: String, status: String) -> void:",
+			"_on_task_state_changed": "_on_task_state_changed(task_id_param: String, status: String) -> void:",
+			"_on_tool_called": "_on_tool_called(bot_id: String, tool_name: String) -> void:",
+			"_on_validation_complete": "_on_validation_complete(passed: bool, summary: String) -> void:",
+			"_process": "_process(delta: float) -> void:",
+			"_pulse": "_pulse(base_color: Color) -> Color:",
+			"_ready": "_ready() -> void:",
+			"_widget_base": "_widget_base(rect: Rect2, label: String, dot_color: Color) -> void:",
+			"set_bot": "set_bot(b: Node2D) -> void:",
+			"setup": "setup(bot_id: String, room_size: Vector2, accent: Color) -> void:"
+		},
+		"risk": "low",
+		"role": "In-world visualization object"
+	}
+}

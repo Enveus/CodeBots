@@ -1,0 +1,15 @@
+{
+	"applied_at": 0.0,
+	"approval_status": "pending",
+	"approved_by": "",
+	"created_at": 1779467419.687,
+	"created_by": "The Overseer",
+	"files": [],
+	"id": "patch-plan-20260522-113019",
+	"intent": "1) Make the Overseer Office default to red instead of blue. 2) Make all office (bot) colors configurable via the Bot Settings dialog by adding a color picker UI and a GameData persistence function.",
+	"reject_reason": "",
+	"risk": "medium",
+	"rollback": "Restore from .codebots/backups/ auto-backups.",
+	"tests": [],
+	"title": "Overseer red + configurable office colors,https://aistudio.google.com/app/apps/drive/1PMHk3HNTn1k2VjBhZdYWGunlz2mu8t7L?showPreview=true&showAssistant=true&fullscreenApplet=true,risk:medium,tests:[]files:[{path:scripts/Main.gd,operation:edit,risk:low},{path:scripts/GameData.gd,operation:edit,risk:low},{path:scripts/dialogs/BotSettingsDialog.gd,operation:edit,risk:medium}]))"
+}

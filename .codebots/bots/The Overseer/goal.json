@@ -1,0 +1,33 @@
+{
+	"created_ts": 1779467383.027,
+	"objective": "Make the Overseer Office red instead of blue, and make all office colors configurable via the Bot Settings dialog.",
+	"status": "active",
+	"steps": [
+		{
+			"done": true,
+			"note": "Identified all code locations. Overseer default color is in Main.gd line 313. Worker color persistence is in GameData.gd. Bot settings UI is in BotSettingsDialog.gd. Also found Room.gd reads worker_data[\"color\"] and Station.gd rebuilds rooms when GameData.data_changed fires.",
+			"text": "Change Overseer default color to red in Main.gd"
+		},
+		{
+			"done": true,
+			"note": "update_worker_color() already existed in GameData.gd with save_data() + data_changed.emit() — no change needed. Step was already satisfied (persist color + trigger room rebuild via Station._rebuild connected to GameData.data_changed).",
+			"text": "Add update_worker_color() to GameData.gd that persists color and triggers room rebuild"
+		},
+		{
+			"done": true,
+			"note": "Color picker UI already existed in _build() (lines 164-168). I added loading the current worker color into _color_btn.color in show_for_bot().",
+			"text": "Add color picker UI to BotSettingsDialog.gd"
+		},
+		{
+			"done": true,
+			"note": "Added GameData.update_worker_color() call in _save() using _color_btn.color.to_html(false) to persist the chosen color and trigger room rebuild via data_changed.",
+			"text": "Wire BotSettingsDialog save to update worker color"
+		},
+		{
+			"done": false,
+			"note": "",
+			"text": "Verify changes are consistent and complete"
+		}
+	],
+	"updated_ts": 1779469544.01
+}

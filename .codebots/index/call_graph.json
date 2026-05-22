@@ -1,0 +1,2727 @@
+{
+	"\" + mark + \" \" +": [
+		"scripts/self/GoalLog.gd"
+	],
+	"\" + str": [
+		"scripts/tools/GoalOps.gd"
+	],
+	"\" in stripped and \"": [
+		"scripts/tools/CodeIndex.gd"
+	],
+	"\", \"!\", \"?\", \":\", \";\", \"": [
+		"scripts/self/MemoryStream.gd"
+	],
+	"\", \"chat_icon\": \"ℹ️\", \"chat_msg\": \"get_file_info:": [
+		"scripts/tools/FileOps.gd"
+	],
+	"\", \"chat_icon\": \"✏️\", \"chat_msg\": \"write_file:": [
+		"scripts/tools/FileOps.gd"
+	],
+	"\", \"chat_icon\": \"✏️\", \"chat_msg\": \"write_file: \" + rel + \"": [
+		"scripts/tools/FileOps.gd"
+	],
+	"\", \"chat_icon\": \"🎭\", \"chat_msg\": \"assign_bot_role:": [
+		"scripts/agent/BotRoleManager.gd"
+	],
+	"\", \"chat_icon\": \"🎯\", \"chat_msg\": \"update_goals: \" + str": [
+		"scripts/tools/MemoryOps.gd"
+	],
+	"\", \"chat_icon\": \"💀\", \"chat_msg\": \"log_failure:": [
+		"scripts/tools/MemoryOps.gd"
+	],
+	"\", \"chat_icon\": \"💀\", \"chat_msg\": \"log_failure: saved": [
+		"scripts/tools/MemoryOps.gd"
+	],
+	"\", \"chat_icon\": \"💾\", \"chat_msg\": \"list_backups:": [
+		"scripts/tools/FileOps.gd"
+	],
+	"\", \"chat_icon\": \"💾\", \"chat_msg\": \"restore_backup:": [
+		"scripts/tools/FileOps.gd"
+	],
+	"\", \"chat_icon\": \"📁\", \"chat_msg\": \"create_directory:": [
+		"scripts/tools/FileOps.gd"
+	],
+	"\", \"chat_icon\": \"📁\", \"chat_msg\": \"create_directory: \" + rel + \"": [
+		"scripts/tools/FileOps.gd"
+	],
+	"\", \"chat_icon\": \"📄\", \"chat_msg\": \"get_file_summary:": [
+		"scripts/tools/CodeIndex.gd"
+	],
+	"\", \"chat_icon\": \"📄\", \"chat_msg\": \"read_file:": [
+		"scripts/tools/FileOps.gd"
+	],
+	"\", \"chat_icon\": \"📄\", \"chat_msg\": \"read_file: \" + rel + \"": [
+		"scripts/tools/FileOps.gd"
+	],
+	"\", \"chat_icon\": \"📄\", \"chat_msg\": \"read_file_range:": [
+		"scripts/tools/FileOps.gd"
+	],
+	"\", \"chat_icon\": \"📄\", \"chat_msg\": \"read_file_range: \" + rel + \"": [
+		"scripts/tools/FileOps.gd"
+	],
+	"\", \"chat_icon\": \"📝\", \"chat_msg\": \"rename_file:": [
+		"scripts/tools/FileOps.gd"
+	],
+	"\", \"chat_icon\": \"📝\", \"chat_msg\": \"write_bot_note:": [
+		"scripts/tools/MemoryOps.gd"
+	],
+	"\", \"chat_icon\": \"📝\", \"chat_msg\": \"write_bot_note: saved": [
+		"scripts/tools/MemoryOps.gd"
+	],
+	"\", \"chat_icon\": \"📨\", \"chat_msg\": \"delegate_task:": [
+		"scripts/agent/DelegationProtocol.gd"
+	],
+	"\", \"chat_icon\": \"📨\", \"chat_msg\": \"send_to_bot:": [
+		"scripts/BotToolExecutor.gd"
+	],
+	"\", \"chat_icon\": \"📨\", \"chat_msg\": \"send_to_bot: \" + target + \"": [
+		"scripts/BotToolExecutor.gd"
+	],
+	"\", \"chat_icon\": \"🔀\", \"chat_msg\": \"git_diff:": [
+		"scripts/tools/GitOps.gd"
+	],
+	"\", \"chat_icon\": \"🔀\", \"chat_msg\": \"git_log:": [
+		"scripts/tools/GitOps.gd"
+	],
+	"\", \"chat_icon\": \"🔀\", \"chat_msg\": \"git_show:": [
+		"scripts/tools/GitOps.gd"
+	],
+	"\", \"chat_icon\": \"🔀\", \"chat_msg\": \"git_status:": [
+		"scripts/tools/GitOps.gd"
+	],
+	"\", \"chat_icon\": \"🔍\", \"chat_msg\": \"query_batch:": [
+		"scripts/tools/CodeIndex.gd"
+	],
+	"\", \"chat_icon\": \"🔍\", \"chat_msg\": \"query_code_index:": [
+		"scripts/tools/CodeIndex.gd"
+	],
+	"\", \"chat_icon\": \"🔍\", \"chat_msg\": \"search_files:": [
+		"scripts/tools/FileOps.gd"
+	],
+	"\", \"chat_icon\": \"🔎\", \"chat_msg\": \"find_symbol:": [
+		"scripts/tools/CodeIndex.gd"
+	],
+	"\", \"chat_icon\": \"🔗\", \"chat_msg\": \"find_callers:": [
+		"scripts/tools/CodeIndex.gd"
+	],
+	"\", \"chat_icon\": \"🔣\", \"chat_msg\": \"list_functions:": [
+		"scripts/tools/ProjectAnalyzer.gd"
+	],
+	"\", \"chat_icon\": \"🔣\", \"chat_msg\": \"list_symbols:": [
+		"scripts/tools/ProjectAnalyzer.gd"
+	],
+	"\", \"chat_icon\": \"🔧\", \"chat_msg\": \"find_tool_owner:": [
+		"scripts/tools/CodeIndex.gd"
+	],
+	"\", \"chat_icon\": \"🔭\", \"chat_msg\": \"propose_patch:": [
+		"scripts/tools/FileOps.gd"
+	],
+	"\", \"chat_icon\": \"🔭\", \"chat_msg\": \"propose_patch: \" + rel + \"": [
+		"scripts/tools/FileOps.gd"
+	],
+	"\", \"chat_icon\": \"🗑️\", \"chat_msg\": \"delete: \" + rel + \"": [
+		"scripts/tools/FileOps.gd"
+	],
+	"\", \"chat_icon\": \"🗑️\", \"chat_msg\": \"delete_file:": [
+		"scripts/tools/FileOps.gd"
+	],
+	"\", \"chat_icon\": \"🗑️\", \"chat_msg\": \"delete_file: \" + rel + \"": [
+		"scripts/tools/FileOps.gd"
+	],
+	"\", \"chat_icon\": \"🧠\", \"chat_msg\": \"memory_delete:": [
+		"scripts/memory/StructuredMemoryStore.gd"
+	],
+	"\", \"chat_icon\": \"🧠\", \"chat_msg\": \"memory_update:": [
+		"scripts/memory/StructuredMemoryStore.gd"
+	],
+	"\", \"chat_icon\": \"🧠\", \"chat_msg\": \"memory_write:": [
+		"scripts/memory/StructuredMemoryStore.gd"
+	],
+	"\", \"chat_icon\": \"🧠\", \"chat_msg\": \"write_project_memory:": [
+		"scripts/BotToolExecutor.gd"
+	],
+	"\", \"chat_icon\": \"🧠\", \"chat_msg\": \"write_project_memory_entry:": [
+		"scripts/memory/ProjectMemoryStore.gd"
+	],
+	"\", \"chat_icon\": \"🩹\", \"chat_msg\": \"apply_patch:": [
+		"scripts/tools/FileOps.gd"
+	],
+	"\", \"chat_icon\": \"🩹\", \"chat_msg\": \"apply_patch: \" + rel + \"": [
+		"scripts/tools/FileOps.gd"
+	],
+	"\", \"chat_icon\": \"🪪\", \"chat_msg\": \"update_persona: \" + str": [
+		"scripts/tools/MemoryOps.gd"
+	],
+	"\", y, Color": [
+		"scripts/dialogs/SettingsDialog.gd"
+	],
+	"'ToolPlugin') or wrap with slashes for regex": [
+		"scripts/tools/defs/CodeIndexToolDefs.gd",
+		"scripts/tools/plugins/FindImplementationsTool.gd"
+	],
+	"+\" + str": [
+		"scripts/tools/ProjectManifest.gd"
+	],
+	"0 + float": [
+		"scripts/Room.gd",
+		"scripts/world/WorldObjects.gd"
+	],
+	"0 -": [
+		"scripts/world/WorldObjects.gd"
+	],
+	"0 else \"\") + str": [
+		"scripts/BotSessionController.gd"
+	],
+	"0) as float) <": [
+		"scripts/agent/DelegationProtocol.gd"
+	],
+	"0) as float) >": [
+		"scripts/memory/ProjectMemoryStore.gd"
+	],
+	"0)) + \" KB, \" + str": [
+		"scripts/tools/ProjectAnalyzer.gd"
+	],
+	"0)) < float": [
+		"scripts/self/MemoryStream.gd"
+	],
+	"0)) > float": [
+		"scripts/self/MemoryStream.gd"
+	],
+	"0), Vector3": [
+		"scripts/BreakRoom.gd",
+		"scripts/Room.gd"
+	],
+	"0, -cos": [
+		"scripts/Main.gd"
+	],
+	"0, -sin": [
+		"scripts/Main.gd"
+	],
+	"0, Color": [
+		"scripts/Main.gd"
+	],
+	"0, offset_z + float": [
+		"scripts/Station.gd"
+	],
+	"0, randf_range": [
+		"scripts/Bot.gd"
+	],
+	"005, tz), Vector3": [
+		"scripts/BreakRoom.gd",
+		"scripts/Room.gd"
+	],
+	"01, float": [
+		"scripts/Station.gd"
+	],
+	"012, WALL_T), Color": [
+		"scripts/BreakRoom.gd"
+	],
+	"015, WALL_T), Color": [
+		"scripts/Room.gd"
+	],
+	"025 + float": [
+		"scripts/BreakRoom.gd"
+	],
+	"03), Color": [
+		"scripts/Room.gd"
+	],
+	"04), Color": [
+		"scripts/Room.gd"
+	],
+	"05 + float": [
+		"scripts/Room.gd"
+	],
+	"05), Vector3": [
+		"scripts/BreakRoom.gd",
+		"scripts/Room.gd"
+	],
+	"08 + float": [
+		"scripts/BreakRoom.gd"
+	],
+	"08), Vector3": [
+		"scripts/BreakRoom.gd",
+		"scripts/Room.gd"
+	],
+	"1 + lz), Vector3": [
+		"scripts/BreakRoom.gd"
+	],
+	"1), Vector3": [
+		"scripts/BreakRoom.gd",
+		"scripts/Room.gd"
+	],
+	"12 + float": [
+		"scripts/Room.gd"
+	],
+	"15), Vector3": [
+		"scripts/BreakRoom.gd"
+	],
+	"18 + float": [
+		"scripts/Room.gd"
+	],
+	"18), Vector3": [
+		"scripts/BreakRoom.gd"
+	],
+	"1f KB\" %": [
+		"scripts/tools/FileOps.gd"
+	],
+	"1f\" %": [
+		"scripts/tools/ProjectAnalyzer.gd"
+	],
+	"1fKB\" %": [
+		"scripts/tools/ProjectManifest.gd"
+	],
+	"1fMB\" %": [
+		"scripts/tools/ProjectManifest.gd"
+	],
+	"1fh ago\" %": [
+		"scripts/BotPanel.gd"
+	],
+	"1fk\" %": [
+		"scripts/BotPanel.gd",
+		"scripts/BotSessionController.gd"
+	],
+	"2 units from each wall": [
+		"scripts/Bot.gd"
+	],
+	"22 + float": [
+		"scripts/Room.gd"
+	],
+	"25 + float": [
+		"scripts/BreakRoom.gd"
+	],
+	"27 + float": [
+		"scripts/BreakRoom.gd"
+	],
+	"28 + float": [
+		"scripts/BreakRoom.gd",
+		"scripts/Room.gd"
+	],
+	"28), Vector3": [
+		"scripts/BreakRoom.gd"
+	],
+	"3 + float": [
+		"scripts/BreakRoom.gd",
+		"scripts/Room.gd"
+	],
+	"3, D), Color": [
+		"scripts/BreakRoom.gd",
+		"scripts/Room.gd"
+	],
+	"32), Vector3": [
+		"scripts/BreakRoom.gd"
+	],
+	"34), Color": [
+		"scripts/Room.gd"
+	],
+	"36), Vector3": [
+		"scripts/Room.gd"
+	],
+	"38 + float": [
+		"scripts/BreakRoom.gd"
+	],
+	"38), Vector3": [
+		"scripts/BreakRoom.gd"
+	],
+	"4 *": [
+		"scripts/Bot.gd"
+	],
+	"4 + float": [
+		"scripts/Room.gd"
+	],
+	"42, pod_z), Vector3": [
+		"scripts/BreakRoom.gd"
+	],
+	"5), Vector3": [
+		"scripts/BreakRoom.gd",
+		"scripts/Room.gd"
+	],
+	"5, WALL_T), Color": [
+		"scripts/BreakRoom.gd"
+	],
+	"55, WALL_T), Color": [
+		"scripts/Room.gd"
+	],
+	"7 else Color": [
+		"scripts/BreakRoom.gd"
+	],
+	"76 / float": [
+		"scripts/BreakRoom.gd"
+	],
+	"8 + float": [
+		"scripts/BreakRoom.gd"
+	],
+	"8 / float": [
+		"scripts/Room.gd"
+	],
+	"9 that becomes": [
+		"scripts/Bot.gd"
+	],
+	"BLOCKED:         return Color": [
+		"scripts/GameManager.gd"
+	],
+	"ERROR:           return Color": [
+		"scripts/GameManager.gd"
+	],
+	"IDLE:            return Color": [
+		"scripts/GameManager.gd"
+	],
+	"INSPECTING:      return Color": [
+		"scripts/GameManager.gd"
+	],
+	"Keyed by model ID prefix": [
+		"scripts/tools/ModelProfiles.gd"
+	],
+	"Most small changes": [
+		"scripts/BotSessionController.gd"
+	],
+	"Next: \" +": [
+		"scripts/self/GoalLog.gd"
+	],
+	"OFFLINE:         return Color": [
+		"scripts/GameManager.gd"
+	],
+	"On stream_done the line is committed; on chat_append": [
+		"scripts/BotPanel.gd"
+	],
+	"PATCHING:        return Color": [
+		"scripts/GameManager.gd"
+	],
+	"PLANNING:        return Color": [
+		"scripts/GameManager.gd"
+	],
+	"Path safety: re-validate paths before any FileOps call": [
+		"scripts/tools/WriteGate.gd"
+	],
+	"Path-bound dependencies": [
+		"scripts/tools/ToolPolicy.gd"
+	],
+	"REFLECTING:      return Color": [
+		"scripts/GameManager.gd"
+	],
+	"Replaces HTTPRequest": [
+		"scripts/StreamingChatClient.gd"
+	],
+	"Results return as tool messages": [
+		"scripts/BotSessionController.gd"
+	],
+	"Retrieval ranks records by a blend of relevance": [
+		"scripts/self/MemoryStream.gd"
+	],
+	"Returns file path": [
+		"scripts/tools/defs/CodeIndexToolDefs.gd"
+	],
+	"Returns who calls `symbol` and": [
+		"scripts/tools/plugins/GetCallGraphTool.gd"
+	],
+	"SUMMARIZING:     return Color": [
+		"scripts/GameManager.gd"
+	],
+	"Supports plain substring": [
+		"scripts/tools/plugins/FindImplementationsTool.gd"
+	],
+	"THINKING:        return Color": [
+		"scripts/GameManager.gd"
+	],
+	"Tokenized fuzzy match by default": [
+		"scripts/tools/defs/CodeIndexToolDefs.gd"
+	],
+	"Unlike write_bot_note": [
+		"scripts/tools/defs/MemoryToolDefs.gd"
+	],
+	"Use plain substring": [
+		"scripts/tools/defs/CodeIndexToolDefs.gd",
+		"scripts/tools/plugins/FindImplementationsTool.gd"
+	],
+	"VERIFYING:       return Color": [
+		"scripts/GameManager.gd"
+	],
+	"WAITING_APPROVAL: return Color": [
+		"scripts/GameManager.gd"
+	],
+	"WORKING:         return Color": [
+		"scripts/GameManager.gd"
+	],
+	"We approximate using the existing call_graph": [
+		"scripts/tools/plugins/GetCallGraphTool.gd"
+	],
+	"ZERO, size), Color": [
+		"scripts/BotPreview.gd"
+	],
+	"[truncated at \" + str": [
+		"scripts/tools/FileOps.gd"
+	],
+	"\\nFiles indexed: \" + str": [
+		"scripts/tools/CodeIndex.gd"
+	],
+	"_from_dict": [
+		"scripts/self/BotSelf.gd",
+		"scripts/self/GoalLog.gd"
+	],
+	"_is_cache_valid": [
+		"scripts/BotToolExecutor.gd"
+	],
+	"_load_entries": [
+		"scripts/memory/MemorySearch.gd"
+	],
+	"_load_or_cache": [
+		"scripts/tools/plugins/FindImplementationsTool.gd",
+		"scripts/tools/plugins/GetCallGraphTool.gd",
+		"scripts/tools/plugins/SummarizeArchitectureTool.gd"
+	],
+	"_process_queued_messages": [
+		"scripts/AutonomousController.gd"
+	],
+	"_self_path": [
+		"scripts/self/BotSelf.gd"
+	],
+	"add_child": [
+		"scripts/Bot.gd",
+		"scripts/BotPanel.gd",
+		"scripts/BreakRoom.gd",
+		"scripts/DebugOverlay.gd",
+		"scripts/dialogs/AddProjectDialog.gd",
+		"scripts/dialogs/BotSettingsDialog.gd",
+		"scripts/dialogs/CharacterSelect.gd",
+		"scripts/dialogs/RoomDetailsDialog.gd",
+		"scripts/dialogs/SettingsDialog.gd",
+		"scripts/dialogs/WriteConfirmDialog.gd",
+		"scripts/Main.gd",
+		"scripts/Room.gd"
+	],
+	"add_item": [
+		"scripts/dialogs/AddProjectDialog.gd"
+	],
+	"add_project": [
+		"scripts/dialogs/AddProjectDialog.gd"
+	],
+	"add_theme_color_override": [
+		"scripts/BotPanel.gd",
+		"scripts/DebugOverlay.gd",
+		"scripts/dialogs/AddProjectDialog.gd",
+		"scripts/dialogs/BotSettingsDialog.gd",
+		"scripts/dialogs/CharacterSelect.gd",
+		"scripts/dialogs/RoomDetailsDialog.gd",
+		"scripts/dialogs/SettingsDialog.gd",
+		"scripts/dialogs/WriteConfirmDialog.gd",
+		"scripts/Main.gd",
+		"scripts/UITheme.gd"
+	],
+	"add_theme_font_size_override": [
+		"scripts/BotPanel.gd",
+		"scripts/DebugOverlay.gd",
+		"scripts/dialogs/AddProjectDialog.gd",
+		"scripts/dialogs/BotSettingsDialog.gd",
+		"scripts/dialogs/CharacterSelect.gd",
+		"scripts/dialogs/RoomDetailsDialog.gd",
+		"scripts/dialogs/SettingsDialog.gd",
+		"scripts/dialogs/WriteConfirmDialog.gd",
+		"scripts/Main.gd"
+	],
+	"add_theme_stylebox_override": [
+		"scripts/BotPanel.gd",
+		"scripts/DebugOverlay.gd",
+		"scripts/dialogs/CharacterSelect.gd",
+		"scripts/UITheme.gd"
+	],
+	"add_worker": [
+		"scripts/dialogs/AddProjectDialog.gd",
+		"scripts/Main.gd"
+	],
+	"adjust": [
+		"scripts/self/SelfModel.gd"
+	],
+	"adjust_drive": [
+		"scripts/BotSessionController.gd"
+	],
+	"albedo_color = Color": [
+		"scripts/Bot.gd",
+		"scripts/BreakRoom.gd",
+		"scripts/Main.gd",
+		"scripts/Station.gd"
+	],
+	"allowed_modes": [
+		"scripts/tools/ToolRegistry.gd"
+	],
+	"ambient_light_color = Color": [
+		"scripts/Main.gd"
+	],
+	"append": [
+		"scripts/agent/BotRoleManager.gd",
+		"scripts/agent/DelegationProtocol.gd",
+		"scripts/BotPanel.gd",
+		"scripts/BotSessionController.gd",
+		"scripts/BreakRoom.gd",
+		"scripts/DebugOverlay.gd",
+		"scripts/dialogs/CharacterSelect.gd",
+		"scripts/GameData.gd",
+		"scripts/GameManager.gd",
+		"scripts/memory/KeywordIndex.gd",
+		"scripts/memory/MemorySearch.gd",
+		"scripts/memory/ProjectMemoryStore.gd",
+		"scripts/memory/StructuredMemoryStore.gd",
+		"scripts/MessageBus.gd",
+		"scripts/ModelPicker.gd",
+		"scripts/Room.gd",
+		"scripts/self/GoalLog.gd",
+		"scripts/self/MemoryStream.gd",
+		"scripts/self/SelfModel.gd",
+		"scripts/Station.gd",
+		"scripts/StreamingChatClient.gd",
+		"scripts/tools/CodeIndex.gd",
+		"scripts/tools/DebugLogOps.gd",
+		"scripts/tools/FileOps.gd",
+		"scripts/tools/MemoryOps.gd",
+		"scripts/tools/plugins/FindImplementationsTool.gd",
+		"scripts/tools/plugins/GetCallGraphTool.gd",
+		"scripts/tools/plugins/SummarizeArchitectureTool.gd",
+		"scripts/tools/ProjectAnalyzer.gd",
+		"scripts/tools/ProjectManifest.gd",
+		"scripts/tools/ReplayTests.gd",
+		"scripts/tools/SessionLogger.gd",
+		"scripts/tools/SessionReplayConverter.gd",
+		"scripts/tools/TaskQueueOps.gd",
+		"scripts/tools/ToolCallNormalizer.gd",
+		"scripts/tools/ToolContext.gd",
+		"scripts/tools/ToolRegistry.gd",
+		"scripts/verification/GDScriptStaticCheck.gd",
+		"scripts/verification/ReplayTestRunner.gd",
+		"scripts/verification/ToolRegistryCheck.gd",
+		"scripts/verification/VerificationRunner.gd",
+		"scripts/world/WorldObjects.gd"
+	],
+	"append_array": [
+		"scripts/BotSessionController.gd",
+		"scripts/memory/KeywordIndex.gd",
+		"scripts/memory/MemorySearch.gd",
+		"scripts/memory/ProjectMemoryStore.gd",
+		"scripts/tools/GitOps.gd",
+		"scripts/tools/ToolDefinitions.gd"
+	],
+	"apply_global_font": [
+		"scripts/Main.gd"
+	],
+	"apply_idle_decay": [
+		"scripts/self/SelfModel.gd"
+	],
+	"apply_session_outcome": [
+		"scripts/BotSessionController.gd"
+	],
+	"assign_worker_to_overseer": [
+		"scripts/Main.gd"
+	],
+	"background_color = Color": [
+		"scripts/Main.gd"
+	],
+	"begin_session": [
+		"scripts/BotSessionController.gd"
+	],
+	"begins_with": [
+		"scripts/BotPanel.gd",
+		"scripts/BotSessionController.gd",
+		"scripts/StreamingChatClient.gd",
+		"scripts/tools/CodeIndex.gd",
+		"scripts/tools/FileOps.gd",
+		"scripts/tools/ModelProfiles.gd",
+		"scripts/tools/PathSafety.gd",
+		"scripts/tools/plugins/FindImplementationsTool.gd",
+		"scripts/tools/plugins/SummarizeArchitectureTool.gd",
+		"scripts/tools/ProjectAnalyzer.gd",
+		"scripts/tools/ProjectManifest.gd",
+		"scripts/tools/SessionReplayConverter.gd",
+		"scripts/tools/TaskQueueOps.gd",
+		"scripts/tools/ToolContext.gd",
+		"scripts/tools/WriteGate.gd",
+		"scripts/verification/GDScriptStaticCheck.gd",
+		"scripts/verification/ReplayTestRunner.gd"
+	],
+	"bg_color = Color": [
+		"scripts/BotPanel.gd",
+		"scripts/DebugOverlay.gd",
+		"scripts/dialogs/CharacterSelect.gd",
+		"scripts/UITheme.gd"
+	],
+	"bg_color = _health_color": [
+		"scripts/BotPanel.gd"
+	],
+	"bind": [
+		"scripts/BotSessionController.gd",
+		"scripts/DebugOverlay.gd",
+		"scripts/dialogs/CharacterSelect.gd",
+		"scripts/ModelPicker.gd"
+	],
+	"border_color = Color": [
+		"scripts/BotPanel.gd"
+	],
+	"bot_color = Color": [
+		"scripts/dialogs/CharacterSelect.gd"
+	],
+	"build": [
+		"scripts/memory/StructuredMemoryStore.gd"
+	],
+	"build_self_block": [
+		"scripts/BotSessionController.gd"
+	],
+	"call": [
+		"scripts/Main.gd",
+		"scripts/tools/CodeIndex.gd",
+		"scripts/tools/DispatchRouter.gd",
+		"scripts/world/WorldObjects.gd"
+	],
+	"call_deferred": [
+		"scripts/DebugOverlay.gd",
+		"scripts/HotReload.gd"
+	],
+	"capitalize": [
+		"scripts/BotPanel.gd"
+	],
+	"check": [
+		"scripts/BotToolExecutor.gd",
+		"scripts/tools/ReplayTests.gd",
+		"scripts/tools/SessionReplayConverter.gd"
+	],
+	"check_duplicate_class_names": [
+		"scripts/verification/VerificationRunner.gd"
+	],
+	"check_index_exists": [
+		"scripts/verification/VerificationRunner.gd"
+	],
+	"check_mode_exposure": [
+		"scripts/verification/VerificationRunner.gd"
+	],
+	"check_tool_registry": [
+		"scripts/verification/VerificationRunner.gd"
+	],
+	"classify_request_mode": [
+		"scripts/tools/ReplayTests.gd"
+	],
+	"clear": [
+		"scripts/BotSessionController.gd",
+		"scripts/dialogs/AddProjectDialog.gd",
+		"scripts/dialogs/CharacterSelect.gd",
+		"scripts/GameManager.gd",
+		"scripts/HotReload.gd",
+		"scripts/ModelPicker.gd",
+		"scripts/Station.gd",
+		"scripts/StreamingChatClient.gd",
+		"scripts/tools/ToolContext.gd"
+	],
+	"clear_bots": [
+		"scripts/Main.gd"
+	],
+	"clear_session_mode": [
+		"scripts/BotPanel.gd"
+	],
+	"client": [
+		"scripts/StreamingChatClient.gd"
+	],
+	"close": [
+		"scripts/agent/BotRoleManager.gd",
+		"scripts/agent/DelegationProtocol.gd",
+		"scripts/BotSessionController.gd",
+		"scripts/BotToolExecutor.gd",
+		"scripts/GameData.gd",
+		"scripts/memory/ProjectMemoryStore.gd",
+		"scripts/memory/StructuredMemoryStore.gd",
+		"scripts/self/BotSelf.gd",
+		"scripts/self/GoalLog.gd",
+		"scripts/self/MemoryStream.gd",
+		"scripts/StreamingChatClient.gd",
+		"scripts/tools/CodeIndex.gd",
+		"scripts/tools/FileOps.gd",
+		"scripts/tools/MemoryOps.gd",
+		"scripts/tools/plugins/SummarizeArchitectureTool.gd",
+		"scripts/tools/ProjectAnalyzer.gd",
+		"scripts/tools/ProjectManifest.gd",
+		"scripts/tools/ReplayTests.gd",
+		"scripts/tools/SessionLogger.gd",
+		"scripts/tools/SessionReplayConverter.gd",
+		"scripts/tools/TaskQueueOps.gd",
+		"scripts/verification/GDScriptStaticCheck.gd",
+		"scripts/verification/ToolRegistryCheck.gd"
+	],
+	"color    = Color": [
+		"scripts/dialogs/RoomDetailsDialog.gd"
+	],
+	"color = Color": [
+		"scripts/BotPanel.gd",
+		"scripts/DebugOverlay.gd",
+		"scripts/dialogs/AddProjectDialog.gd",
+		"scripts/dialogs/BotSettingsDialog.gd",
+		"scripts/dialogs/CharacterSelect.gd",
+		"scripts/dialogs/RoomDetailsDialog.gd",
+		"scripts/dialogs/SettingsDialog.gd",
+		"scripts/dialogs/WriteConfirmDialog.gd",
+		"scripts/Main.gd"
+	],
+	"compact=true": [
+		"scripts/tools/defs/CoordinationToolDefs.gd"
+	],
+	"compile": [
+		"scripts/tools/CodeIndex.gd",
+		"scripts/tools/plugins/FindImplementationsTool.gd"
+	],
+	"complete_step": [
+		"scripts/tools/GoalOps.gd"
+	],
+	"confirm_write": [
+		"scripts/BotPanel.gd"
+	],
+	"connect": [
+		"scripts/AutonomousController.gd",
+		"scripts/Bot.gd",
+		"scripts/BotPanel.gd",
+		"scripts/BotSessionController.gd",
+		"scripts/DebugOverlay.gd",
+		"scripts/dialogs/AddProjectDialog.gd",
+		"scripts/dialogs/BotSettingsDialog.gd",
+		"scripts/dialogs/CharacterSelect.gd",
+		"scripts/dialogs/RoomDetailsDialog.gd",
+		"scripts/dialogs/SettingsDialog.gd",
+		"scripts/dialogs/WriteConfirmDialog.gd",
+		"scripts/HotReload.gd",
+		"scripts/Main.gd",
+		"scripts/ModelPicker.gd",
+		"scripts/Room.gd",
+		"scripts/Station.gd",
+		"scripts/world/WorldObjects.gd"
+	],
+	"connect_to_host": [
+		"scripts/StreamingChatClient.gd"
+	],
+	"contains": [
+		"scripts/memory/KeywordIndex.gd",
+		"scripts/self/MemoryStream.gd",
+		"scripts/self/SelfModel.gd",
+		"scripts/tools/CodeIndex.gd",
+		"scripts/tools/FileOps.gd",
+		"scripts/tools/ModelProfiles.gd",
+		"scripts/tools/ReplayTests.gd",
+		"scripts/tools/ToolPolicy.gd",
+		"scripts/verification/ReplayTestRunner.gd"
+	],
+	"convert": [
+		"scripts/tools/ReplayTests.gd"
+	],
+	"count": [
+		"scripts/tools/FileOps.gd",
+		"scripts/tools/plugins/SummarizeArchitectureTool.gd",
+		"scripts/tools/ProjectAnalyzer.gd"
+	],
+	"current_bot": [
+		"scripts/AutonomousController.gd"
+	],
+	"current_is_dir": [
+		"scripts/tools/CodeIndex.gd",
+		"scripts/tools/FileOps.gd",
+		"scripts/tools/ProjectAnalyzer.gd",
+		"scripts/tools/ProjectManifest.gd",
+		"scripts/tools/ReplayTests.gd",
+		"scripts/tools/SessionReplayConverter.gd",
+		"scripts/verification/GDScriptStaticCheck.gd"
+	],
+	"darkened": [
+		"scripts/Bot.gd",
+		"scripts/BotPanel.gd",
+		"scripts/BotPreview.gd",
+		"scripts/BreakRoom.gd",
+		"scripts/DebugOverlay.gd",
+		"scripts/Room.gd",
+		"scripts/UITheme.gd",
+		"scripts/world/WorldObjects.gd"
+	],
+	"deselect_bot": [
+		"scripts/BotPanel.gd"
+	],
+	"detect_sentiment": [
+		"scripts/BotSessionController.gd"
+	],
+	"dir_exists_absolute": [
+		"scripts/agent/BotRoleManager.gd",
+		"scripts/agent/DelegationProtocol.gd",
+		"scripts/BotSessionController.gd",
+		"scripts/BotToolExecutor.gd",
+		"scripts/dialogs/RoomDetailsDialog.gd",
+		"scripts/GameData.gd",
+		"scripts/memory/ProjectMemoryStore.gd",
+		"scripts/memory/StructuredMemoryStore.gd",
+		"scripts/self/BotSelf.gd",
+		"scripts/self/GoalLog.gd",
+		"scripts/self/MemoryStream.gd",
+		"scripts/tools/CodeIndex.gd",
+		"scripts/tools/FileOps.gd",
+		"scripts/tools/MemoryOps.gd",
+		"scripts/tools/ProjectManifest.gd",
+		"scripts/tools/ReplayTests.gd",
+		"scripts/tools/SessionReplayConverter.gd",
+		"scripts/tools/TaskQueueOps.gd",
+		"scripts/verification/GDScriptStaticCheck.gd"
+	],
+	"disconnect": [
+		"scripts/AutonomousController.gd"
+	],
+	"dispatch": [
+		"scripts/BotToolExecutor.gd"
+	],
+	"drive_delta": [
+		"scripts/BotPanel.gd"
+	],
+	"duplicate": [
+		"scripts/BotSessionController.gd",
+		"scripts/GameManager.gd",
+		"scripts/self/BotSelf.gd",
+		"scripts/StreamingChatClient.gd",
+		"scripts/tools/ProjectAnalyzer.gd"
+	],
+	"effective_mode =": [
+		"scripts/tools/SessionReplayConverter.gd"
+	],
+	"emission = Color": [
+		"scripts/BreakRoom.gd",
+		"scripts/Main.gd",
+		"scripts/Station.gd"
+	],
+	"emission_energy_multiplier = b_pulse *": [
+		"scripts/Bot.gd"
+	],
+	"emission_energy_multiplier = ring_pulse *": [
+		"scripts/Bot.gd"
+	],
+	"emit": [
+		"scripts/BotPanel.gd",
+		"scripts/BotPreview.gd",
+		"scripts/BotSessionController.gd",
+		"scripts/dialogs/AddProjectDialog.gd",
+		"scripts/dialogs/CharacterSelect.gd",
+		"scripts/dialogs/WriteConfirmDialog.gd",
+		"scripts/GameData.gd",
+		"scripts/GameManager.gd",
+		"scripts/MessageBus.gd",
+		"scripts/StreamingChatClient.gd"
+	],
+	"emit_signal": [
+		"scripts/BotToolExecutor.gd",
+		"scripts/verification/VerificationRunner.gd"
+	],
+	"end_session": [
+		"scripts/BotSessionController.gd"
+	],
+	"ends_with": [
+		"scripts/agent/DelegationProtocol.gd",
+		"scripts/HotReload.gd",
+		"scripts/Main.gd",
+		"scripts/tools/CodeIndex.gd",
+		"scripts/tools/FileOps.gd",
+		"scripts/tools/plugins/FindImplementationsTool.gd",
+		"scripts/tools/ProjectManifest.gd",
+		"scripts/tools/ReplayTests.gd",
+		"scripts/verification/GDScriptStaticCheck.gd"
+	],
+	"ensure_index_fresh": [
+		"scripts/BotSessionController.gd"
+	],
+	"ensure_overseer_office": [
+		"scripts/Main.gd"
+	],
+	"eof_reached": [
+		"scripts/self/MemoryStream.gd",
+		"scripts/tools/FileOps.gd",
+		"scripts/tools/plugins/SummarizeArchitectureTool.gd",
+		"scripts/tools/ProjectAnalyzer.gd",
+		"scripts/tools/ProjectManifest.gd",
+		"scripts/tools/SessionReplayConverter.gd"
+	],
+	"erase": [
+		"scripts/AutonomousController.gd",
+		"scripts/BotPanel.gd",
+		"scripts/MessageBus.gd"
+	],
+	"estimate_tokens": [
+		"scripts/BotSessionController.gd"
+	],
+	"execute": [
+		"scripts/tools/GitOps.gd",
+		"scripts/tools/ToolRegistry.gd"
+	],
+	"execute_delete_confirmed": [
+		"scripts/BotSessionController.gd",
+		"scripts/BotToolExecutor.gd",
+		"scripts/tools/WriteGate.gd"
+	],
+	"execute_rename_confirmed": [
+		"scripts/BotSessionController.gd",
+		"scripts/BotToolExecutor.gd",
+		"scripts/tools/WriteGate.gd"
+	],
+	"execute_tool": [
+		"scripts/BotSessionController.gd"
+	],
+	"execute_write_confirmed": [
+		"scripts/BotSessionController.gd",
+		"scripts/BotToolExecutor.gd",
+		"scripts/tools/WriteGate.gd"
+	],
+	"file_exists": [
+		"scripts/agent/BotRoleManager.gd",
+		"scripts/agent/DelegationProtocol.gd",
+		"scripts/AutonomousController.gd",
+		"scripts/BotPanel.gd",
+		"scripts/BotSessionController.gd",
+		"scripts/BotToolExecutor.gd",
+		"scripts/GameData.gd",
+		"scripts/memory/ProjectMemoryStore.gd",
+		"scripts/memory/StructuredMemoryStore.gd",
+		"scripts/self/BotSelf.gd",
+		"scripts/self/GoalLog.gd",
+		"scripts/self/MemoryStream.gd",
+		"scripts/tools/CodeIndex.gd",
+		"scripts/tools/FileOps.gd",
+		"scripts/tools/MemoryOps.gd",
+		"scripts/tools/plugins/SummarizeArchitectureTool.gd",
+		"scripts/tools/ProjectAnalyzer.gd",
+		"scripts/tools/ProjectManifest.gd",
+		"scripts/tools/ReplayTests.gd",
+		"scripts/tools/SessionLogger.gd",
+		"scripts/tools/SessionReplayConverter.gd",
+		"scripts/tools/TaskQueueOps.gd",
+		"scripts/verification/GDScriptStaticCheck.gd",
+		"scripts/verification/ToolRegistryCheck.gd"
+	],
+	"filter": [
+		"scripts/MessageBus.gd",
+		"scripts/tools/ProjectAnalyzer.gd",
+		"scripts/tools/ToolPolicy.gd"
+	],
+	"filter_tools_for_mode": [
+		"scripts/BotToolExecutor.gd"
+	],
+	"find": [
+		"scripts/BotPanel.gd",
+		"scripts/StreamingChatClient.gd",
+		"scripts/tools/ToolCallNormalizer.gd"
+	],
+	"finish": [
+		"scripts/BotSessionController.gd"
+	],
+	"format_block": [
+		"scripts/tools/GoalOps.gd"
+	],
+	"format_recall": [
+		"scripts/self/SelfModel.gd"
+	],
+	"free": [
+		"scripts/Station.gd"
+	],
+	"gd file in the index": [
+		"scripts/tools/CodeIndex.gd"
+	],
+	"get": [
+		"scripts/agent/BotRoleManager.gd",
+		"scripts/agent/DelegationProtocol.gd",
+		"scripts/AutonomousController.gd",
+		"scripts/Bot.gd",
+		"scripts/BotPanel.gd",
+		"scripts/BotSessionController.gd",
+		"scripts/BotToolExecutor.gd",
+		"scripts/BreakRoom.gd",
+		"scripts/DebugOverlay.gd",
+		"scripts/dialogs/AddProjectDialog.gd",
+		"scripts/dialogs/BotSettingsDialog.gd",
+		"scripts/dialogs/CharacterSelect.gd",
+		"scripts/dialogs/RoomDetailsDialog.gd",
+		"scripts/dialogs/SettingsDialog.gd",
+		"scripts/dialogs/WriteConfirmDialog.gd",
+		"scripts/GameData.gd",
+		"scripts/GameManager.gd",
+		"scripts/Main.gd",
+		"scripts/memory/KeywordIndex.gd",
+		"scripts/memory/MemorySearch.gd",
+		"scripts/memory/ProjectMemoryStore.gd",
+		"scripts/memory/StructuredMemoryStore.gd",
+		"scripts/MessageBus.gd",
+		"scripts/ModelPicker.gd",
+		"scripts/Room.gd",
+		"scripts/self/BotSelf.gd",
+		"scripts/self/GoalLog.gd",
+		"scripts/self/MemoryStream.gd",
+		"scripts/self/SelfModel.gd",
+		"scripts/Station.gd",
+		"scripts/StreamingChatClient.gd",
+		"scripts/tools/CodeIndex.gd",
+		"scripts/tools/ContextCompactor.gd",
+		"scripts/tools/DebugLogOps.gd",
+		"scripts/tools/FileOps.gd",
+		"scripts/tools/GitOps.gd",
+		"scripts/tools/GoalOps.gd",
+		"scripts/tools/MemoryOps.gd",
+		"scripts/tools/ModelProfiles.gd",
+		"scripts/tools/plugins/FindImplementationsTool.gd",
+		"scripts/tools/plugins/GetCallGraphTool.gd",
+		"scripts/tools/plugins/ListSymbolsTool.gd",
+		"scripts/tools/plugins/ReadFileRangeTool.gd",
+		"scripts/tools/plugins/ReadFileTool.gd",
+		"scripts/tools/plugins/SummarizeArchitectureTool.gd",
+		"scripts/tools/ProjectAnalyzer.gd",
+		"scripts/tools/ProjectManifest.gd",
+		"scripts/tools/ReplayTests.gd",
+		"scripts/tools/SessionLogger.gd",
+		"scripts/tools/SessionReplayConverter.gd",
+		"scripts/tools/TaskQueueOps.gd",
+		"scripts/tools/ToolCallNormalizer.gd",
+		"scripts/tools/ToolContext.gd",
+		"scripts/tools/ToolPolicy.gd",
+		"scripts/tools/ToolRegistry.gd",
+		"scripts/tools/WriteGate.gd",
+		"scripts/verification/ReplayTestRunner.gd",
+		"scripts/verification/ToolRegistryCheck.gd",
+		"scripts/verification/VerificationRunner.gd"
+	],
+	"get_all": [
+		"scripts/BotToolExecutor.gd",
+		"scripts/tools/ProjectAnalyzer.gd",
+		"scripts/tools/ToolDefinitions.gd"
+	],
+	"get_allowed_tools": [
+		"scripts/tools/ToolContext.gd"
+	],
+	"get_as_text": [
+		"scripts/agent/BotRoleManager.gd",
+		"scripts/agent/DelegationProtocol.gd",
+		"scripts/BotSessionController.gd",
+		"scripts/BotToolExecutor.gd",
+		"scripts/GameData.gd",
+		"scripts/memory/ProjectMemoryStore.gd",
+		"scripts/memory/StructuredMemoryStore.gd",
+		"scripts/self/BotSelf.gd",
+		"scripts/self/GoalLog.gd",
+		"scripts/tools/CodeIndex.gd",
+		"scripts/tools/FileOps.gd",
+		"scripts/tools/MemoryOps.gd",
+		"scripts/tools/plugins/SummarizeArchitectureTool.gd",
+		"scripts/tools/ProjectAnalyzer.gd",
+		"scripts/tools/ProjectManifest.gd",
+		"scripts/tools/ReplayTests.gd",
+		"scripts/tools/SessionReplayConverter.gd",
+		"scripts/tools/TaskQueueOps.gd",
+		"scripts/verification/GDScriptStaticCheck.gd",
+		"scripts/verification/ToolRegistryCheck.gd"
+	],
+	"get_base_dir": [
+		"scripts/BotSessionController.gd",
+		"scripts/dialogs/AddProjectDialog.gd",
+		"scripts/Main.gd",
+		"scripts/self/GoalLog.gd",
+		"scripts/self/MemoryStream.gd",
+		"scripts/tools/CodeIndex.gd",
+		"scripts/tools/FileOps.gd"
+	],
+	"get_basename": [
+		"scripts/tools/FileOps.gd"
+	],
+	"get_bot_model": [
+		"scripts/BotPanel.gd",
+		"scripts/BotSessionController.gd"
+	],
+	"get_buffer": [
+		"scripts/tools/FileOps.gd"
+	],
+	"get_cache_age_seconds": [
+		"scripts/BotToolExecutor.gd"
+	],
+	"get_children": [
+		"scripts/DebugOverlay.gd"
+	],
+	"get_controller": [
+		"scripts/AutonomousController.gd"
+	],
+	"get_datetime_dict_from_system": [
+		"scripts/agent/DelegationProtocol.gd",
+		"scripts/BotToolExecutor.gd",
+		"scripts/tools/FileOps.gd",
+		"scripts/tools/MemoryOps.gd",
+		"scripts/tools/SessionLogger.gd"
+	],
+	"get_executor": [
+		"scripts/AutonomousController.gd",
+		"scripts/BotPanel.gd"
+	],
+	"get_extension": [
+		"scripts/tools/FileOps.gd",
+		"scripts/tools/ProjectAnalyzer.gd"
+	],
+	"get_file": [
+		"scripts/HotReload.gd",
+		"scripts/tools/CodeIndex.gd",
+		"scripts/tools/FileOps.gd",
+		"scripts/tools/PathSafety.gd",
+		"scripts/tools/plugins/SummarizeArchitectureTool.gd",
+		"scripts/tools/ProjectAnalyzer.gd",
+		"scripts/tools/ToolContext.gd"
+	],
+	"get_file_as_bytes": [
+		"scripts/tools/ProjectManifest.gd"
+	],
+	"get_folder_path": [
+		"scripts/AutonomousController.gd",
+		"scripts/BotSessionController.gd"
+	],
+	"get_item_text": [
+		"scripts/dialogs/AddProjectDialog.gd"
+	],
+	"get_last_prompt": [
+		"scripts/BotPanel.gd"
+	],
+	"get_length": [
+		"scripts/tools/FileOps.gd",
+		"scripts/tools/plugins/SummarizeArchitectureTool.gd",
+		"scripts/tools/ProjectAnalyzer.gd"
+	],
+	"get_line": [
+		"scripts/self/MemoryStream.gd",
+		"scripts/tools/FileOps.gd",
+		"scripts/tools/plugins/SummarizeArchitectureTool.gd",
+		"scripts/tools/ProjectAnalyzer.gd",
+		"scripts/tools/ProjectManifest.gd",
+		"scripts/tools/SessionReplayConverter.gd"
+	],
+	"get_line_count": [
+		"scripts/BotPanel.gd"
+	],
+	"get_luminance": [
+		"scripts/UITheme.gd"
+	],
+	"get_max_completion_tokens": [
+		"scripts/BotSessionController.gd"
+	],
+	"get_mode": [
+		"scripts/BotPanel.gd"
+	],
+	"get_model_limits": [
+		"scripts/BotSessionController.gd"
+	],
+	"get_modified_time": [
+		"scripts/HotReload.gd",
+		"scripts/verification/GDScriptStaticCheck.gd"
+	],
+	"get_next": [
+		"scripts/agent/DelegationProtocol.gd",
+		"scripts/HotReload.gd",
+		"scripts/tools/CodeIndex.gd",
+		"scripts/tools/FileOps.gd",
+		"scripts/tools/ProjectAnalyzer.gd",
+		"scripts/tools/ProjectManifest.gd",
+		"scripts/tools/ReplayTests.gd",
+		"scripts/tools/SessionReplayConverter.gd",
+		"scripts/verification/GDScriptStaticCheck.gd"
+	],
+	"get_nodes_in_group": [
+		"scripts/Main.gd"
+	],
+	"get_queued": [
+		"scripts/AutonomousController.gd",
+		"scripts/BotPanel.gd"
+	],
+	"get_response_code": [
+		"scripts/StreamingChatClient.gd"
+	],
+	"get_result": [
+		"scripts/BotToolExecutor.gd"
+	],
+	"get_risk_level": [
+		"scripts/BotToolExecutor.gd",
+		"scripts/tools/WriteGate.gd"
+	],
+	"get_script": [
+		"scripts/Main.gd"
+	],
+	"get_selected_model_id": [
+		"scripts/dialogs/BotSettingsDialog.gd",
+		"scripts/dialogs/CharacterSelect.gd",
+		"scripts/dialogs/SettingsDialog.gd"
+	],
+	"get_session_cost": [
+		"scripts/AutonomousController.gd"
+	],
+	"get_state_color": [
+		"scripts/BotPanel.gd"
+	],
+	"get_state_name": [
+		"scripts/BotPanel.gd",
+		"scripts/DebugOverlay.gd",
+		"scripts/tools/DebugLogOps.gd"
+	],
+	"get_status": [
+		"scripts/StreamingChatClient.gd"
+	],
+	"get_string_from_utf8": [
+		"scripts/ModelPicker.gd",
+		"scripts/StreamingChatClient.gd"
+	],
+	"get_ticks_msec": [
+		"scripts/HotReload.gd",
+		"scripts/memory/StructuredMemoryStore.gd",
+		"scripts/StreamingChatClient.gd"
+	],
+	"get_time_dict_from_system": [
+		"scripts/GameManager.gd",
+		"scripts/Main.gd"
+	],
+	"get_tool_definitions_for_mode": [
+		"scripts/BotSessionController.gd"
+	],
+	"get_unix_time_from_system": [
+		"scripts/agent/DelegationProtocol.gd",
+		"scripts/AutonomousController.gd",
+		"scripts/BotPanel.gd",
+		"scripts/BotSessionController.gd",
+		"scripts/GameData.gd",
+		"scripts/GameManager.gd",
+		"scripts/memory/ProjectMemoryStore.gd",
+		"scripts/memory/StructuredMemoryStore.gd",
+		"scripts/MessageBus.gd",
+		"scripts/self/BotSelf.gd",
+		"scripts/self/GoalLog.gd",
+		"scripts/self/MemoryStream.gd",
+		"scripts/self/SelfModel.gd",
+		"scripts/tools/CodeIndex.gd",
+		"scripts/tools/DebugLogOps.gd",
+		"scripts/tools/ProjectManifest.gd",
+		"scripts/tools/SessionLogger.gd",
+		"scripts/tools/ToolContext.gd",
+		"scripts/world/WorldObjects.gd"
+	],
+	"get_v_scroll_bar": [
+		"scripts/DebugOverlay.gd"
+	],
+	"get_visible_rect": [
+		"scripts/Main.gd"
+	],
+	"get_worker": [
+		"scripts/dialogs/RoomDetailsDialog.gd",
+		"scripts/Station.gd"
+	],
+	"global_position if is_instance_valid": [
+		"scripts/DebugOverlay.gd"
+	],
+	"globalize_path": [
+		"scripts/GameData.gd",
+		"scripts/HotReload.gd"
+	],
+	"grab_focus": [
+		"scripts/BotPanel.gd"
+	],
+	"gui_get_focus_owner": [
+		"scripts/Main.gd"
+	],
+	"handle_analyze_project": [
+		"scripts/BotToolExecutor.gd"
+	],
+	"handle_apply_patch": [
+		"scripts/BotToolExecutor.gd",
+		"scripts/tools/WriteGate.gd"
+	],
+	"handle_assign_bot_role": [
+		"scripts/BotToolExecutor.gd"
+	],
+	"handle_complete_goal_step": [
+		"scripts/BotToolExecutor.gd"
+	],
+	"handle_create_directory": [
+		"scripts/BotToolExecutor.gd",
+		"scripts/tools/WriteGate.gd"
+	],
+	"handle_delegate_task": [
+		"scripts/BotToolExecutor.gd"
+	],
+	"handle_delete_file": [
+		"scripts/BotToolExecutor.gd",
+		"scripts/tools/WriteGate.gd"
+	],
+	"handle_find_callers": [
+		"scripts/BotToolExecutor.gd"
+	],
+	"handle_find_symbol": [
+		"scripts/BotToolExecutor.gd"
+	],
+	"handle_find_tool_owner": [
+		"scripts/BotToolExecutor.gd"
+	],
+	"handle_get_ai_log": [
+		"scripts/BotToolExecutor.gd"
+	],
+	"handle_get_bot_role": [
+		"scripts/BotToolExecutor.gd"
+	],
+	"handle_get_bot_stats": [
+		"scripts/BotToolExecutor.gd"
+	],
+	"handle_get_delegation_queue": [
+		"scripts/BotToolExecutor.gd"
+	],
+	"handle_get_file_info": [
+		"scripts/BotToolExecutor.gd",
+		"scripts/tools/DispatchRouter.gd"
+	],
+	"handle_get_file_summary": [
+		"scripts/BotToolExecutor.gd"
+	],
+	"handle_get_game_log": [
+		"scripts/BotToolExecutor.gd"
+	],
+	"handle_get_known_risks": [
+		"scripts/BotToolExecutor.gd"
+	],
+	"handle_get_open_questions": [
+		"scripts/BotToolExecutor.gd"
+	],
+	"handle_get_recent_decisions": [
+		"scripts/BotToolExecutor.gd"
+	],
+	"handle_git_diff": [
+		"scripts/BotToolExecutor.gd"
+	],
+	"handle_git_log": [
+		"scripts/BotToolExecutor.gd"
+	],
+	"handle_git_show": [
+		"scripts/BotToolExecutor.gd"
+	],
+	"handle_git_status": [
+		"scripts/tools/plugins/GitStatusTool.gd"
+	],
+	"handle_list_backups": [
+		"scripts/BotToolExecutor.gd"
+	],
+	"handle_list_directory": [
+		"scripts/BotToolExecutor.gd"
+	],
+	"handle_list_functions": [
+		"scripts/BotToolExecutor.gd"
+	],
+	"handle_list_recorded_sessions": [
+		"scripts/BotToolExecutor.gd"
+	],
+	"handle_list_symbols": [
+		"scripts/tools/plugins/ListSymbolsTool.gd"
+	],
+	"handle_log_failure": [
+		"scripts/BotToolExecutor.gd"
+	],
+	"handle_memory_delete": [
+		"scripts/BotToolExecutor.gd",
+		"scripts/tools/MemoryOps.gd"
+	],
+	"handle_memory_query": [
+		"scripts/BotToolExecutor.gd",
+		"scripts/tools/MemoryOps.gd"
+	],
+	"handle_memory_update": [
+		"scripts/BotToolExecutor.gd",
+		"scripts/tools/MemoryOps.gd"
+	],
+	"handle_memory_write": [
+		"scripts/BotToolExecutor.gd",
+		"scripts/tools/MemoryOps.gd"
+	],
+	"handle_propose_patch": [
+		"scripts/BotToolExecutor.gd",
+		"scripts/tools/WriteGate.gd"
+	],
+	"handle_query_batch": [
+		"scripts/BotToolExecutor.gd"
+	],
+	"handle_query_code_index": [
+		"scripts/BotToolExecutor.gd"
+	],
+	"handle_read_bot_note": [
+		"scripts/BotToolExecutor.gd"
+	],
+	"handle_read_failures": [
+		"scripts/BotToolExecutor.gd"
+	],
+	"handle_read_file": [
+		"scripts/tools/plugins/ReadFileTool.gd"
+	],
+	"handle_read_file_range": [
+		"scripts/tools/plugins/ReadFileRangeTool.gd"
+	],
+	"handle_read_goal": [
+		"scripts/BotToolExecutor.gd"
+	],
+	"handle_read_goals": [
+		"scripts/BotToolExecutor.gd"
+	],
+	"handle_read_project_manifest": [
+		"scripts/tools/plugins/ReadProjectManifestTool.gd"
+	],
+	"handle_read_task_queue": [
+		"scripts/BotToolExecutor.gd"
+	],
+	"handle_record_session_as_replay": [
+		"scripts/BotToolExecutor.gd"
+	],
+	"handle_refresh_code_index": [
+		"scripts/BotToolExecutor.gd",
+		"scripts/tools/plugins/FindImplementationsTool.gd",
+		"scripts/tools/plugins/GetCallGraphTool.gd",
+		"scripts/tools/plugins/SummarizeArchitectureTool.gd"
+	],
+	"handle_rename_file": [
+		"scripts/BotToolExecutor.gd",
+		"scripts/tools/WriteGate.gd"
+	],
+	"handle_respond_to_delegation": [
+		"scripts/BotToolExecutor.gd"
+	],
+	"handle_restore_backup": [
+		"scripts/BotToolExecutor.gd",
+		"scripts/tools/WriteGate.gd"
+	],
+	"handle_run_replay_test": [
+		"scripts/BotToolExecutor.gd",
+		"scripts/verification/ReplayTestRunner.gd"
+	],
+	"handle_run_validation": [
+		"scripts/BotToolExecutor.gd"
+	],
+	"handle_search_files": [
+		"scripts/BotToolExecutor.gd"
+	],
+	"handle_search_project_memory": [
+		"scripts/BotToolExecutor.gd"
+	],
+	"handle_set_goal_plan": [
+		"scripts/BotToolExecutor.gd"
+	],
+	"handle_update_goals": [
+		"scripts/BotToolExecutor.gd"
+	],
+	"handle_update_persona": [
+		"scripts/BotToolExecutor.gd"
+	],
+	"handle_update_project_manifest": [
+		"scripts/BotToolExecutor.gd"
+	],
+	"handle_update_task_queue": [
+		"scripts/BotToolExecutor.gd"
+	],
+	"handle_validate_mode_exposure": [
+		"scripts/BotToolExecutor.gd"
+	],
+	"handle_validate_no_duplicate_class_names": [
+		"scripts/BotToolExecutor.gd"
+	],
+	"handle_validate_project_index": [
+		"scripts/BotToolExecutor.gd"
+	],
+	"handle_validate_tool_registry": [
+		"scripts/BotToolExecutor.gd"
+	],
+	"handle_validate_tools": [
+		"scripts/BotToolExecutor.gd"
+	],
+	"handle_write_bot_note": [
+		"scripts/BotToolExecutor.gd"
+	],
+	"handle_write_file": [
+		"scripts/BotToolExecutor.gd",
+		"scripts/tools/WriteGate.gd"
+	],
+	"handle_write_project_memory_entry": [
+		"scripts/BotToolExecutor.gd"
+	],
+	"handler_names": [
+		"scripts/tools/ProjectAnalyzer.gd"
+	],
+	"has": [
+		"scripts/agent/BotRoleManager.gd",
+		"scripts/AutonomousController.gd",
+		"scripts/BotPanel.gd",
+		"scripts/BotSessionController.gd",
+		"scripts/BotToolExecutor.gd",
+		"scripts/GameManager.gd",
+		"scripts/memory/KeywordIndex.gd",
+		"scripts/memory/MemorySearch.gd",
+		"scripts/memory/StructuredMemoryStore.gd",
+		"scripts/MessageBus.gd",
+		"scripts/self/BotSelf.gd",
+		"scripts/StreamingChatClient.gd",
+		"scripts/tools/CodeIndex.gd",
+		"scripts/tools/DebugLogOps.gd",
+		"scripts/tools/DispatchRouter.gd",
+		"scripts/tools/plugins/GetCallGraphTool.gd",
+		"scripts/tools/plugins/SummarizeArchitectureTool.gd",
+		"scripts/tools/ProjectAnalyzer.gd",
+		"scripts/tools/ToolContext.gd",
+		"scripts/tools/ToolRegistry.gd",
+		"scripts/verification/GDScriptStaticCheck.gd"
+	],
+	"has_method": [
+		"scripts/Main.gd"
+	],
+	"has_response": [
+		"scripts/StreamingChatClient.gd"
+	],
+	"has_session_baseline": [
+		"scripts/BotPanel.gd"
+	],
+	"has_signal": [
+		"scripts/world/WorldObjects.gd"
+	],
+	"has_tool": [
+		"scripts/BotToolExecutor.gd"
+	],
+	"insert": [
+		"scripts/GameData.gd"
+	],
+	"instantiate": [
+		"scripts/Bot.gd"
+	],
+	"is_autonomous_enabled": [
+		"scripts/BotPanel.gd",
+		"scripts/BotSessionController.gd"
+	],
+	"is_busy": [
+		"scripts/AutonomousController.gd",
+		"scripts/BotPanel.gd",
+		"scripts/BotSessionController.gd"
+	],
+	"is_connected": [
+		"scripts/AutonomousController.gd"
+	],
+	"is_empty": [
+		"scripts/agent/BotRoleManager.gd",
+		"scripts/agent/DelegationProtocol.gd",
+		"scripts/AutonomousController.gd",
+		"scripts/BotPanel.gd",
+		"scripts/BotSessionController.gd",
+		"scripts/BotToolExecutor.gd",
+		"scripts/DebugOverlay.gd",
+		"scripts/dialogs/AddProjectDialog.gd",
+		"scripts/dialogs/BotSettingsDialog.gd",
+		"scripts/dialogs/CharacterSelect.gd",
+		"scripts/dialogs/RoomDetailsDialog.gd",
+		"scripts/GameData.gd",
+		"scripts/Main.gd",
+		"scripts/memory/KeywordIndex.gd",
+		"scripts/memory/MemorySearch.gd",
+		"scripts/memory/ProjectMemoryStore.gd",
+		"scripts/memory/StructuredMemoryStore.gd",
+		"scripts/MessageBus.gd",
+		"scripts/ModelPicker.gd",
+		"scripts/Room.gd",
+		"scripts/self/BotSelf.gd",
+		"scripts/self/GoalLog.gd",
+		"scripts/self/MemoryStream.gd",
+		"scripts/self/SelfModel.gd",
+		"scripts/StreamingChatClient.gd",
+		"scripts/tools/CodeIndex.gd",
+		"scripts/tools/ContextCompactor.gd",
+		"scripts/tools/DebugLogOps.gd",
+		"scripts/tools/FileOps.gd",
+		"scripts/tools/GitOps.gd",
+		"scripts/tools/GoalOps.gd",
+		"scripts/tools/MemoryOps.gd",
+		"scripts/tools/PathSafety.gd",
+		"scripts/tools/plugins/FindImplementationsTool.gd",
+		"scripts/tools/plugins/GetCallGraphTool.gd",
+		"scripts/tools/plugins/ListSymbolsTool.gd",
+		"scripts/tools/plugins/ReadFileRangeTool.gd",
+		"scripts/tools/plugins/ReadFileTool.gd",
+		"scripts/tools/plugins/SummarizeArchitectureTool.gd",
+		"scripts/tools/ProjectAnalyzer.gd",
+		"scripts/tools/ProjectManifest.gd",
+		"scripts/tools/ReplayTests.gd",
+		"scripts/tools/SessionLogger.gd",
+		"scripts/tools/SessionReplayConverter.gd",
+		"scripts/tools/TaskQueueOps.gd",
+		"scripts/tools/ToolCallNormalizer.gd",
+		"scripts/tools/ToolContext.gd",
+		"scripts/tools/WriteGate.gd",
+		"scripts/verification/GDScriptStaticCheck.gd",
+		"scripts/verification/ReplayTestRunner.gd",
+		"scripts/verification/ToolRegistryCheck.gd",
+		"scripts/verification/VerificationRunner.gd",
+		"scripts/world/WorldObjects.gd"
+	],
+	"is_key_pressed": [
+		"scripts/Main.gd"
+	],
+	"is_mouse_button_pressed": [
+		"scripts/Main.gd"
+	],
+	"is_protected": [
+		"scripts/tools/FileOps.gd"
+	],
+	"is_reflection_enabled": [
+		"scripts/AutonomousController.gd"
+	],
+	"is_selected =": [
+		"scripts/dialogs/CharacterSelect.gd"
+	],
+	"join": [
+		"scripts/agent/BotRoleManager.gd",
+		"scripts/agent/DelegationProtocol.gd",
+		"scripts/BotPanel.gd",
+		"scripts/BotSessionController.gd",
+		"scripts/BotToolExecutor.gd",
+		"scripts/DebugOverlay.gd",
+		"scripts/memory/MemorySearch.gd",
+		"scripts/memory/ProjectMemoryStore.gd",
+		"scripts/memory/StructuredMemoryStore.gd",
+		"scripts/self/GoalLog.gd",
+		"scripts/self/MemoryStream.gd",
+		"scripts/self/SelfModel.gd",
+		"scripts/tools/CodeIndex.gd",
+		"scripts/tools/DebugLogOps.gd",
+		"scripts/tools/FileOps.gd",
+		"scripts/tools/MemoryOps.gd",
+		"scripts/tools/plugins/FindImplementationsTool.gd",
+		"scripts/tools/plugins/GetCallGraphTool.gd",
+		"scripts/tools/ProjectAnalyzer.gd",
+		"scripts/tools/ProjectManifest.gd",
+		"scripts/tools/ReplayTests.gd",
+		"scripts/tools/SessionLogger.gd",
+		"scripts/tools/TaskQueueOps.gd",
+		"scripts/tools/ToolCallNormalizer.gd",
+		"scripts/tools/ToolContext.gd",
+		"scripts/verification/GDScriptStaticCheck.gd",
+		"scripts/verification/ReplayTestRunner.gd",
+		"scripts/verification/ToolRegistryCheck.gd",
+		"scripts/verification/VerificationRunner.gd"
+	],
+	"json": [
+		"scripts/tools/TaskQueueOps.gd"
+	],
+	"json\") + \"": [
+		"scripts/tools/ReplayTests.gd"
+	],
+	"jsonl": [
+		"scripts/self/MemoryStream.gd"
+	],
+	"keys": [
+		"scripts/AutonomousController.gd",
+		"scripts/BotSessionController.gd",
+		"scripts/BreakRoom.gd",
+		"scripts/memory/KeywordIndex.gd",
+		"scripts/tools/CodeIndex.gd",
+		"scripts/tools/DispatchRouter.gd",
+		"scripts/tools/ToolContext.gd",
+		"scripts/tools/ToolRegistry.gd"
+	],
+	"kill": [
+		"scripts/BotPanel.gd"
+	],
+	"left": [
+		"scripts/agent/DelegationProtocol.gd",
+		"scripts/BotSessionController.gd",
+		"scripts/memory/MemorySearch.gd",
+		"scripts/memory/ProjectMemoryStore.gd",
+		"scripts/memory/StructuredMemoryStore.gd",
+		"scripts/MessageBus.gd",
+		"scripts/tools/CodeIndex.gd",
+		"scripts/tools/DebugLogOps.gd",
+		"scripts/tools/FileOps.gd",
+		"scripts/tools/GitOps.gd",
+		"scripts/tools/MemoryOps.gd",
+		"scripts/tools/ProjectAnalyzer.gd",
+		"scripts/tools/SessionLogger.gd",
+		"scripts/world/WorldObjects.gd"
+	],
+	"legible": [
+		"scripts/Bot.gd",
+		"scripts/Room.gd"
+	],
+	"length": [
+		"scripts/Bot.gd",
+		"scripts/BotPanel.gd",
+		"scripts/BotSessionController.gd",
+		"scripts/BotToolExecutor.gd",
+		"scripts/dialogs/RoomDetailsDialog.gd",
+		"scripts/memory/KeywordIndex.gd",
+		"scripts/self/MemoryStream.gd",
+		"scripts/tools/CodeIndex.gd",
+		"scripts/tools/ContextCompactor.gd",
+		"scripts/tools/DebugLogOps.gd",
+		"scripts/tools/FileOps.gd",
+		"scripts/tools/GitOps.gd",
+		"scripts/tools/MemoryOps.gd",
+		"scripts/tools/PathSafety.gd",
+		"scripts/tools/plugins/FindImplementationsTool.gd",
+		"scripts/tools/ProjectManifest.gd",
+		"scripts/tools/TaskQueueOps.gd",
+		"scripts/tools/ToolCallNormalizer.gd",
+		"scripts/world/WorldObjects.gd"
+	],
+	"lerp": [
+		"scripts/BreakRoom.gd",
+		"scripts/UITheme.gd",
+		"scripts/world/WorldObjects.gd"
+	],
+	"light_color = Color": [
+		"scripts/Main.gd",
+		"scripts/Room.gd"
+	],
+	"light_energy =": [
+		"scripts/Bot.gd"
+	],
+	"light_energy = sin": [
+		"scripts/Bot.gd"
+	],
+	"lightened": [
+		"scripts/BotPreview.gd",
+		"scripts/BreakRoom.gd",
+		"scripts/UITheme.gd",
+		"scripts/world/WorldObjects.gd"
+	],
+	"list_dir_begin": [
+		"scripts/agent/DelegationProtocol.gd",
+		"scripts/HotReload.gd",
+		"scripts/tools/CodeIndex.gd",
+		"scripts/tools/FileOps.gd",
+		"scripts/tools/ProjectAnalyzer.gd",
+		"scripts/tools/ProjectManifest.gd",
+		"scripts/tools/ReplayTests.gd",
+		"scripts/tools/SessionReplayConverter.gd",
+		"scripts/verification/GDScriptStaticCheck.gd"
+	],
+	"list_dir_end": [
+		"scripts/agent/DelegationProtocol.gd",
+		"scripts/HotReload.gd",
+		"scripts/tools/CodeIndex.gd",
+		"scripts/tools/FileOps.gd",
+		"scripts/tools/ProjectAnalyzer.gd",
+		"scripts/tools/SessionReplayConverter.gd",
+		"scripts/verification/GDScriptStaticCheck.gd"
+	],
+	"list_sessions": [
+		"scripts/tools/ReplayTests.gd"
+	],
+	"list_stored_keys": [
+		"scripts/BotToolExecutor.gd"
+	],
+	"list_tool_names": [
+		"scripts/tools/ProjectAnalyzer.gd"
+	],
+	"load": [
+		"scripts/BotSessionController.gd",
+		"scripts/dialogs/AddProjectDialog.gd",
+		"scripts/Main.gd",
+		"scripts/self/SelfModel.gd",
+		"scripts/tools/GoalOps.gd"
+	],
+	"load_or_create": [
+		"scripts/BotPanel.gd",
+		"scripts/dialogs/AddProjectDialog.gd",
+		"scripts/Main.gd",
+		"scripts/self/SelfModel.gd"
+	],
+	"log_policy_event": [
+		"scripts/BotToolExecutor.gd"
+	],
+	"log_request": [
+		"scripts/BotSessionController.gd"
+	],
+	"log_response": [
+		"scripts/BotSessionController.gd"
+	],
+	"log_tool_event": [
+		"scripts/BotSessionController.gd"
+	],
+	"look_at": [
+		"scripts/Main.gd"
+	],
+	"lowest_drive": [
+		"scripts/BotPanel.gd",
+		"scripts/self/SelfModel.gd"
+	],
+	"make_current": [
+		"scripts/Main.gd"
+	],
+	"make_dir_recursive_absolute": [
+		"scripts/agent/BotRoleManager.gd",
+		"scripts/agent/DelegationProtocol.gd",
+		"scripts/BotSessionController.gd",
+		"scripts/BotToolExecutor.gd",
+		"scripts/GameData.gd",
+		"scripts/memory/ProjectMemoryStore.gd",
+		"scripts/memory/StructuredMemoryStore.gd",
+		"scripts/self/BotSelf.gd",
+		"scripts/self/GoalLog.gd",
+		"scripts/self/MemoryStream.gd",
+		"scripts/tools/CodeIndex.gd",
+		"scripts/tools/FileOps.gd",
+		"scripts/tools/MemoryOps.gd",
+		"scripts/tools/ProjectManifest.gd",
+		"scripts/tools/ReplayTests.gd",
+		"scripts/tools/SessionLogger.gd",
+		"scripts/tools/SessionReplayConverter.gd",
+		"scripts/tools/TaskQueueOps.gd"
+	],
+	"mark_file_read": [
+		"scripts/BotToolExecutor.gd"
+	],
+	"mark_function_listed": [
+		"scripts/BotToolExecutor.gd",
+		"scripts/tools/SessionReplayConverter.gd"
+	],
+	"mark_read": [
+		"scripts/BotPanel.gd"
+	],
+	"mark_tool_completed": [
+		"scripts/BotToolExecutor.gd",
+		"scripts/tools/SessionReplayConverter.gd"
+	],
+	"merge": [
+		"scripts/GameData.gd"
+	],
+	"method": [
+		"scripts/tools/CodeIndex.gd"
+	],
+	"mode=summary": [
+		"scripts/tools/defs/ProjectToolDefs.gd",
+		"scripts/tools/plugins/ReadProjectManifestTool.gd"
+	],
+	"model_iterations = max": [
+		"scripts/tools/SessionReplayConverter.gd"
+	],
+	"modulate = Color": [
+		"scripts/Bot.gd",
+		"scripts/BreakRoom.gd"
+	],
+	"mood": [
+		"scripts/BotPanel.gd",
+		"scripts/BotSessionController.gd",
+		"scripts/self/SelfModel.gd"
+	],
+	"move_to_trash": [
+		"scripts/GameData.gd"
+	],
+	"new": [
+		"scripts/Bot.gd",
+		"scripts/BotPanel.gd",
+		"scripts/BotSessionController.gd",
+		"scripts/BotToolExecutor.gd",
+		"scripts/BreakRoom.gd",
+		"scripts/DebugOverlay.gd",
+		"scripts/dialogs/AddProjectDialog.gd",
+		"scripts/dialogs/BotSettingsDialog.gd",
+		"scripts/dialogs/CharacterSelect.gd",
+		"scripts/dialogs/RoomDetailsDialog.gd",
+		"scripts/dialogs/SettingsDialog.gd",
+		"scripts/dialogs/WriteConfirmDialog.gd",
+		"scripts/HotReload.gd",
+		"scripts/Main.gd",
+		"scripts/memory/MemorySearch.gd",
+		"scripts/ModelPicker.gd",
+		"scripts/Room.gd",
+		"scripts/self/BotSelf.gd",
+		"scripts/self/GoalLog.gd",
+		"scripts/self/MemoryStream.gd",
+		"scripts/self/SelfModel.gd",
+		"scripts/Station.gd",
+		"scripts/StreamingChatClient.gd",
+		"scripts/tools/CodeIndex.gd",
+		"scripts/tools/MemoryOps.gd",
+		"scripts/tools/plugins/FindImplementationsTool.gd",
+		"scripts/tools/ReplayTests.gd",
+		"scripts/tools/SessionReplayConverter.gd",
+		"scripts/UITheme.gd",
+		"scripts/verification/ReplayTestRunner.gd",
+		"scripts/verification/VerificationRunner.gd"
+	],
+	"normalize": [
+		"scripts/BotSessionController.gd"
+	],
+	"normalized": [
+		"scripts/Bot.gd"
+	],
+	"open": [
+		"scripts/agent/BotRoleManager.gd",
+		"scripts/agent/DelegationProtocol.gd",
+		"scripts/BotSessionController.gd",
+		"scripts/BotToolExecutor.gd",
+		"scripts/GameData.gd",
+		"scripts/HotReload.gd",
+		"scripts/memory/ProjectMemoryStore.gd",
+		"scripts/memory/StructuredMemoryStore.gd",
+		"scripts/self/BotSelf.gd",
+		"scripts/self/GoalLog.gd",
+		"scripts/self/MemoryStream.gd",
+		"scripts/tools/CodeIndex.gd",
+		"scripts/tools/FileOps.gd",
+		"scripts/tools/MemoryOps.gd",
+		"scripts/tools/plugins/SummarizeArchitectureTool.gd",
+		"scripts/tools/ProjectAnalyzer.gd",
+		"scripts/tools/ProjectManifest.gd",
+		"scripts/tools/ReplayTests.gd",
+		"scripts/tools/SessionLogger.gd",
+		"scripts/tools/SessionReplayConverter.gd",
+		"scripts/tools/TaskQueueOps.gd",
+		"scripts/verification/GDScriptStaticCheck.gd",
+		"scripts/verification/ToolRegistryCheck.gd"
+	],
+	"origin =": [
+		"scripts/dialogs/AddProjectDialog.gd",
+		"scripts/Main.gd"
+	],
+	"outline_modulate = Color": [
+		"scripts/Bot.gd",
+		"scripts/Room.gd"
+	],
+	"parse_string": [
+		"scripts/agent/BotRoleManager.gd",
+		"scripts/agent/DelegationProtocol.gd",
+		"scripts/BotSessionController.gd",
+		"scripts/BotToolExecutor.gd",
+		"scripts/GameData.gd",
+		"scripts/memory/ProjectMemoryStore.gd",
+		"scripts/memory/StructuredMemoryStore.gd",
+		"scripts/ModelPicker.gd",
+		"scripts/self/BotSelf.gd",
+		"scripts/self/GoalLog.gd",
+		"scripts/self/MemoryStream.gd",
+		"scripts/StreamingChatClient.gd",
+		"scripts/tools/CodeIndex.gd",
+		"scripts/tools/ProjectManifest.gd",
+		"scripts/tools/ReplayTests.gd",
+		"scripts/tools/SessionReplayConverter.gd",
+		"scripts/tools/TaskQueueOps.gd",
+		"scripts/tools/ToolCallNormalizer.gd",
+		"scripts/verification/ToolRegistryCheck.gd"
+	],
+	"path_join": [
+		"scripts/agent/BotRoleManager.gd",
+		"scripts/agent/DelegationProtocol.gd",
+		"scripts/AutonomousController.gd",
+		"scripts/BotPanel.gd",
+		"scripts/BotSessionController.gd",
+		"scripts/BotToolExecutor.gd",
+		"scripts/dialogs/AddProjectDialog.gd",
+		"scripts/HotReload.gd",
+		"scripts/memory/ProjectMemoryStore.gd",
+		"scripts/memory/StructuredMemoryStore.gd",
+		"scripts/self/BotSelf.gd",
+		"scripts/self/GoalLog.gd",
+		"scripts/self/MemoryStream.gd",
+		"scripts/tools/CodeIndex.gd",
+		"scripts/tools/FileOps.gd",
+		"scripts/tools/MemoryOps.gd",
+		"scripts/tools/PathSafety.gd",
+		"scripts/tools/plugins/SummarizeArchitectureTool.gd",
+		"scripts/tools/ProjectAnalyzer.gd",
+		"scripts/tools/ProjectManifest.gd",
+		"scripts/tools/ReplayTests.gd",
+		"scripts/tools/SessionLogger.gd",
+		"scripts/tools/SessionReplayConverter.gd",
+		"scripts/tools/TaskQueueOps.gd",
+		"scripts/verification/GDScriptStaticCheck.gd",
+		"scripts/verification/ToolRegistryCheck.gd"
+	],
+	"plugin_name": [
+		"scripts/tools/ToolRegistry.gd"
+	],
+	"poll": [
+		"scripts/StreamingChatClient.gd"
+	],
+	"pop_front": [
+		"scripts/GameData.gd",
+		"scripts/GameManager.gd",
+		"scripts/MessageBus.gd",
+		"scripts/world/WorldObjects.gd"
+	],
+	"popup_centered": [
+		"scripts/dialogs/AddProjectDialog.gd",
+		"scripts/dialogs/SettingsDialog.gd"
+	],
+	"position + Vector2": [
+		"scripts/world/WorldObjects.gd"
+	],
+	"position = Vector2": [
+		"scripts/BotPanel.gd",
+		"scripts/DebugOverlay.gd",
+		"scripts/dialogs/AddProjectDialog.gd",
+		"scripts/dialogs/BotSettingsDialog.gd",
+		"scripts/dialogs/CharacterSelect.gd",
+		"scripts/dialogs/RoomDetailsDialog.gd",
+		"scripts/dialogs/SettingsDialog.gd",
+		"scripts/dialogs/WriteConfirmDialog.gd",
+		"scripts/Main.gd"
+	],
+	"position = Vector3": [
+		"scripts/Bot.gd",
+		"scripts/BreakRoom.gd",
+		"scripts/Main.gd",
+		"scripts/Room.gd",
+		"scripts/Station.gd"
+	],
+	"prev_wellbeing": [
+		"scripts/BotPanel.gd"
+	],
+	"progress_line": [
+		"scripts/self/SelfModel.gd"
+	],
+	"push_ai_log": [
+		"scripts/BotSessionController.gd"
+	],
+	"push_log": [
+		"scripts/agent/BotRoleManager.gd",
+		"scripts/AutonomousController.gd",
+		"scripts/BotSessionController.gd",
+		"scripts/BotToolExecutor.gd",
+		"scripts/dialogs/BotSettingsDialog.gd",
+		"scripts/MessageBus.gd",
+		"scripts/tools/FileOps.gd",
+		"scripts/tools/MemoryOps.gd"
+	],
+	"push_token_usage": [
+		"scripts/BotSessionController.gd"
+	],
+	"query": [
+		"scripts/memory/StructuredMemoryStore.gd"
+	],
+	"queue_free": [
+		"scripts/BotSessionController.gd",
+		"scripts/DebugOverlay.gd",
+		"scripts/dialogs/AddProjectDialog.gd",
+		"scripts/dialogs/SettingsDialog.gd",
+		"scripts/ModelPicker.gd"
+	],
+	"randf_range": [
+		"scripts/Main.gd"
+	],
+	"read_response_body_chunk": [
+		"scripts/StreamingChatClient.gd"
+	],
+	"receive_worker": [
+		"scripts/Main.gd"
+	],
+	"recent_reflections": [
+		"scripts/self/SelfModel.gd"
+	],
+	"record": [
+		"scripts/BotSessionController.gd",
+		"scripts/dialogs/AddProjectDialog.gd",
+		"scripts/Main.gd",
+		"scripts/self/SelfModel.gd"
+	],
+	"register": [
+		"scripts/BotToolExecutor.gd",
+		"scripts/tools/ProjectAnalyzer.gd"
+	],
+	"register_bot": [
+		"scripts/Bot.gd"
+	],
+	"remove": [
+		"scripts/tools/FileOps.gd"
+	],
+	"remove_absolute": [
+		"scripts/BotSessionController.gd"
+	],
+	"remove_at": [
+		"scripts/BotSessionController.gd",
+		"scripts/GameData.gd",
+		"scripts/tools/ContextCompactor.gd"
+	],
+	"remove_project": [
+		"scripts/dialogs/BotSettingsDialog.gd",
+		"scripts/dialogs/RoomDetailsDialog.gd"
+	],
+	"remove_worker": [
+		"scripts/dialogs/BotSettingsDialog.gd"
+	],
+	"repeat": [
+		"scripts/tools/FileOps.gd",
+		"scripts/tools/plugins/GetCallGraphTool.gd"
+	],
+	"replace": [
+		"scripts/agent/DelegationProtocol.gd",
+		"scripts/BotPanel.gd",
+		"scripts/BotSessionController.gd",
+		"scripts/dialogs/AddProjectDialog.gd",
+		"scripts/GameData.gd",
+		"scripts/memory/ProjectMemoryStore.gd",
+		"scripts/self/MemoryStream.gd",
+		"scripts/tools/CodeIndex.gd",
+		"scripts/tools/FileOps.gd",
+		"scripts/tools/SessionLogger.gd",
+		"scripts/verification/GDScriptStaticCheck.gd",
+		"scripts/verification/ReplayTestRunner.gd"
+	],
+	"replay": [
+		"scripts/tools/ReplayTests.gd"
+	],
+	"request": [
+		"scripts/ModelPicker.gd",
+		"scripts/StreamingChatClient.gd"
+	],
+	"reset": [
+		"scripts/BotSessionController.gd"
+	],
+	"result truncated — \" + str": [
+		"scripts/tools/ContextCompactor.gd"
+	],
+	"resume_session": [
+		"scripts/AutonomousController.gd"
+	],
+	"right": [
+		"scripts/dialogs/RoomDetailsDialog.gd",
+		"scripts/tools/DebugLogOps.gd",
+		"scripts/tools/FileOps.gd",
+		"scripts/tools/MemoryOps.gd",
+		"scripts/world/WorldObjects.gd"
+	],
+	"rotation_degrees = Vector3": [
+		"scripts/Main.gd"
+	],
+	"rstrip": [
+		"scripts/GameData.gd"
+	],
+	"safe_path": [
+		"scripts/tools/FileOps.gd",
+		"scripts/tools/GitOps.gd",
+		"scripts/tools/ProjectAnalyzer.gd",
+		"scripts/tools/WriteGate.gd"
+	],
+	"save": [
+		"scripts/dialogs/AddProjectDialog.gd",
+		"scripts/Main.gd",
+		"scripts/self/BotSelf.gd",
+		"scripts/self/SelfModel.gd"
+	],
+	"scale    = Vector3": [
+		"scripts/Bot.gd"
+	],
+	"scaled": [
+		"scripts/Main.gd"
+	],
+	"schema": [
+		"scripts/tools/ToolRegistry.gd"
+	],
+	"scroll_to_line": [
+		"scripts/BotPanel.gd"
+	],
+	"search": [
+		"scripts/tools/CodeIndex.gd",
+		"scripts/tools/plugins/FindImplementationsTool.gd"
+	],
+	"seek": [
+		"scripts/tools/FileOps.gd"
+	],
+	"seek_end": [
+		"scripts/BotToolExecutor.gd",
+		"scripts/self/MemoryStream.gd",
+		"scripts/tools/MemoryOps.gd",
+		"scripts/tools/SessionLogger.gd"
+	],
+	"select_bot": [
+		"scripts/Bot.gd",
+		"scripts/Room.gd"
+	],
+	"select_model_by_id": [
+		"scripts/dialogs/BotSettingsDialog.gd",
+		"scripts/dialogs/SettingsDialog.gd"
+	],
+	"select_room": [
+		"scripts/Room.gd"
+	],
+	"send": [
+		"scripts/agent/DelegationProtocol.gd",
+		"scripts/BotSessionController.gd",
+		"scripts/BotToolExecutor.gd"
+	],
+	"send_prompt": [
+		"scripts/AutonomousController.gd"
+	],
+	"session_api[bot_id] = _collapsed_history": [
+		"scripts/BotSessionController.gd"
+	],
+	"set_anchors_preset": [
+		"scripts/BotPanel.gd",
+		"scripts/DebugOverlay.gd",
+		"scripts/dialogs/AddProjectDialog.gd",
+		"scripts/dialogs/BotSettingsDialog.gd",
+		"scripts/dialogs/CharacterSelect.gd",
+		"scripts/dialogs/RoomDetailsDialog.gd",
+		"scripts/dialogs/SettingsDialog.gd",
+		"scripts/dialogs/WriteConfirmDialog.gd",
+		"scripts/Main.gd"
+	],
+	"set_bot_panel": [
+		"scripts/Main.gd"
+	],
+	"set_bot_progress": [
+		"scripts/BotPanel.gd"
+	],
+	"set_bot_state": [
+		"scripts/Bot.gd",
+		"scripts/BotPanel.gd"
+	],
+	"set_bot_task": [
+		"scripts/BotPanel.gd"
+	],
+	"set_ease": [
+		"scripts/BotPanel.gd"
+	],
+	"set_input_as_handled": [
+		"scripts/Bot.gd",
+		"scripts/DebugOverlay.gd",
+		"scripts/Main.gd",
+		"scripts/Room.gd"
+	],
+	"set_instance_transform": [
+		"scripts/Main.gd"
+	],
+	"set_model_limits": [
+		"scripts/ModelPicker.gd"
+	],
+	"set_plan": [
+		"scripts/tools/GoalOps.gd"
+	],
+	"set_script": [
+		"scripts/dialogs/CharacterSelect.gd",
+		"scripts/Main.gd",
+		"scripts/Room.gd",
+		"scripts/Station.gd"
+	],
+	"set_trans": [
+		"scripts/BotPanel.gd"
+	],
+	"setup": [
+		"scripts/Room.gd",
+		"scripts/Station.gd"
+	],
+	"shadow_color = Color": [
+		"scripts/UITheme.gd"
+	],
+	"shadow_offset = Vector2": [
+		"scripts/UITheme.gd"
+	],
+	"show_bot": [
+		"scripts/AutonomousController.gd",
+		"scripts/Main.gd"
+	],
+	"show_dialog": [
+		"scripts/Main.gd"
+	],
+	"show_for_bot": [
+		"scripts/Main.gd"
+	],
+	"show_write": [
+		"scripts/BotPanel.gd"
+	],
+	"simplify_path": [
+		"scripts/tools/PathSafety.gd"
+	],
+	"size": [
+		"scripts/agent/DelegationProtocol.gd",
+		"scripts/Bot.gd",
+		"scripts/BotPanel.gd",
+		"scripts/BotSessionController.gd",
+		"scripts/BotToolExecutor.gd",
+		"scripts/BreakRoom.gd",
+		"scripts/DebugOverlay.gd",
+		"scripts/dialogs/AddProjectDialog.gd",
+		"scripts/dialogs/CharacterSelect.gd",
+		"scripts/GameData.gd",
+		"scripts/GameManager.gd",
+		"scripts/Main.gd",
+		"scripts/memory/MemorySearch.gd",
+		"scripts/memory/ProjectMemoryStore.gd",
+		"scripts/memory/StructuredMemoryStore.gd",
+		"scripts/MessageBus.gd",
+		"scripts/Room.gd",
+		"scripts/self/GoalLog.gd",
+		"scripts/self/MemoryStream.gd",
+		"scripts/Station.gd",
+		"scripts/StreamingChatClient.gd",
+		"scripts/tools/CodeIndex.gd",
+		"scripts/tools/ContextCompactor.gd",
+		"scripts/tools/DebugLogOps.gd",
+		"scripts/tools/DispatchRouter.gd",
+		"scripts/tools/FileOps.gd",
+		"scripts/tools/GoalOps.gd",
+		"scripts/tools/plugins/FindImplementationsTool.gd",
+		"scripts/tools/plugins/GetCallGraphTool.gd",
+		"scripts/tools/plugins/SummarizeArchitectureTool.gd",
+		"scripts/tools/ProjectAnalyzer.gd",
+		"scripts/tools/ProjectManifest.gd",
+		"scripts/tools/ReplayTests.gd",
+		"scripts/tools/SessionReplayConverter.gd",
+		"scripts/tools/TaskQueueOps.gd",
+		"scripts/tools/ToolCallNormalizer.gd",
+		"scripts/tools/ToolContext.gd",
+		"scripts/tools/ToolRegistry.gd",
+		"scripts/verification/GDScriptStaticCheck.gd",
+		"scripts/verification/ToolRegistryCheck.gd",
+		"scripts/world/WorldObjects.gd"
+	],
+	"size     = Vector2": [
+		"scripts/dialogs/RoomDetailsDialog.gd"
+	],
+	"size    = Vector2": [
+		"scripts/dialogs/RoomDetailsDialog.gd"
+	],
+	"size  = Vector2": [
+		"scripts/dialogs/RoomDetailsDialog.gd"
+	],
+	"size = Vector2": [
+		"scripts/BotPanel.gd",
+		"scripts/DebugOverlay.gd",
+		"scripts/dialogs/AddProjectDialog.gd",
+		"scripts/dialogs/BotSettingsDialog.gd",
+		"scripts/dialogs/CharacterSelect.gd",
+		"scripts/dialogs/RoomDetailsDialog.gd",
+		"scripts/dialogs/SettingsDialog.gd",
+		"scripts/dialogs/WriteConfirmDialog.gd",
+		"scripts/Main.gd"
+	],
+	"size = Vector3": [
+		"scripts/BreakRoom.gd",
+		"scripts/Main.gd",
+		"scripts/Room.gd",
+		"scripts/Station.gd"
+	],
+	"size = lerpf": [
+		"scripts/Main.gd"
+	],
+	"slice": [
+		"scripts/BotSessionController.gd",
+		"scripts/DebugOverlay.gd",
+		"scripts/memory/ProjectMemoryStore.gd",
+		"scripts/memory/StructuredMemoryStore.gd",
+		"scripts/MessageBus.gd",
+		"scripts/self/MemoryStream.gd",
+		"scripts/tools/CodeIndex.gd",
+		"scripts/tools/ContextCompactor.gd",
+		"scripts/tools/DebugLogOps.gd",
+		"scripts/tools/plugins/GetCallGraphTool.gd",
+		"scripts/tools/plugins/SummarizeArchitectureTool.gd",
+		"scripts/tools/ProjectAnalyzer.gd",
+		"scripts/tools/ReplayTests.gd"
+	],
+	"snapshot_drives": [
+		"scripts/self/SelfModel.gd"
+	],
+	"sort": [
+		"scripts/tools/FileOps.gd",
+		"scripts/tools/SessionReplayConverter.gd"
+	],
+	"sort_custom": [
+		"scripts/agent/DelegationProtocol.gd",
+		"scripts/memory/KeywordIndex.gd",
+		"scripts/memory/ProjectMemoryStore.gd",
+		"scripts/ModelPicker.gd",
+		"scripts/self/MemoryStream.gd",
+		"scripts/tools/plugins/FindImplementationsTool.gd",
+		"scripts/tools/plugins/SummarizeArchitectureTool.gd",
+		"scripts/tools/ProjectAnalyzer.gd"
+	],
+	"split": [
+		"scripts/memory/KeywordIndex.gd",
+		"scripts/self/MemoryStream.gd",
+		"scripts/StreamingChatClient.gd",
+		"scripts/tools/CodeIndex.gd",
+		"scripts/tools/DebugLogOps.gd",
+		"scripts/tools/FileOps.gd",
+		"scripts/tools/plugins/SummarizeArchitectureTool.gd",
+		"scripts/tools/ProjectAnalyzer.gd",
+		"scripts/tools/ProjectManifest.gd",
+		"scripts/tools/SessionReplayConverter.gd",
+		"scripts/tools/TaskQueueOps.gd",
+		"scripts/verification/GDScriptStaticCheck.gd",
+		"scripts/verification/ReplayTestRunner.gd"
+	],
+	"start": [
+		"scripts/BotSessionController.gd"
+	],
+	"start_session": [
+		"scripts/BotPanel.gd"
+	],
+	"status_line": [
+		"scripts/self/SelfModel.gd"
+	],
+	"store_file_metadata": [
+		"scripts/BotToolExecutor.gd",
+		"scripts/tools/SessionReplayConverter.gd"
+	],
+	"store_line": [
+		"scripts/self/MemoryStream.gd"
+	],
+	"store_result": [
+		"scripts/BotToolExecutor.gd"
+	],
+	"store_string": [
+		"scripts/agent/BotRoleManager.gd",
+		"scripts/agent/DelegationProtocol.gd",
+		"scripts/BotSessionController.gd",
+		"scripts/BotToolExecutor.gd",
+		"scripts/GameData.gd",
+		"scripts/memory/ProjectMemoryStore.gd",
+		"scripts/memory/StructuredMemoryStore.gd",
+		"scripts/self/BotSelf.gd",
+		"scripts/self/GoalLog.gd",
+		"scripts/tools/CodeIndex.gd",
+		"scripts/tools/FileOps.gd",
+		"scripts/tools/MemoryOps.gd",
+		"scripts/tools/ProjectManifest.gd",
+		"scripts/tools/ReplayTests.gd",
+		"scripts/tools/SessionLogger.gd",
+		"scripts/tools/SessionReplayConverter.gd",
+		"scripts/tools/TaskQueueOps.gd"
+	],
+	"stringify": [
+		"scripts/agent/BotRoleManager.gd",
+		"scripts/agent/DelegationProtocol.gd",
+		"scripts/BotSessionController.gd",
+		"scripts/GameData.gd",
+		"scripts/memory/ProjectMemoryStore.gd",
+		"scripts/memory/StructuredMemoryStore.gd",
+		"scripts/self/BotSelf.gd",
+		"scripts/self/GoalLog.gd",
+		"scripts/self/MemoryStream.gd",
+		"scripts/StreamingChatClient.gd",
+		"scripts/tools/CodeIndex.gd",
+		"scripts/tools/DebugLogOps.gd",
+		"scripts/tools/FileOps.gd",
+		"scripts/tools/plugins/SummarizeArchitectureTool.gd",
+		"scripts/tools/ProjectManifest.gd",
+		"scripts/tools/ReplayTests.gd",
+		"scripts/tools/SessionLogger.gd",
+		"scripts/tools/SessionReplayConverter.gd",
+		"scripts/tools/TaskQueueOps.gd",
+		"scripts/tools/ToolPolicy.gd"
+	],
+	"strip_edges": [
+		"scripts/BotPanel.gd",
+		"scripts/BotSessionController.gd",
+		"scripts/BotToolExecutor.gd",
+		"scripts/dialogs/AddProjectDialog.gd",
+		"scripts/dialogs/CharacterSelect.gd",
+		"scripts/dialogs/SettingsDialog.gd",
+		"scripts/GameData.gd",
+		"scripts/memory/KeywordIndex.gd",
+		"scripts/self/GoalLog.gd",
+		"scripts/self/MemoryStream.gd",
+		"scripts/StreamingChatClient.gd",
+		"scripts/tools/CodeIndex.gd",
+		"scripts/tools/FileOps.gd",
+		"scripts/tools/GitOps.gd",
+		"scripts/tools/GoalOps.gd",
+		"scripts/tools/plugins/SummarizeArchitectureTool.gd",
+		"scripts/tools/ProjectAnalyzer.gd",
+		"scripts/tools/ProjectManifest.gd",
+		"scripts/tools/SessionReplayConverter.gd",
+		"scripts/tools/TaskQueueOps.gd",
+		"scripts/tools/ToolCallNormalizer.gd",
+		"scripts/verification/GDScriptStaticCheck.gd",
+		"scripts/verification/ReplayTestRunner.gd"
+	],
+	"structured plan), or": [
+		"scripts/BotPanel.gd"
+	],
+	"style_action_button": [
+		"scripts/dialogs/AddProjectDialog.gd",
+		"scripts/dialogs/BotSettingsDialog.gd",
+		"scripts/dialogs/CharacterSelect.gd",
+		"scripts/dialogs/RoomDetailsDialog.gd",
+		"scripts/dialogs/SettingsDialog.gd",
+		"scripts/dialogs/WriteConfirmDialog.gd"
+	],
+	"substr": [
+		"scripts/BotPanel.gd",
+		"scripts/BotSessionController.gd",
+		"scripts/StreamingChatClient.gd",
+		"scripts/tools/ContextCompactor.gd",
+		"scripts/tools/FileOps.gd",
+		"scripts/tools/plugins/FindImplementationsTool.gd",
+		"scripts/tools/plugins/SummarizeArchitectureTool.gd",
+		"scripts/tools/ProjectAnalyzer.gd",
+		"scripts/tools/ProjectManifest.gd",
+		"scripts/tools/TaskQueueOps.gd",
+		"scripts/tools/ToolCallNormalizer.gd"
+	],
+	"supports_parallel_tools": [
+		"scripts/BotSessionController.gd"
+	],
+	"surface_get_material": [
+		"scripts/BreakRoom.gd",
+		"scripts/Room.gd"
+	],
+	"text != \"": [
+		"scripts/DebugOverlay.gd"
+	],
+	"text =": [
+		"scripts/BotPanel.gd"
+	],
+	"text = \"": [
+		"scripts/DebugOverlay.gd",
+		"scripts/dialogs/BotSettingsDialog.gd"
+	],
+	"text = \"AI TRAFFIC": [
+		"scripts/DebugOverlay.gd"
+	],
+	"text = \"API requests: \" + str": [
+		"scripts/BotPanel.gd"
+	],
+	"text = \"Enable tools": [
+		"scripts/dialogs/BotSettingsDialog.gd"
+	],
+	"text = \"Goals completed: \" + str": [
+		"scripts/BotPanel.gd"
+	],
+	"text = \"Last active: %dm ago\" % int": [
+		"scripts/BotPanel.gd"
+	],
+	"text = \"Most wants to restore: \" +": [
+		"scripts/BotPanel.gd"
+	],
+	"text = \"Move to trash:": [
+		"scripts/dialogs/RoomDetailsDialog.gd"
+	],
+	"text = \"Role: \" +": [
+		"scripts/BotPanel.gd"
+	],
+	"text = \"Tokens used: ~\" + _abbrev": [
+		"scripts/BotPanel.gd"
+	],
+	"text = \"ctx: ~\" + _abbrev": [
+		"scripts/BotPanel.gd"
+	],
+	"text = _delta_str": [
+		"scripts/BotPanel.gd"
+	],
+	"text = _derive_path": [
+		"scripts/dialogs/AddProjectDialog.gd"
+	],
+	"text = _get_state_name": [
+		"scripts/Bot.gd"
+	],
+	"text = age_str + \"  ·  \" + str": [
+		"scripts/BotPanel.gd"
+	],
+	"text = model +": [
+		"scripts/BotPanel.gd"
+	],
+	"text = str": [
+		"scripts/BreakRoom.gd"
+	],
+	"to_html": [
+		"scripts/dialogs/BotSettingsDialog.gd"
+	],
+	"to_lower": [
+		"scripts/BotToolExecutor.gd",
+		"scripts/GameData.gd",
+		"scripts/memory/KeywordIndex.gd",
+		"scripts/memory/ProjectMemoryStore.gd",
+		"scripts/self/MemoryStream.gd",
+		"scripts/self/SelfModel.gd",
+		"scripts/tools/CodeIndex.gd",
+		"scripts/tools/FileOps.gd",
+		"scripts/tools/ModelProfiles.gd",
+		"scripts/tools/plugins/FindImplementationsTool.gd",
+		"scripts/tools/plugins/GetCallGraphTool.gd",
+		"scripts/tools/ToolPolicy.gd",
+		"scripts/verification/ReplayTestRunner.gd"
+	],
+	"to_upper": [
+		"scripts/BotSessionController.gd",
+		"scripts/BotToolExecutor.gd",
+		"scripts/dialogs/AddProjectDialog.gd",
+		"scripts/dialogs/BotSettingsDialog.gd",
+		"scripts/dialogs/CharacterSelect.gd",
+		"scripts/dialogs/RoomDetailsDialog.gd",
+		"scripts/dialogs/WriteConfirmDialog.gd",
+		"scripts/memory/ProjectMemoryStore.gd",
+		"scripts/memory/StructuredMemoryStore.gd",
+		"scripts/Room.gd",
+		"scripts/tools/ProjectAnalyzer.gd"
+	],
+	"toggle": [
+		"scripts/Main.gd"
+	],
+	"tokens spent in current phase": [
+		"scripts/tools/ToolContext.gd"
+	],
+	"tool_count": [
+		"scripts/tools/plugins/SummarizeArchitectureTool.gd"
+	],
+	"tools_enabled": [
+		"scripts/BotPanel.gd"
+	],
+	"trim_prefix": [
+		"scripts/tools/CodeIndex.gd",
+		"scripts/tools/FileOps.gd",
+		"scripts/tools/plugins/SummarizeArchitectureTool.gd",
+		"scripts/tools/ProjectAnalyzer.gd",
+		"scripts/tools/ProjectManifest.gd",
+		"scripts/tools/SessionReplayConverter.gd"
+	],
+	"trim_suffix": [
+		"scripts/tools/plugins/SummarizeArchitectureTool.gd",
+		"scripts/tools/ReplayTests.gd"
+	],
+	"trim_to_budget": [
+		"scripts/BotSessionController.gd"
+	],
+	"truncate_result": [
+		"scripts/BotSessionController.gd"
+	],
+	"tween_property": [
+		"scripts/BotPanel.gd"
+	],
+	"update_setting": [
+		"scripts/dialogs/SettingsDialog.gd"
+	],
+	"update_worker_color": [
+		"scripts/dialogs/BotSettingsDialog.gd"
+	],
+	"update_worker_config": [
+		"scripts/BotToolExecutor.gd",
+		"scripts/dialogs/BotSettingsDialog.gd"
+	],
+	"update_worker_model": [
+		"scripts/dialogs/BotSettingsDialog.gd"
+	],
+	"update_worker_tools": [
+		"scripts/dialogs/BotSettingsDialog.gd"
+	],
+	"uses_text_tools": [
+		"scripts/BotSessionController.gd"
+	],
+	"validate": [
+		"scripts/tools/ToolRegistry.gd"
+	],
+	"visible =": [
+		"scripts/BotPanel.gd",
+		"scripts/dialogs/WriteConfirmDialog.gd"
+	],
+	"wellbeing": [
+		"scripts/BotPanel.gd",
+		"scripts/BotSessionController.gd"
+	],
+	"x + _cam_radius * cos": [
+		"scripts/Main.gd"
+	],
+	"x -": [
+		"scripts/world/WorldObjects.gd"
+	],
+	"x = sin": [
+		"scripts/BreakRoom.gd",
+		"scripts/Main.gd"
+	],
+	"y = lerp": [
+		"scripts/Bot.gd"
+	],
+	"y = lerp_angle": [
+		"scripts/Bot.gd"
+	],
+	"y = sin": [
+		"scripts/Bot.gd"
+	],
+	"z + _cam_radius * sin": [
+		"scripts/Main.gd"
+	],
+	"z = sin": [
+		"scripts/BreakRoom.gd"
+	]
+}
